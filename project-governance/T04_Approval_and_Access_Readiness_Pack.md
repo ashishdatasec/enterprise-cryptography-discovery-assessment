@@ -2,12 +2,22 @@
 
 **Document status:** Prepared for customer-specific completion and approval  
 **WBS:** T04  
-**Version:** 0.1 – Working template  
+**Version:** 0.2 – Status updated  
 **Purpose:** Capture the network and asset scope, access needs, privacy controls, monitoring permissions and change approvals required before any discovery activity begins.
 
 > **Important:** This is a planning template, not evidence that access or approvals have been requested, granted or accepted. All customer-specific identifiers, owners, dates, tools and approval references must be completed by the authorised customer representatives. No production activity is authorised by this document.
 
-## 1. Approval summary
+## 1. Previous milestone status
+
+| WBS / deliverable | Status | Basis |
+|---|---|---|
+| T01 – Kick-off and governance activities | **Completed** | Confirmed by Project Manager |
+| T02 – Business requirements / BRD | **Completed – Approved** | BRD approval confirmed by Project Manager |
+| T03 – Scope definition and sign-off | **Completed – Signed** | Signed scope document confirmed by Project Manager |
+
+These milestones are complete. Do not show them as pending. Supporting customer-confidential evidence remains outside this public repository.
+
+## 2. T04 approval summary
 
 | Approval area | What must be confirmed | Status |
 |---|---|---|
@@ -17,7 +27,7 @@
 | Monitoring approach | Passive collection method, sensor locations, telemetry and monitoring boundaries | Pending technical and customer approval |
 | Change management | Change records, maintenance windows, impact review, rollback and approvals | Pending customer approval |
 
-## 2. Network scope register
+## 3. Network scope register
 
 Complete one row for each customer-confirmed network segment or zone. Do not enter guessed CIDRs, VLANs, hostnames or IP addresses.
 
@@ -34,7 +44,7 @@ Complete one row for each customer-confirmed network segment or zone. Do not ent
 
 **Customer confirmation required:** final segment list, CIDR/VLAN references in the restricted customer environment, in-scope locations, exclusions, business criticality, network owner and approval evidence.
 
-## 3. Asset inventory and access requirement register
+## 4. Asset inventory and access requirement register
 
 The following are asset groups to validate against the agreed discovery scope. They are not a verified asset inventory.
 
@@ -51,7 +61,7 @@ The following are asset groups to validate against the agreed discovery scope. T
 
 **Minimum inventory fields:** unique asset reference, asset type, business/service owner, technical owner, environment, location, criticality, network zone, discovery inclusion decision, evidence source, last-verified date and exception/exclusion reason.
 
-## 4. Access request matrix
+## 5. Access request matrix
 
 For every approved source, record the exact target, purpose and least-privilege access. Prefer customer-generated exports or read-only access over direct system access.
 
@@ -67,7 +77,7 @@ For every approved source, record the exact target, purpose and least-privilege 
 
 For each access request, capture: request/ticket ID, named role (not personal name in this public repository), source and destination, environment, business purpose, data fields, access method, privilege, start/end date, MFA / jump-host requirements, logging, approver role, approval evidence and revocation confirmation.
 
-## 5. Privacy and data-handling approval checklist
+## 6. Privacy and data-handling approval checklist
 
 Customer Privacy / Data Protection and Security representatives must confirm each item before relevant data is collected or transferred.
 
@@ -86,7 +96,7 @@ Customer Privacy / Data Protection and Security representatives must confirm eac
 
 **Prohibited from this repository:** customer names, personal names, real IPs/CIDRs, hostnames, credentials, secrets, private keys, raw packet captures, production configurations and confidential evidence.
 
-## 6. Monitoring approval checklist
+## 7. Monitoring approval checklist
 
 | Ref | Monitoring item | Required decision / evidence | Status |
 |---|---|---|---|
@@ -102,7 +112,7 @@ Customer Privacy / Data Protection and Security representatives must confirm eac
 
 No sensor deployment, SPAN/TAP configuration or traffic collection may begin solely on the basis of this checklist.
 
-## 7. Change approval checklist
+## 8. Change approval checklist
 
 Use the customer's formal change-management process for any activity that changes network, system or monitoring configuration.
 
@@ -119,7 +129,7 @@ Use the customer's formal change-management process for any activity that change
 | CHG-09 | Post-change validation | Customer-defined checks and acceptance evidence | Pending |
 | CHG-10 | Closure | Change outcome, exceptions and closure approval | Pending |
 
-## 8. Dependencies and decision log
+## 9. Dependencies and decision log
 
 | ID | Dependency / decision | Required from | Needed before | Status |
 |---|---|---|---|---|
@@ -130,7 +140,7 @@ Use the customer's formal change-management process for any activity that change
 | DEP-05 | Approve monitoring design and collection boundaries | Network Security / SOC / relevant technical authority | Any telemetry collection | Open |
 | DEP-06 | Approve change records and maintenance window, where changes are needed | Change Manager / CAB | Any configuration change | Open |
 
-## 9. T04 exit criteria
+## 10. T04 exit criteria
 
 T04 may be proposed for closure only when the project team has the following evidence, as applicable to the agreed scope:
 
@@ -142,16 +152,16 @@ T04 may be proposed for closure only when the project team has the following evi
 - Open dependencies, exceptions and residual risks assigned an owner and due date.
 - Customer acceptance / sign-off evidence recorded.
 
-**Current T04 status:** Prepared for review. Customer-specific scope confirmation and approvals are not evidenced in this template and remain pending.
+**Current T04 status:** Preparation pack created. Customer-specific network/asset details and the required access, privacy, monitoring and change approvals remain pending confirmation/approval. T01–T03 are completed.
 
-## 10. Document control
+## 11. Document control
 
 | Field | Value |
 |---|---|
 | Document owner | Project Manager |
 | Reviewers | Customer Network, Infrastructure, Application, Security, Privacy and Change representatives (as applicable) |
 | Approval authority | To be confirmed by customer |
-| Version | 0.1 |
+| Version | 0.2 |
 | Status | Working template – not approved |
 | Next update | After customer scope workshop / approval responses |
 
