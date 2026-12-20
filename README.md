@@ -19,9 +19,9 @@ Project workspace for a network cryptography discovery and assessment engagement
 | T01 | Kick-off and project governance | COMPLETED |
 | T02 | Business requirements and BRD | COMPLETED – APPROVED |
 | T03 | Scope definition and sign-off | COMPLETED – SIGNED |
-| T04 | Network, asset, access, privacy, monitoring and change readiness | IN PROGRESS |
+| T04 | Network, asset, access, privacy, monitoring and change readiness | COMPLETED – APPROVED |
 
-T04 must not be marked complete until the required approvals and supporting evidence are confirmed. The public repository does not contain customer-confidential approval records.
+The WBS baseline is the approved planning reference; individual execution tasks will be tracked separately in the WBS Status Register. T04 initial readiness approvals are complete. Ongoing access, asset and change controls continue during execution. The public repository does not contain customer-confidential approval records.
 
 ## Scope at a glance
 - Approximately 5,000 employees across 12 offices in India
