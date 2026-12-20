@@ -1,91 +1,84 @@
 # T04 – Approval and Access Readiness Pack
 
-**Version:** 1.0  
+**Version:** 1.1  
 **WBS:** T04  
-**Overall Status:** COMPLETED  
-**Status Confirmed By:** Project Manager  
-**Confirmation Date:** 20 December 2026
+**Overall Status:** IN PROGRESS  
+**Last Reviewed:** 20 December 2026
 
 ## 1. Purpose
 
-This document records completion of T04 readiness activities and receipt of the required written customer approvals for the Network Cryptography Discovery and Assessment project.
+This document tracks the readiness approvals required before the relevant network cryptography discovery activities can proceed. It is a working checklist, not evidence that customer approvals have been received.
 
-Customer-specific details and signed approval records are maintained in the authorised customer environment. They are not reproduced in this public portfolio repository.
+Customer-specific details and signed approval records must remain in the authorised customer environment. Do not add confidential evidence to this public portfolio repository.
 
 ## 2. Customer Approval Register
 
-| Ref | Approval Area | Status |
-|---|---|---|
-| NET | Network scope, boundaries and NetBox-related requirements | COMPLETED – APPROVED |
-| AST | Asset inventory | COMPLETED – APPROVED |
-| ACC | Network and system access permissions | COMPLETED – APPROVED |
-| PRI | Privacy and data handling | COMPLETED – APPROVED |
-| MON | Monitoring approach and requirements | COMPLETED – APPROVED |
-| CHG | Change-management process | COMPLETED – APPROVED |
+| Ref | Approval area | Current status | Evidence / next action |
+|---|---|---|---|
+| NET | Network scope, boundaries and NetBox-related requirements | PENDING CONFIRMATION | Record approved scope reference and customer approver. |
+| AST | Asset inventory | PENDING CONFIRMATION | Record inventory scope, owner and validation evidence. |
+| ACC | Network and system access permissions | PENDING CONFIRMATION | Obtain documented access approval before access is used. |
+| PRI | Privacy and data handling | PENDING CONFIRMATION | Confirm collection, storage, transfer, retention and deletion rules. |
+| MON | Monitoring approach and requirements | PENDING CONFIRMATION | Obtain approval for passive monitoring design and data sources. |
+| CHG | Change-management process | PENDING CONFIRMATION | Confirm applicable change route and approval authority. |
 
-All six approval areas have received written customer approval, as confirmed by the Project Manager.
+**Important:** The statuses above remain pending because this repository does not currently contain verified approval evidence. Update each row only after the Project Manager confirms the actual approval and its evidence reference.
 
 ## 3. Network Scope and NetBox
 
-The customer has approved the agreed network scope and related NetBox/network information requirements.
+Confirm the agreed network segments, environments, locations, boundaries, exclusions and ownership information. Record the customer approval reference and date in the authorised project record.
 
-The approved network details, environments, locations, boundaries, exclusions and ownership information are maintained in customer-controlled records.
-
-**Status: COMPLETED – CUSTOMER APPROVED**
+**Status: PENDING CONFIRMATION**
 
 ## 4. Asset Inventory
 
-The customer has approved the asset inventory requirements and agreed inventory scope.
+Confirm the inventory scope, source systems, asset categories, ownership fields, data quality and customer validation approach.
 
-Detailed asset information and inventory records are maintained in the authorised customer environment.
-
-**Status: COMPLETED – CUSTOMER APPROVED**
+**Status: PENDING CONFIRMATION**
 
 ## 5. Access Permissions
 
-The required network and system access permissions have received written customer approval.
+Confirm named roles, least-privilege access, access duration, approved systems and access request/approval references. No access should be used outside the approved scope.
 
-Access is governed by the approved customer scope and applicable security procedures.
-
-**Status: COMPLETED – CUSTOMER APPROVED**
+**Status: PENDING CONFIRMATION**
 
 ## 6. Privacy and Data Handling
 
-The customer has approved the applicable privacy and data-handling requirements for the engagement.
+Confirm the applicable rules for collection, data minimisation, payload exclusion, storage location, encryption, access, retention, transfer and deletion.
 
-The agreed requirements govern data collection, handling, storage, transfer and retention.
-
-**Status: COMPLETED – CUSTOMER APPROVED**
+**Status: PENDING CONFIRMATION**
 
 ## 7. Monitoring Approval
 
-The monitoring approach and associated requirements have received written customer approval.
+Confirm the passive monitoring approach, approved traffic sources, sensor placement constraints, monitoring windows and escalation route for unexpected service impact.
 
-Monitoring activities must remain within the approved scope and operating boundaries.
-
-**Status: COMPLETED – CUSTOMER APPROVED**
+**Status: PENDING CONFIRMATION**
 
 ## 8. Change Management Approval
 
-The customer has approved the change-management process for the engagement.
+Confirm the customer change-management process, required lead times, change authority and emergency escalation route. Individual changes still require their own applicable approval.
 
-Any changes arising during execution will be assessed, recorded and managed through the approved customer change-management process. Individual changes will follow the applicable review and authorisation requirements.
+**Status: PENDING CONFIRMATION**
 
-**Status: COMPLETED – CUSTOMER APPROVED**
+## 9. T04 Exit Criteria
 
-## 9. T04 Completion Confirmation
+T04 may be marked complete only when:
+1. All applicable approval areas have written customer approval.
+2. Approval references, dates and authorised approver roles are recorded in the controlled customer record.
+3. Scope, access, privacy, monitoring and change constraints are understood by the delivery team.
+4. Any exclusions, conditions or open dependencies are recorded and accepted by the appropriate authority.
+5. The Project Manager verifies the evidence and updates the WBS status register.
 
-All required T04 readiness and approval areas have been completed.
-
-**T04 Overall Status: COMPLETED**
+**T04 Overall Status: IN PROGRESS**
 
 ## 10. Document Control
 
 | Field | Value |
 |---|---|
 | Document Owner | Project Manager |
-| Approval Authority | Customer |
-| Version | 1.0 |
-| Status | Completed |
-| Approval Evidence | Retained in customer-controlled environment |
-| Repository Copy | Sanitised portfolio record |
+| Approval Authority | Relevant customer authority |
+| Version | 1.1 |
+| Status | Working checklist – in progress |
+| Last Reviewed | 20 December 2026 |
+| Evidence Location | Authorised customer-controlled environment |
+| Repository Copy | Sanitised project working record |
