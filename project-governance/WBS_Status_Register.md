@@ -1,37 +1,75 @@
 # WBS Status Register – Current Project Baseline
 
-**Version:** 1.0  
-**Status basis:** Project Manager confirmation received 20 December 2026  
-**Purpose:** Single status reference for the portfolio / demonstration repository. Customer-confidential evidence is retained outside this public repository.
+**Version:** 2.0  
+**Status Confirmed:** 20 December 2026  
+**Status Authority:** Project Manager  
+**Repository:** Sanitised project portfolio
 
-## WBS status
+## 1. Overall WBS Status
 
-| WBS | Activity / deliverable | Current status | Status basis / evidence note |
-|---|---|---|---|
-| T01 | Kick-off and governance activities | **COMPLETED** | Project Manager confirmed the kick-off meeting and T01 activities are complete. |
-| T02 | Business requirements and BRD | **COMPLETED – APPROVED** | Project Manager confirmed BRD approval. |
-| T03 | Scope definition and sign-off | **COMPLETED – SIGNED** | Project Manager confirmed the signed scope document is complete. |
-| T04 | Network, asset, access, privacy, monitoring and change readiness | **IN PROGRESS – DOCUMENTATION PREPARED; CUSTOMER CONFIRMATIONS / APPROVALS PENDING** | T04 readiness pack has been prepared. Customer-specific network/asset details, access permissions, privacy decisions, monitoring approvals and any required change approvals are not yet evidenced here. |
-
-## T04 sub-register
-
-| Ref | Deliverable / decision | Status |
+| WBS | Activity | Status |
 |---|---|---|
-| NET-01 to NET-08 | Customer-specific network segments, locations, exclusions and owners | **PENDING CUSTOMER CONFIRMATION** |
-| AST-01 to AST-08 | Customer-specific asset inventory, owners and discovery inclusion | **PENDING CUSTOMER CONFIRMATION** |
-| ACC-01 to ACC-07 | Access method, scope, least privilege, approvals and expiry | **PENDING APPROVAL / CONFIRMATION** |
-| PRI-01 to PRI-10 | Privacy and data-handling decisions | **PENDING APPROVAL** |
-| MON-01 to MON-09 | Monitoring method, boundaries, sensor placement and stop conditions | **PENDING TECHNICAL REVIEW / CUSTOMER APPROVAL** |
-| CHG-01 to CHG-10 | Change records, impact review, window, rollback and authorisation | **PENDING WHERE APPLICABLE** |
+| T01 | Kick-off and Project Governance | COMPLETED |
+| T02 | Business Requirements and BRD | COMPLETED – APPROVED |
+| T03 | Scope Definition and Sign-off | COMPLETED – SIGNED |
+| T04 | Network, Asset, Access, Privacy, Monitoring and Change Readiness | COMPLETED – APPROVED |
 
-## Status rules
+## 2. T01 – Kick-off and Project Governance
 
-- T01, T02 and T03 are completed and must not be shown as pending or not started in project status summaries.
-- Pending entries in the T04 readiness pack apply only to T04 customer-specific scope, access and approvals. They do not reopen T01–T03.
-- A document template being prepared does not mean the related customer approval or technical configuration is complete.
-- Do not claim network access, sensor configuration, monitoring activation, production change or customer approval unless the corresponding evidence exists.
-- Store customer-identifying details, real network identifiers, asset names, tickets, credentials, configurations and approval evidence in the authorised customer environment, not this public repository.
+**Status: COMPLETED**
 
-## Repository alignment note
+Customer kick-off meeting and agreed governance activities have been completed.
 
-This register is the current status correction for the WBS. The existing DOCX Delivery Plan & RACI remains a legacy planning artefact until its corresponding status cells are revised and re-uploaded. Do not treat old status wording in that DOCX as overriding the confirmed WBS status above.
+## 3. T02 – Business Requirements
+
+**Status: COMPLETED – APPROVED**
+
+The Business Requirements Document (BRD) has received customer approval.
+
+## 4. T03 – Scope Definition and Sign-off
+
+**Status: COMPLETED – SIGNED**
+
+The project scope document has been signed and completed.
+
+## 5. T04 – Readiness and Customer Approvals
+
+**Status: COMPLETED – APPROVED**
+
+Written customer approvals have been received for:
+
+- Network scope and NetBox-related requirements.
+- Asset inventory.
+- Network and system access permissions.
+- Privacy and data handling.
+- Monitoring approach.
+- Change-management process.
+
+Customer-confidential approval records are retained in the authorised customer environment.
+
+## 6. Change Control During Execution
+
+Changes may arise during project execution.
+
+All changes will be managed through the approved customer change-management process. This includes recording the change, assessing its impact, obtaining applicable authorisation, tracking implementation and recording closure.
+
+Future changes do not automatically reopen completed WBS activities.
+
+## 7. Project Status and Evidence Rules
+
+1. T01, T02, T03 and T04 are completed.
+2. No approval or technical-review status remains outstanding for these completed work packages.
+3. Customer-confidential documents and approval evidence remain outside this public repository.
+4. Future changes are tracked separately through change control.
+5. This register reflects the Project Manager's confirmed project status.
+
+## 8. Document Control
+
+| Field | Value |
+|---|---|
+| Document Owner | Project Manager |
+| Version | 2.0 |
+| Status | Current |
+| Status Authority | Project Manager |
+| Evidence Location | Customer-controlled environment |
+| Repository Copy | Sanitised portfolio record |
