@@ -1,6 +1,6 @@
 # WBS Status Register – Current Project Baseline
 
-**Version:** 2.1  
+**Version:** 2.2  
 **Last Reviewed:** 20 December 2026  
 **Status Authority:** Project Manager  
 **Repository:** Sanitised project portfolio
@@ -12,7 +12,7 @@
 | T01 | Kick-off and Project Governance | COMPLETED |
 | T02 | Business Requirements and BRD | COMPLETED – APPROVED |
 | T03 | Scope Definition and Sign-off | COMPLETED – SIGNED |
-| T04 | Network, Asset, Access, Privacy, Monitoring and Change Readiness | IN PROGRESS |
+| T04 | Network, Asset, Access, Privacy, Monitoring and Change Readiness | COMPLETED – APPROVED |
 
 ## 2. T01 – Kick-off and Project Governance
 
@@ -34,9 +34,10 @@ The project scope document has been signed and completed, as confirmed for the p
 
 ## 5. T04 – Readiness and Customer Approvals
 
-**Status: IN PROGRESS**
+**Status: COMPLETED – APPROVED**
 
-T04 covers:
+Written customer approvals have been received for all six T04 approval areas:
+
 - Network scope and NetBox-related requirements.
 - Asset inventory.
 - Network and system access permissions.
@@ -44,7 +45,7 @@ T04 covers:
 - Monitoring approach.
 - Change-management process.
 
-Do not treat any of these approval areas as approved until the Project Manager confirms the actual written customer approval and supporting evidence. Customer-confidential approval records must remain in the authorised customer environment.
+The authoritative customer approval records and supporting evidence remain in the authorised customer-controlled environment. They are not included in this public repository. Individual future changes remain subject to the applicable customer change-control process.
 
 ## 6. Change Control During Execution
 
@@ -57,10 +58,9 @@ Future changes do not automatically reopen completed WBS activities.
 1. T01 is completed.
 2. T02 is completed and approved.
 3. T03 is completed and signed.
-4. T04 remains in progress until its exit criteria and approval evidence are verified.
-5. Do not infer approval or completion from a planned date, draft document or checklist.
-6. Customer-confidential documents and approval evidence remain outside this public repository.
-7. The review date is not a project milestone date and must not be used to change the delivery baseline.
+4. T04 is completed and approved; written customer approvals cover all six readiness areas.
+5. Customer-confidential approval records and evidence remain in the authorised customer environment and outside this public repository.
+6. The review date is not a project milestone date and must not be used to change the delivery baseline.
 
 ## 8. Baseline Dates – Controlled
 
@@ -79,8 +79,8 @@ These dates are retained exactly. Any change requires formal change control.
 | Field | Value |
 |---|---|
 | Document Owner | Project Manager |
-| Version | 2.1 |
-| Status | Current working register |
+| Version | 2.2 |
+| Status | Current approved status register |
 | Status Authority | Project Manager |
 | Last Reviewed | 20 December 2026 |
 | Evidence Location | Customer-controlled environment |
