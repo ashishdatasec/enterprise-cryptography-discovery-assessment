@@ -1,7 +1,7 @@
-# Network Cryptography Discovery and Assessment
+# Quantum Computing Impact on Enterprise Network Cryptography – Discovery & Post-Quantum Cryptography Readiness Assessment
 
 ## Project overview
-Project workspace for a network cryptography discovery and assessment engagement in the banking / financial services sector. The objective is to build an evidence-based inventory of observable cryptographic usage, validate findings, assess risks, and prepare a Post-Quantum Cryptography (PQC) readiness roadmap.
+Project delivery workspace for an enterprise network cryptography discovery and assessment engagement, focused on understanding the impact of quantum computing on current cryptographic usage and assessing Post-Quantum Cryptography (PQC) readiness. The work covers evidence-based discovery, technical validation, risk assessment and readiness planning.
 
 ## Planning baseline
 - Pre-sales and business analysis: 7–17 December 2026 (completed)
@@ -21,7 +21,7 @@ Project workspace for a network cryptography discovery and assessment engagement
 | T03 | Scope definition and sign-off | COMPLETED – SIGNED |
 | T04 | Network, asset, access, privacy, monitoring and change readiness | COMPLETED – APPROVED |
 
-The WBS baseline is the approved planning reference; individual execution tasks will be tracked separately in the WBS Status Register. T04 initial readiness approvals are complete. Ongoing access, asset and change controls continue during execution. The public repository does not contain customer-confidential approval records.
+The WBS baseline is the approved planning reference; individual execution tasks are tracked separately in the Execution Task Register. T04 initial readiness approvals are complete. Ongoing access, asset and change controls continue during execution. The public repository does not contain customer-confidential approval records.
 
 ## Scope at a glance
 - Approximately 5,000 employees across 12 offices in India
@@ -39,7 +39,7 @@ Requirements, architecture, project plan, sprint management, governance, RAID lo
 - Production access, active scanning and changes require customer authorisation.
 
 ## Document control
-- Last reviewed: 20 December 2026
+- Last reviewed: 21 December 2026
 - Review frequency: daily project document-control review
 - Review date is separate from the project baseline dates above.
 - Update the review date only when the document has actually been checked; update substantive content only when supported by confirmed project facts.
