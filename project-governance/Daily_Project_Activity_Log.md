@@ -13,7 +13,7 @@
 
 ## Purpose
 
-This log records day-to-day delivery progress, completed activities, decisions, deliverable updates, dependencies and next steps. Entries reflect activities confirmed during project execution.
+This log records day-to-day delivery progress, completed activities, decisions, deliverable updates, dependencies and next steps. The customer operates in Australia only; delivery management and coordination are performed remotely. The Delivery Manager / Project Manager leads the confirmed seven-role delivery team and owns governance, planning, RAID, stakeholder communication and reporting. Entries reflect activities confirmed during project execution.
 
 ## Daily Activity Record
 
@@ -86,3 +86,10 @@ Use one copy of this section for each subsequent working day.
 3. Record decisions, issues and actions with clear ownership.
 4. Update deliverable progress only when the relevant preparation, review or approval has actually taken place.
 5. Keep daily entries factual, concise and consistent with the project baseline.
+
+
+## Week 1 Summary — 21–27 December 2026
+
+**Completed on 21 December:** EX-001 to EX-004 (team availability and role coverage; internal mobilisation and scope review; communication and escalation routes; task, RAID, decision and action tracking).
+
+**Planned next:** EX-005 methodology and prerequisite review; EX-006 validation of permitted discovery sources and methods; EX-007 evidence handling and retention confirmation; EX-008 discovery data request and collection checklist. These remain planned until completion is confirmed.
