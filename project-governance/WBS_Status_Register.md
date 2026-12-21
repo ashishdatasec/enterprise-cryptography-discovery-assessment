@@ -3,7 +3,6 @@
 **Version:** 2.2  
 **Last Reviewed:** 20 December 2026  
 **Status Authority:** Project Manager  
-**Repository:** Sanitised project portfolio
 
 ## 1. Overall WBS Status
 
@@ -84,4 +83,4 @@ These dates are retained exactly. Any change requires formal change control.
 | Status Authority | Project Manager |
 | Last Reviewed | 20 December 2026 |
 | Evidence Location | Customer-controlled environment |
-| Repository Copy | Sanitised project portfolio record |
+| Repository Copy | Project status record |
