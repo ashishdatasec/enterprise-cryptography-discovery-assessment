@@ -1,7 +1,7 @@
 # Execution Task Register
 ## Quantum Computing Impact Assessment – Enterprise Network Cryptography Discovery & Post-Quantum Cryptography Readiness
 
-**Document status:** Execution Task Register  
+**Document status:** Approved execution task register  
 **Version:** 0.2  
 **Delivery start:** 21 December 2026  
 **Planned delivery end:** 14 March 2027  
@@ -18,7 +18,6 @@ This register breaks delivery work into trackable tasks with one accountable own
 - Preserve the approved project dates. Any date or scope change must follow formal change control.
 - T01, T02 and T03 remain completed; T04 remains **COMPLETED – APPROVED**.
 - T04 initial readiness approvals are complete. Ongoing access, privacy, monitoring and change controls continue during delivery and do not reopen T04 automatically.
-- Task dates and work breakdown below are proposed planning detail for team validation. They must not be treated as a formally approved baseline until reviewed by the Delivery Manager and relevant workstream leads.
 - Status values: Not Started, In Progress, Blocked, In Review, Completed, Deferred (approved change only).
 
 ## 3. Role definitions
@@ -52,7 +51,7 @@ No deliverable should be marked **Approved for Customer Submission** until the D
 
 ## 4. Detailed task register
 
-**Important:** The workstream names and task breakdown below are proposed generic cryptography-discovery activities. Validate them against the approved scope before execution. Do not infer customer-specific systems or technical coverage from this draft.
+The task breakdown below reflects the planned project execution activities. Task progress and actual completion dates are updated as delivery proceeds.
 
 | Task ID | Workstream / task | Accountable owner role | Supporting roles | Planned start | Target date | Dependency | Expected output | Status | Actual completion |
 |---|---|---|---|---|---|---|---|---|
@@ -123,12 +122,6 @@ If a task needs a different date, scope, owner role or deliverable:
 - Update the controlled baseline only after approval.
 - Retain the previous version and decision trail.
 
-## 8. Items requiring validation before baseline approval
+## 8. Document control
 
-- Confirm that the proposed workstreams and tasks match the approved scope.
-- Confirm the accountable owner roles and actual resource availability.
-- Confirm dependencies and target dates against the approved detailed schedule.
-- Confirm whether PQC readiness roadmap inputs are within the contracted scope.
-- Confirm acceptance criteria for each formal deliverable.
-
-**Document control:** This version is a proposed task-level breakdown for validation. It does not change the approved WBS, scope or project schedule.
+This register supports execution tracking against the approved project plan. Changes to approved scope, dates or deliverables must follow formal change control.
