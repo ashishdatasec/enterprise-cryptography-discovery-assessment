@@ -44,6 +44,32 @@ T04 initial readiness approvals are complete. Ongoing access, asset and change c
 - Planned next: methodology and technical-prerequisite review; validate permitted discovery sources and collection methods; confirm evidence handling and retention controls; prepare discovery collection checklist.
 - Weekly status: Week 1 is in progress. Only confirmed completed tasks are shown as completed.
 
+
+
+## Interview and portfolio view
+
+This repository is a sanitised project portfolio demonstrating delivery leadership for an enterprise security assessment. It is not a claim that the full engagement is complete.
+
+- [Project case study](PROJECT_CASE_STUDY_INTERVIEW.md) – business context, scope, delivery model, my role, governance and planned outputs.
+- [Interview preparation guide](INTERVIEW_PREPARATION_GUIDE.md) – concise project narrative, likely HR/hiring-manager questions and technical concepts relevant to a Project Manager.
+- [WBS status register](project-governance/WBS_Status_Register.md)
+- [Execution task register](project-governance/Execution_Task_Register.md)
+- [Daily project activity log](project-governance/Daily_Project_Activity_Log.md)
+- [Deliverable review and approval register](project-governance/Deliverable_Review_and_Approval_Register.md)
+- [T04 approval and access readiness status](project-governance/T04_Approval_and_Access_Readiness_Pack.md)
+
+## What this portfolio demonstrates
+
+- Remote delivery leadership for an Australian-only customer engagement.
+- Coordination of a seven-role specialist delivery team.
+- Governance, schedule, RAID, customer communication, dependency and change control.
+- Clear separation between project management accountability and specialist technical ownership.
+- Security-conscious delivery boundaries and evidence-based reporting.
+
+**Status discipline:** Delivery is ongoing. Only T01–T04 and EX-001–EX-004 are currently recorded as completed in the project registers. Later technical outputs are planned or in progress and must not be presented as completed outcomes.
+
+**Confidentiality:** Customer identity, detailed asset counts, infrastructure identifiers, security evidence and customer-controlled approvals are excluded from this public portfolio.
+
 ## Repository contents
 - Business Requirements Document and Solution Architecture
 - Delivery Plan and RACI Matrix
