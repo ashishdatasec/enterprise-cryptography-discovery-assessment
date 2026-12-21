@@ -2,11 +2,12 @@
 ## Enterprise Cryptography Discovery & Assessment
 
 **Document status:** Working Draft – for delivery-team validation  
-**Version:** 0.1  
+**Version:** 0.2  
 **Delivery start:** 21 December 2026  
 **Planned delivery end:** 14 March 2027  
 **Hypercare / operational handover:** 15 March – 4 April 2027  
-**Project kickoff:** 18 December 2026
+**Project kickoff:** 18 December 2026  
+**Last updated:** 21 December 2026
 
 > **Confidentiality note:** This is a sanitised working document. Do not add customer names, internal hostnames, IP addresses, network diagrams, asset identifiers, credentials, raw packet captures, sensitive cryptographic configurations, or customer evidence. Keep such information only in the authorised customer-controlled repository.
 
@@ -35,18 +36,18 @@ This register breaks delivery work into trackable tasks with one accountable own
 | Customer Network / Service Owner | Customer-side access coordination, technical validation and operational decisions |
 | Quality Reviewer / Technical Lead | Independent technical review and deliverable quality check |
 
-One role is assigned as the accountable task owner. Supporting roles may contribute, but accountability remains with the named owner role. Actual individual names can be maintained in the customer-controlled copy if required.
+The delivery owner pool is accepted for this working draft. Customer-side owners remain dependencies and validators, not members of the delivery-team owner pool. One role is assigned as the accountable task owner. Supporting roles may contribute, but accountability remains with the named owner role. Actual individual names can be maintained in the customer-controlled copy if required.
 
 ## 4. Detailed task register
 
 **Important:** The workstream names and task breakdown below are proposed generic cryptography-discovery activities. Validate them against the approved scope before execution. Do not infer customer-specific systems or technical coverage from this draft.
 
-| Task ID | Workstream / task | Accountable owner role | Supporting roles | Planned start | Target date | Dependency | Expected output | Initial status |
+| Task ID | Workstream / task | Accountable owner role | Supporting roles | Planned start | Target date | Dependency | Expected output | Status | Actual completion |
 |---|---|---|---|---|---|---|---|---|
-| EX-001 | Confirm delivery team availability and role coverage | Delivery Manager / Project Manager | Technical Lead | 21-Dec-2026 | 21-Dec-2026 | T01–T04 complete | Team responsibility and availability record | Not Started |
-| EX-002 | Conduct internal delivery mobilisation and review approved scope boundaries | Delivery Manager / Project Manager | Technical Lead, Customer Service Owner | 21-Dec-2026 | 21-Dec-2026 | T03, T04 | Mobilisation notes and scope boundary checklist | Not Started |
-| EX-003 | Confirm customer-approved communication and escalation routes | Delivery Manager / Project Manager | Customer Service Owner | 21-Dec-2026 | 22-Dec-2026 | T01, T04 | Communication and escalation route confirmation | Not Started |
-| EX-004 | Set up sanitised task, RAID, decision and action tracking | Delivery Manager / Project Manager | Technical Lead | 21-Dec-2026 | 22-Dec-2026 | EX-001 | Live delivery registers | Not Started |
+| EX-001 | Confirm delivery team availability and role coverage | Delivery Manager / Project Manager | Technical Lead | 21-Dec-2026 | 21-Dec-2026 | T01–T04 complete | Team responsibility and availability record | Completed | 21-Dec-2026 |
+| EX-002 | Conduct internal delivery mobilisation and review approved scope boundaries | Delivery Manager / Project Manager | Technical Lead, Customer Service Owner | 21-Dec-2026 | 21-Dec-2026 | T03, T04 | Mobilisation notes and scope boundary checklist | Completed | 21-Dec-2026 |
+| EX-003 | Confirm customer-approved communication and escalation routes | Delivery Manager / Project Manager | Customer Service Owner | 21-Dec-2026 | 22-Dec-2026 | T01, T04 | Communication and escalation route confirmation | Completed | 21-Dec-2026 |
+| EX-004 | Set up sanitised task, RAID, decision and action tracking | Delivery Manager / Project Manager | Technical Lead | 21-Dec-2026 | 22-Dec-2026 | EX-001 | Live delivery registers | Completed | 21-Dec-2026 |
 | EX-005 | Review approved discovery methodology and technical prerequisites | Technical Lead | Network Discovery Engineer, Cryptography / PKI SME, Security Analyst | 22-Dec-2026 | 23-Dec-2026 | T02, T03, T04 | Methodology review record and prerequisite checklist | Not Started |
 | EX-006 | Validate permitted discovery sources and collection methods with customer owners | Network Discovery Engineer | Customer Network / Service Owner, Security Analyst | 22-Dec-2026 | 24-Dec-2026 | T04, EX-005 | Approved source/method confirmation (no sensitive details in this register) | Not Started |
 | EX-007 | Confirm evidence handling, retention and secure transfer process | Security Analyst | Delivery Manager / Project Manager, Customer Service Owner | 22-Dec-2026 | 24-Dec-2026 | T04 | Evidence handling procedure confirmation | Not Started |
