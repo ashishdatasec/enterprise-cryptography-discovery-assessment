@@ -47,33 +47,33 @@ Items marked Completed reflect the current project status. Future deliverables r
 | DA-002 | T02 – Business analysis / scope output | Delivery Manager / Project Manager | Completed / as recorded in project governance | Completed / as recorded | Completed / as recorded | Completed | T02 confirmed completed and approved |
 | DA-003 | T03 – Scope definition and sign-off | Delivery Manager / Project Manager | Completed / as recorded in project governance | Completed / as recorded | Completed / as recorded | Completed | T03 confirmed completed and signed |
 | DA-004 | T04 – Approval and access readiness pack | Delivery Manager / Project Manager | Completed / as recorded in project governance | Completed / as recorded | Completed / as recorded | Completed | T04 confirmed COMPLETED – APPROVED; six approval areas have written approval |
-| DA-005 | Discovery methodology and technical prerequisite checklist | Technical Lead | Pending | Pending | Pending | Pending | Proposed preparation window: 22–23 Dec 2026 |
-| DA-006 | Permitted discovery sources and collection-method confirmation | Network Discovery Engineer | Pending | Pending | Pending | Pending | Proposed window: 22–24 Dec 2026 |
-| DA-007 | Evidence handling, retention and secure-transfer procedure confirmation | Security Analyst | Pending | Pending | Pending | Pending | Proposed window: 22–24 Dec 2026 |
-| DA-008 | Discovery data request and collection checklist | Network Discovery Engineer | Pending | Pending | Pending | Pending | Proposed window: 23–28 Dec 2026 |
-| DA-009 | Technical validation workshop schedule | Delivery Manager / Project Manager | Pending | Pending | Pending | Pending | Proposed window: 23–28 Dec 2026 |
-| DA-010 | Network architecture and traffic-flow review output | Network Architect | Pending | Pending | Pending | Pending | Proposed window: 28 Dec 2026 – 4 Jan 2027 |
-| DA-011 | Cryptographic protocol and service-source review output | Cryptography / PKI SME | Pending | Pending | Pending | Pending | Proposed window: 28 Dec 2026 – 6 Jan 2027 |
-| DA-012 | Certificate and PKI lifecycle review output | Cryptography / PKI SME | Pending | Pending | Pending | Pending | Proposed window: 4–8 Jan 2027 |
-| DA-013 | Cryptography-related monitoring and logging coverage assessment | SIEM / Monitoring Engineer | Pending | Pending | Pending | Pending | Proposed window: 4–8 Jan 2027 |
-| DA-014 | Consolidated discovery observations and data-gap log | Security Analyst | Pending | Pending | Pending | Pending | Proposed window: 7–13 Jan 2027 |
-| DA-015 | Technical observation validation record | Technical Lead | Pending | Pending | Pending | Pending | Proposed window: 11–15 Jan 2027 |
-| DA-016 | Cryptographic protocol, algorithm and configuration risk assessment | Cryptography / PKI SME | Pending | Pending | Pending | Pending | Proposed window: 14–22 Jan 2027 |
-| DA-017 | Certificate, key-management and lifecycle risk assessment | Cryptography / PKI SME | Pending | Pending | Pending | Pending | Proposed window: 18–27 Jan 2027 |
-| DA-018 | Monitoring and detection gap assessment | SIEM / Monitoring Engineer | Pending | Pending | Pending | Pending | Proposed window: 18–27 Jan 2027 |
-| DA-019 | Consolidated findings register and evidence-reference index | Security Analyst | Pending | Pending | Pending | Pending | Proposed window: 25–29 Jan 2027 |
-| DA-020 | Technical findings review and disposition record | Technical Lead | Pending | Pending | Pending | Pending | Proposed window: 1–5 Feb 2027 |
-| DA-021 | Customer findings-validation workshop record | Delivery Manager / Project Manager | Pending | Pending | Pending | Pending | Proposed window: 8–12 Feb 2027 |
-| DA-022 | Updated findings register after validation | Security Analyst | Pending | Pending | Pending | Pending | Proposed window: 11–17 Feb 2027 |
-| DA-023 | Prioritised remediation recommendations | Technical Lead | Pending | Pending | Pending | Pending | Proposed window: 15–22 Feb 2027 |
-| DA-024 | PQC readiness considerations / roadmap inputs | Cryptography / PKI SME | Pending | Pending | Pending | Pending | Proposed window: 18–26 Feb 2027; confirm contractual scope first |
-| DA-025 | Draft assessment report and executive summary | Delivery Manager / Project Manager | Pending | Pending | Pending | Pending | Proposed window: 22 Feb – 3 Mar 2027 |
-| DA-026 | Final assessment report | Delivery Manager / Project Manager | Pending | Pending | Pending | Pending | Proposed review: 4–8 Mar 2027 |
-| DA-027 | Final findings and recommendations presentation / readout | Delivery Manager / Project Manager | Pending | Pending | Pending | Pending | Proposed window: 9–11 Mar 2027 |
-| DA-028 | Formal deliverable acceptance and residual-action record | Delivery Manager / Project Manager | Pending | Pending | Pending | Pending | Proposed window: 11–14 Mar 2027 |
-| DA-029 | Operational handover and knowledge-transfer pack | Delivery Manager / Project Manager | Pending | Pending | Pending | Pending | Proposed window: 15–26 Mar 2027 |
-| DA-030 | Hypercare issue and action summary | Delivery Manager / Project Manager | Pending | Pending | Pending | Pending | Proposed window: 15 Mar – 2 Apr 2027 |
-| DA-031 | Project closure report and residual ownership confirmation | Delivery Manager / Project Manager | Pending | Pending | Pending | Pending | Proposed window: 3–4 Apr 2027 |
+| DA-005 | Discovery methodology and technical prerequisite checklist | Technical Lead | Pending | Pending | Pending | Pending | Planned preparation window: 22–23 Dec 2026 |
+| DA-006 | Permitted discovery sources and collection-method confirmation | Network Discovery Engineer | Pending | Pending | Pending | Pending | Planned window: 22–24 Dec 2026 |
+| DA-007 | Evidence handling, retention and secure-transfer procedure confirmation | Security Analyst | Pending | Pending | Pending | Pending | Planned window: 22–24 Dec 2026 |
+| DA-008 | Discovery data request and collection checklist | Network Discovery Engineer | Pending | Pending | Pending | Pending | Planned window: 23–28 Dec 2026 |
+| DA-009 | Technical validation workshop schedule | Delivery Manager / Project Manager | Pending | Pending | Pending | Pending | Planned window: 23–28 Dec 2026 |
+| DA-010 | Network architecture and traffic-flow review output | Network Architect | Pending | Pending | Pending | Pending | Planned window: 28 Dec 2026 – 4 Jan 2027 |
+| DA-011 | Cryptographic protocol and service-source review output | Cryptography / PKI SME | Pending | Pending | Pending | Pending | Planned window: 28 Dec 2026 – 6 Jan 2027 |
+| DA-012 | Certificate and PKI lifecycle review output | Cryptography / PKI SME | Pending | Pending | Pending | Pending | Planned window: 4–8 Jan 2027 |
+| DA-013 | Cryptography-related monitoring and logging coverage assessment | SIEM / Monitoring Engineer | Pending | Pending | Pending | Pending | Planned window: 4–8 Jan 2027 |
+| DA-014 | Consolidated discovery observations and data-gap log | Security Analyst | Pending | Pending | Pending | Pending | Planned window: 7–13 Jan 2027 |
+| DA-015 | Technical observation validation record | Technical Lead | Pending | Pending | Pending | Pending | Planned window: 11–15 Jan 2027 |
+| DA-016 | Cryptographic protocol, algorithm and configuration risk assessment | Cryptography / PKI SME | Pending | Pending | Pending | Pending | Planned window: 14–22 Jan 2027 |
+| DA-017 | Certificate, key-management and lifecycle risk assessment | Cryptography / PKI SME | Pending | Pending | Pending | Pending | Planned window: 18–27 Jan 2027 |
+| DA-018 | Monitoring and detection gap assessment | SIEM / Monitoring Engineer | Pending | Pending | Pending | Pending | Planned window: 18–27 Jan 2027 |
+| DA-019 | Consolidated findings register and evidence-reference index | Security Analyst | Pending | Pending | Pending | Pending | Planned window: 25–29 Jan 2027 |
+| DA-020 | Technical findings review and disposition record | Technical Lead | Pending | Pending | Pending | Pending | Planned window: 1–5 Feb 2027 |
+| DA-021 | Customer findings-validation workshop record | Delivery Manager / Project Manager | Pending | Pending | Pending | Pending | Planned window: 8–12 Feb 2027 |
+| DA-022 | Updated findings register after validation | Security Analyst | Pending | Pending | Pending | Pending | Planned window: 11–17 Feb 2027 |
+| DA-023 | Prioritised remediation recommendations | Technical Lead | Pending | Pending | Pending | Pending | Planned window: 15–22 Feb 2027 |
+| DA-024 | PQC readiness considerations / roadmap inputs | Cryptography / PKI SME | Pending | Pending | Pending | Pending | Planned window: 18–26 Feb 2027 |
+| DA-025 | Draft assessment report and executive summary | Delivery Manager / Project Manager | Pending | Pending | Pending | Pending | Planned window: 22 Feb – 3 Mar 2027 |
+| DA-026 | Final assessment report | Delivery Manager / Project Manager | Pending | Pending | Pending | Pending | Planned review: 4–8 Mar 2027 |
+| DA-027 | Final findings and recommendations presentation / readout | Delivery Manager / Project Manager | Pending | Pending | Pending | Pending | Planned window: 9–11 Mar 2027 |
+| DA-028 | Formal deliverable acceptance and residual-action record | Delivery Manager / Project Manager | Pending | Pending | Pending | Pending | Planned window: 11–14 Mar 2027 |
+| DA-029 | Operational handover and knowledge-transfer pack | Delivery Manager / Project Manager | Pending | Pending | Pending | Pending | Planned window: 15–26 Mar 2027 |
+| DA-030 | Hypercare issue and action summary | Delivery Manager / Project Manager | Pending | Pending | Pending | Pending | Planned window: 15 Mar – 2 Apr 2027 |
+| DA-031 | Project closure report and residual ownership confirmation | Delivery Manager / Project Manager | Pending | Pending | Pending | Pending | Planned window: 3–4 Apr 2027 |
 
 ## 5. Current position as at 21 December 2026
 
