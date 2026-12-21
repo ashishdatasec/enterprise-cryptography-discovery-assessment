@@ -11,7 +11,7 @@
 
 ## 1. Purpose
 
-This register breaks delivery work into trackable tasks with one accountable owner role, planned dates, dependencies, outputs and status. It is a working execution tracker, not a replacement for the approved Delivery Plan or WBS baseline.
+This register breaks delivery work into trackable tasks with one accountable owner role, planned dates, dependencies, outputs and status. It supports day-to-day execution tracking and does not replace the approved Delivery Plan or WBS baseline.
 
 ## 2. Baseline controls
 
@@ -25,7 +25,7 @@ This register breaks delivery work into trackable tasks with one accountable own
 
 | Role | Primary accountability |
 |---|---|
-| Delivery Manager / Project Manager | Plan, coordination, RAID, customer governance, decisions, reporting and acceptance tracking |
+| Delivery Manager / Project Manager | Overall delivery accountability, planning, coordination, RAID, customer governance, decisions, reporting, acceptance tracking and final approval |
 | Network Discovery Engineer | Network discovery approach, approved data collection and network-flow analysis |
 | Network Architect | Network topology interpretation, segmentation and traffic-path validation |
 | Cryptography / PKI SME | Cryptographic protocol, certificate, key-management and cryptographic-use analysis |
@@ -33,9 +33,9 @@ This register breaks delivery work into trackable tasks with one accountable own
 | SIEM / Monitoring Engineer | Approved log/telemetry review and monitoring-use-case assessment |
 | Customer Network / Service Owner | Customer-side access coordination, technical validation and operational decisions |
 | Technical Lead | First-line technical review of work products, technical accuracy, completeness and evidence traceability |
-| Delivery Manager / Project Manager | Final decision-maker and approver; confirms delivery quality, scope alignment and readiness for customer submission; provides final sign-off |
 
-The delivery owner pool is accepted for this working draft. Customer-side owners remain dependencies and validators, not members of the delivery-team owner pool. One role is assigned as the accountable task owner. Supporting roles may contribute, but accountability remains with the named owner role. Actual individual names can be maintained in the customer-controlled copy if required.
+
+The delivery owner pool is accepted for the project. Customer-side owners remain dependencies and validators, not members of the delivery-team owner pool. One role is assigned as the accountable task owner. Supporting roles may contribute, but accountability remains with the named owner role. Actual individual names can be maintained in the customer-controlled copy if required.
 
 
 ## 3A. Deliverable review and approval workflow
@@ -58,7 +58,7 @@ No deliverable should be marked **Approved for Customer Submission** until the D
 |---|---|---|---|---|---|---|---|---|
 | EX-001 | Confirm delivery team availability and role coverage | Delivery Manager / Project Manager | Technical Lead | 21-Dec-2026 | 21-Dec-2026 | T01–T04 complete | Team responsibility and availability record | Completed | 21-Dec-2026 |
 | EX-002 | Conduct internal delivery mobilisation and review approved scope boundaries | Delivery Manager / Project Manager | Technical Lead, Customer Network / Service Owner | 21-Dec-2026 | 21-Dec-2026 | T03, T04 | Mobilisation notes and scope boundary checklist | Completed | 21-Dec-2026 |
-| EX-003 | Confirm customer-approved communication and escalation routes | Delivery Manager / Project Manager | Customer Service Owner | 21-Dec-2026 | 22-Dec-2026 | T01, T04 | Communication and escalation route confirmation | Completed | 21-Dec-2026 |
+| EX-003 | Confirm customer-approved communication and escalation routes | Delivery Manager / Project Manager | Customer Network / Service Owner | 21-Dec-2026 | 22-Dec-2026 | T01, T04 | Communication and escalation route confirmation | Completed | 21-Dec-2026 |
 | EX-004 | Set up task, RAID, decision and action tracking | Delivery Manager / Project Manager | Technical Lead | 21-Dec-2026 | 22-Dec-2026 | EX-001 | Live delivery registers | Completed | 21-Dec-2026 |
 | EX-005 | Review approved discovery methodology and technical prerequisites | Technical Lead | Network Discovery Engineer, Cryptography / PKI SME, Security Analyst | 22-Dec-2026 | 23-Dec-2026 | T02, T03, T04 | Methodology review record and prerequisite checklist | Not Started |
 | EX-006 | Validate permitted discovery sources and collection methods with customer owners | Network Discovery Engineer | Customer Network / Service Owner, Security Analyst | 22-Dec-2026 | 24-Dec-2026 | T04, EX-005 | Approved source/method confirmation (no sensitive details in this register) | Not Started |
