@@ -45,7 +45,7 @@ A deliverable must not be marked **Approved** or **Submitted** unless that event
 |---|---|---|---|---|---|---|---|
 | DA-001 | T01 – Project initiation / governance output | Delivery Manager / Project Manager | Completed / as recorded in project governance | Completed / as recorded | Completed / as recorded | Completed | T01 confirmed complete |
 | DA-002 | T02 – Business analysis / scope output | Delivery Manager / Project Manager | Completed / as recorded in project governance | Completed / as recorded | Completed / as recorded | Completed | T02 confirmed completed and approved |
-| DA-003 | T03 – Kickoff governance / stakeholder and communication output | Delivery Manager / Project Manager | Completed / as recorded in project governance | Completed / as recorded | Completed / as recorded | Completed | T03 confirmed completed and signed |
+| DA-003 | T03 – Scope definition and sign-off | Delivery Manager / Project Manager | Completed / as recorded in project governance | Completed / as recorded | Completed / as recorded | Completed | T03 confirmed completed and signed |
 | DA-004 | T04 – Approval and access readiness pack | Delivery Manager / Project Manager | Completed / as recorded in project governance | Completed / as recorded | Completed / as recorded | Completed | T04 confirmed COMPLETED – APPROVED; six approval areas have written approval |
 | DA-005 | Discovery methodology and technical prerequisite checklist | Technical Lead | Pending | Pending | Pending | Pending | Proposed preparation window: 22–23 Dec 2026 |
 | DA-006 | Permitted discovery sources and collection-method confirmation | Network Discovery Engineer | Pending | Pending | Pending | Pending | Proposed window: 22–24 Dec 2026 |
