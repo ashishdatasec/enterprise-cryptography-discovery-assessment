@@ -29,8 +29,14 @@ The WBS baseline is the approved planning reference; individual execution tasks 
 - Hybrid on-premises, corporate network and selected cloud environment
 - Passive network metadata, certificate/configuration evidence, inventory, validation, risk assessment and PQC readiness roadmap
 
-## Repository areas
-Requirements, architecture, project plan, sprint management, governance, RAID logs, change requests, testing and UAT, reports, handover and hypercare, and releases. Folders will be created when actual files are added; no placeholder records will be created.
+## Repository contents
+- Business Requirements Document and architecture
+- Delivery Plan and RACI Matrix
+- WBS Status Register
+- Execution Task Register
+- Daily Project Activity Log
+- Deliverable Review and Approval Register
+- T04 Approval and Access Readiness Pack
 
 ## Working principles
 - Record only work actually completed and decisions actually made.
