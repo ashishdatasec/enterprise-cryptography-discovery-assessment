@@ -7,7 +7,7 @@
 **Delivery period:** 21 December 2026 – 14 March 2027  
 **Hypercare / operational handover:** 15 March – 4 April 2027
 
-> **Confidentiality:** This is a sanitised portfolio register. Do not place customer names, confidential deliverable contents, internal system details, evidence, signatures, or sensitive approval records in this public repository. Keep source deliverables and formal customer approvals in the authorised customer-controlled environment. This register records only safe metadata and status.
+> **Confidentiality:** This is a sanitised portfolio register. Do not place customer names, confidential deliverable contents, internal system details, evidence, actual signature images, or sensitive approval records in this public repository. Record only a non-sensitive approval reference here; retain the digital signature and formal approval record in the authorised customer-controlled environment. Keep source deliverables and formal customer approvals in the authorised customer-controlled environment. This register records only safe metadata and status.
 
 ## 1. Purpose
 
@@ -17,7 +17,7 @@ This register tracks the preparation, technical review, final Delivery Manager a
 
 1. **Preparation:** Assigned owner prepares the deliverable and stores the source material in the authorised customer-controlled environment.
 2. **Technical Lead review:** Technical Lead checks technical accuracy, completeness, scope alignment and evidence traceability. Comments must be resolved or formally recorded.
-3. **Final approval:** Delivery Manager / Project Manager is the final decision-maker. The Delivery Manager confirms delivery quality and readiness for customer submission and provides final sign-off.
+3. **Final approval:** The **Delivery Manager and Final Approver** is the final decision-maker. The Delivery Manager confirms delivery quality and readiness for customer submission and provides final sign-off using their digital signature (digital pen) or an authorised approval reference.
 4. **Customer submission:** Submission takes place only after the Delivery Manager's approval.
 5. **Status update:** The register is updated with version, review status, approval date and submission status. Do not upload customer-confidential content or signatures here.
 
@@ -92,7 +92,8 @@ For each update, record:
 - Prepared by (role) and preparation date
 - Technical Lead reviewer and review date
 - Review outcome and open comments
-- Delivery Manager decision, sign-off date and version approved
+- Final approver title: **Delivery Manager and Final Approver**
+- Delivery Manager's digital signature (digital pen) or authorised approval reference, sign-off date and version approved
 - Customer submission date and safe reference number
 - Customer acceptance date / status, where applicable
 - Link or reference to the controlled customer repository (do not expose restricted links publicly)
@@ -102,5 +103,6 @@ For each update, record:
 | Version | Date | Change |
 |---|---|---|
 | 1.0 | 21-Dec-2026 | Initial approval register created with completed T01–T04 items and pending future deliverables |
+| 1.1 | 21-Dec-2026 | Confirmed final approval title as Delivery Manager and Final Approver; added digital signature / approval-reference recording method |
 
 **Document control:** This is a live status register. Update it as work progresses. Do not backdate approvals or mark a deliverable complete based only on a planned date or a completed preparation task.
