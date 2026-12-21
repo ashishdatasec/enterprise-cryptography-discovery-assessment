@@ -3,11 +3,11 @@
 **Version:** 1.2  
 **WBS:** T04  
 **Overall Status:** COMPLETED – APPROVED  
-**Last Reviewed:** 20 December 2026
+**Last Reviewed:** 21 December 2026
 
 ## 1. Purpose
 
-This document records completion of the customer approval and access-readiness work package required for the Network Cryptography Discovery & Assessment engagement.
+This document records completion of the customer approval and access-readiness work package required for the Quantum Computing Impact on Enterprise Network Cryptography – Discovery & Post-Quantum Cryptography Readiness Assessment engagement.
 
 All six T04 customer approval areas have written approvals. 
 
@@ -78,6 +78,6 @@ The T04 exit criteria are met:
 | Approval Authority | Relevant customer authorities |
 | Version | 1.2 |
 | Status | Completed – approved |
-| Last Reviewed | 20 December 2026 |
+| Last Reviewed | 21 December 2026 |
 | Evidence Location | Authorised customer-controlled environment |
 | Repository Copy | Project status record |
