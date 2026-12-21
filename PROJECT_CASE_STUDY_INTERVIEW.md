@@ -4,7 +4,7 @@
 
 - **Engagement type:** Real customer project; delivery is ongoing
 - **Industry:** Banking and financial services
-- **Customer geography:** Australia only; the Delivery Partner manages the engagement remotely
+- **Customer geography:** Australia and New Zealand; I am directly engaged by the customer as an independent consultant
 - **Engagement:** Enterprise network cryptography discovery and post-quantum cryptography (PQC) readiness assessment
 - **Duration:** 12-week delivery (21 Dec 2026–14 Mar 2027) plus 3-week hypercare and operational handover (15 Mar–4 Apr 2027)
 - **Delivery approach:** Six two-week Agile sprints, supported by project governance and formal change control
@@ -12,7 +12,7 @@
 
 ## Purpose of this case study
 
-This case study documents a real customer engagement that I am managing as Delivery Manager / Project Manager. The GitHub repository is my personal professional portfolio record of the project; it is not a simulation, sample exercise or hypothetical scenario. The information presented here is limited to details suitable for professional discussion and does not disclose customer identity or restricted operational information.
+This case study documents a real customer engagement that I am managing as Delivery Manager / Project Manager. The GitHub repository is my personal professional portfolio record of the project. The information presented here is limited to details suitable for professional discussion and does not disclose customer identity or restricted operational information.
 
 ## Business challenge
 
@@ -39,7 +39,7 @@ Customer Network / Service Owners provide access coordination, technical validat
 - T01 – Kick-off and project governance: completed
 - T02 – Business requirements and BRD: completed / approved
 - T03 – Scope definition and sign-off: completed / signed
-- T04 – Network, asset, access, privacy, monitoring and change readiness: completed / approved; written approvals cover six areas and remain in the customer-controlled environment
+- T04 – Network, asset, access, privacy, monitoring and change readiness: completed / approved within the approved T04 planning window (21 December 2026–3 January 2027); individual approval dates are not listed publicly, and written approvals remain in the customer-controlled environment
 - EX-001 to EX-004: completed on 21 Dec 2026 (team availability, internal mobilisation/scope review, communication/escalation routes, and task/RAID/decision/action tracking)
 - Subsequent execution tasks remain governed by the live task register and are not represented here as completed.
 
@@ -53,11 +53,11 @@ Customer Network / Service Owners provide access coordination, technical validat
 
 Cryptographic inventory with provenance/confidence; coverage and visibility-gap register; validated observations; cryptographic risk assessment; prioritised PQC readiness roadmap; technical and executive reporting; UAT and handover records. These are planned deliverables, not claims of completed outcomes.
 
-## Interview positioning
+## What this project demonstrates
 
 **What this real project demonstrates:** remote delivery leadership, multi-specialist team coordination, governance across customer/vendor boundaries, scope and change control, risk/dependency management, deliverable assurance and the ability to manage a technically complex security assessment without overstating personal engineering involvement.
 
-**Related project records:** interview guide, WBS status register, execution task register, daily activity log, deliverable review register and T04 readiness status pack. Customer-controlled approval evidence and restricted operational details are not included.
+**Related project records:** WBS status register, execution task register, daily activity log, deliverable review register and T04 readiness status pack. Customer-controlled approval evidence and restricted operational details are not included.
 
 ## Confidentiality note
 
