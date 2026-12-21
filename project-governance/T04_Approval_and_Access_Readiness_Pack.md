@@ -1,6 +1,6 @@
 # T04 – Approval and Access Readiness Pack
 
-**Version:** 1.2  
+**Version:** 1.3  
 **WBS:** T04  
 **Overall Status:** COMPLETED – APPROVED  
 **Last Reviewed:** 21 December 2026
@@ -9,7 +9,7 @@
 
 This document records completion of the customer approval and access-readiness work package required for the Quantum Computing Impact Assessment – Enterprise Network Cryptography Discovery & Post-Quantum Cryptography Readiness engagement.
 
-All six T04 customer approval areas have written approvals. 
+All six T04 customer approval areas have written approvals received within the approved T04 planning window (21 December 2026–3 January 2027). Individual approval dates are not listed in this public record. 
 
 ## 2. Customer Approval Register
 
@@ -70,7 +70,18 @@ The T04 exit criteria are met:
 
 **T04 Overall Status: COMPLETED – APPROVED**
 
-## 10. Document Control
+## 10. Timeline and approval record
+
+The approved T04 planning window is 21 December 2026–3 January 2027. The six approval areas are recorded as approved within this window. This public portfolio record does not assign separate dates to individual approvals; authoritative approval records remain in the customer-controlled environment.
+
+## 11. Change History
+
+| Version | Date | Change |
+|---|---|---|
+| 1.2 | 21 December 2026 | Previous T04 readiness status pack |
+| 1.3 | 21 December 2026 | Added approval timing against the approved T04 planning window; no individual approval dates published |
+
+## 12. Document Control
 
 | Field | Value |
 |---|---|
