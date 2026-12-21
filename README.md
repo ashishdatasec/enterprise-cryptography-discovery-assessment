@@ -1,17 +1,20 @@
 # Quantum Computing Impact Assessment – Enterprise Network Cryptography Discovery & Post-Quantum Cryptography Readiness
 
 ## Project overview
-Project delivery workspace for an enterprise network cryptography discovery and assessment engagement, focused on understanding the impact of quantum computing on current cryptographic usage and assessing Post-Quantum Cryptography (PQC) readiness. The work covers evidence-based discovery, technical validation, risk assessment and readiness planning.
+Project delivery workspace for an Australian financial services organisation operating in Australia only. The engagement is managed remotely by the Delivery Partner. It focuses on understanding the impact of quantum computing on current cryptographic usage and assessing Post-Quantum Cryptography (PQC) readiness through evidence-based discovery, technical validation, risk assessment and readiness planning.
+
+## My role
+Delivery Manager / Project Manager: remotely lead and coordinate the confirmed seven-role delivery team; own the plan, schedule, RAID, customer governance, stakeholder communication, decisions, deliverable review and reporting, and final delivery-quality approval. Technical discovery and specialist conclusions are produced and reviewed by the Technical Lead and assigned specialists.
 
 ## Planning baseline
 - Pre-sales and business analysis: 7–17 December 2026 (completed)
 - Customer kick-off: 18 December 2026 (held)
 - Formal delivery start: 21 December 2026
-- Estimated 12-week delivery: 21 December 2026–14 March 2027
-- Estimated 3-week hypercare and operational handover: 15 March–4 April 2027
-- Total estimated engagement: 15 weeks
+- 12-week delivery: 21 December 2026–14 March 2027
+- 3-week hypercare and operational handover: 15 March–4 April 2027
+- Total engagement: 15 weeks
 
-**Baseline control:** These dates are retained as approved planning dates. Do not shift them through routine document maintenance. Any baseline change requires formal change control.
+**Baseline control:** These dates are retained as approved planning dates. Any baseline change requires formal change control.
 
 ## Confirmed work-package status
 | WBS | Activity | Current status |
@@ -21,22 +24,28 @@ Project delivery workspace for an enterprise network cryptography discovery and 
 | T03 | Scope definition and sign-off | COMPLETED – SIGNED |
 | T04 | Network, asset, access, privacy, monitoring and change readiness | COMPLETED – APPROVED |
 
-The WBS baseline is the approved planning reference; individual execution tasks are tracked separately in the Execution Task Register. T04 initial readiness approvals are complete. Ongoing access, asset and change controls continue during execution. The public repository does not contain customer-confidential approval records.
+T04 initial readiness approvals are complete. Ongoing access, asset and change controls continue during execution. Sign-off records are held by the customer and are not published in this repository.
 
 ## Scope at a glance
-- Approximately 5,000 employees across 12 offices in India
-- 150+ business applications, 800+ network devices and 35 internet-facing applications
-- Hybrid on-premises, corporate network and selected cloud environment
-- Passive network metadata, certificate/configuration evidence, inventory, validation, risk assessment and PQC readiness roadmap
+- Customer operations and discovery scope are in Australia only.
+- Delivery management and coordination are performed remotely.
+- Approved data-centre, corporate network, selected cloud and application environments.
+- Passive network metadata, certificate/configuration evidence, inventory, validation, risk assessment and PQC readiness roadmap.
+- Detailed asset and site counts are not published in this repository.
 
 ## Delivery progress as at 21 December 2026
-
 - T01–T04: completed; T02 approved, T03 signed and T04 approved.
 - EX-001–EX-004: completed on 21 December 2026.
-- EX-005: scheduled for 22–23 December 2026; not yet due as at this status date.
+- EX-005: planned for 22–23 December 2026; not yet started as at this status date.
+
+## Week 1 plan and weekly update
+**Week 1: 21–27 December 2026**
+- Completed: delivery team availability and role coverage; internal mobilisation and scope-boundary review; customer-approved communication/escalation routes; task, RAID, decision and action tracking.
+- Planned next: methodology and technical-prerequisite review; validate permitted discovery sources and collection methods; confirm evidence handling and retention controls; prepare discovery collection checklist.
+- Weekly status: Week 1 is in progress. Only confirmed completed tasks are shown as completed.
 
 ## Repository contents
-- Business Requirements Document and architecture
+- Business Requirements Document and Solution Architecture
 - Delivery Plan and RACI Matrix
 - WBS Status Register
 - Execution Task Register
@@ -49,9 +58,9 @@ The WBS baseline is the approved planning reference; individual execution tasks 
 - Mark estimates, assumptions and pending approvals clearly.
 - This engagement covers discovery and assessment, not PQC implementation.
 - Production access, active scanning and changes require customer authorisation.
+- Do not publish customer-sensitive approval records, detailed asset counts or operational details.
 
 ## Document control
 - Last reviewed: 21 December 2026
 - Review frequency: daily project document-control review
-- Review date is separate from the project baseline dates above.
-- Update the review date only when the document has actually been checked; update substantive content only when supported by confirmed project facts.
+- Update review dates only when the document has actually been checked.
