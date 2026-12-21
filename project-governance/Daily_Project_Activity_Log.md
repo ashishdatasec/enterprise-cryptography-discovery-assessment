@@ -1,0 +1,88 @@
+# Daily Project Activity Log
+
+## Project Overview
+
+| Field | Details |
+|---|---|
+| Project | Enterprise Cryptography Discovery & Assessment |
+| Delivery start date | 21 December 2026 |
+| Delivery duration | 12 weeks |
+| Planned delivery end | 14 March 2027 |
+| Hypercare and operational handover | 15 March – 4 April 2027 |
+| Total engagement | 15 weeks |
+
+## Purpose
+
+This log records day-to-day delivery progress, completed activities, decisions, deliverable updates, dependencies and next steps. Entries reflect activities confirmed during project execution.
+
+## Daily Activity Record
+
+### 21 December 2026 — Day 1
+
+**Overall status:** Day 1 mobilisation activities completed.
+
+| Task ID | Activity | Status | Completion date |
+|---|---|---|---|
+| EX-001 | Confirm delivery team availability and role coverage | Completed | 21-Dec-2026 |
+| EX-002 | Internal delivery mobilisation and review approved scope boundaries | Completed | 21-Dec-2026 |
+| EX-003 | Confirm customer-approved communication and escalation routes | Completed | 21-Dec-2026 |
+| EX-004 | Set up task, RAID, decision and action tracking | Completed | 21-Dec-2026 |
+
+**Key outcomes**
+- Delivery team availability and role coverage confirmed.
+- Internal mobilisation completed and approved scope boundaries reviewed.
+- Communication and escalation routes confirmed.
+- Project tracking arrangements established for tasks, risks, assumptions, issues, dependencies, decisions and actions.
+
+**Decisions taken:** No specific project decision has been recorded for this date.
+
+**Issues / blockers:** No issue or blocker has been reported for this date.
+
+**Deliverable / document updates:** Execution Task Register updated to record EX-001 to EX-004 as completed.
+
+**Next working day priorities:** To be updated based on the activities confirmed for the next working day.
+
+---
+
+## Daily Entry Template
+
+Use one copy of this section for each subsequent working day.
+
+### [DD Month YYYY] — Day [N]
+
+**Overall status:** [On track / At risk / Delayed]
+
+| Task ID | Activity | Status | Owner role |
+|---|---|---|---|
+| [ID] | [Activity completed or progressed] | [Status] | [Role] |
+
+**Key outcomes**
+- [Record the actual outcome.]
+
+**Decisions taken**
+- [Decision, decision owner and date; or “No decision recorded”.]
+
+**Issues / blockers**
+- [Issue, impact, owner and action; or “None reported”.]
+
+**Deliverable / document updates**
+- [Document or deliverable name, version and update made.]
+
+**Dependencies / actions**
+- [Action, responsible role and target date.]
+
+**Next working day priorities**
+- [List the confirmed priorities.]
+
+**Evidence reference**
+- [Record the approved reference or repository location for the supporting project record.]
+
+---
+
+## Activity Recording Principles
+
+1. Record completed work only after it has been confirmed.
+2. Keep task IDs and status aligned with the Execution Task Register.
+3. Record decisions, issues and actions with clear ownership.
+4. Update deliverable progress only when the relevant preparation, review or approval has actually taken place.
+5. Keep daily entries factual, concise and consistent with the project baseline.
