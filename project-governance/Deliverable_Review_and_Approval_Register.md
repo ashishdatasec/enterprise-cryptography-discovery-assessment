@@ -39,7 +39,7 @@ A deliverable must not be marked **Approved** or **Submitted** unless that event
 
 ## 4. Approval register
 
-**Important:** Items marked Completed below are supported by the established project status. Future outputs remain Pending until the relevant preparation, review and approval actually occur. Proposed future deliverables must be checked against contracted scope before they are treated as mandatory.
+Items marked Completed reflect the current project status. Future deliverables remain Pending until their preparation, review and approval milestones actually occur.
 
 | ID | Deliverable / approval item | Prepared by (role) | Technical Lead review | Delivery Manager final approval | Customer submission / acceptance | Overall status | Planned window / note |
 |---|---|---|---|---|---|---|---|
@@ -81,7 +81,7 @@ A deliverable must not be marked **Approved** or **Submitted** unless that event
 - The four 21 December execution activities EX-001 to EX-004 are recorded as completed in the Execution Task Register. Their completion does not automatically imply that separate customer-facing deliverables have been approved or submitted.
 - The review and approval workflow is defined: Technical Lead review first, followed by final Delivery Manager approval.
 - All later deliverables in this register remain Pending until their actual preparation, review and approval milestones are reached.
-- Dates and deliverable names after the completed T01–T04 items are proposed planning details and must be validated against approved scope and delivery sequencing.
+- Future deliverables and target windows are recorded in line with the project plan. Their status will be updated as each milestone is reached.
 
 ## 6. Required update fields for every deliverable
 
