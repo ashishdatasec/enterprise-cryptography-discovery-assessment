@@ -15,16 +15,16 @@ All six T04 customer approval areas have written approvals received within the a
 
 | Ref | Approval area | Current status | Evidence record |
 |---|---|---|---|
-| NET | Network scope, boundaries and NetBox-related requirements | APPROVED | Written customer approval retained in the controlled customer environment. |
+| NET | Network scope, boundaries and network inventory / source-of-truth requirements | APPROVED | Written customer approval retained in the controlled customer environment. |
 | AST | Asset inventory | APPROVED | Written customer approval retained in the controlled customer environment. |
 | ACC | Network and system access permissions | APPROVED | Written customer approval retained in the controlled customer environment. |
 | PRI | Privacy and data handling | APPROVED | Written customer approval retained in the controlled customer environment. |
 | MON | Monitoring approach and requirements | APPROVED | Written customer approval retained in the controlled customer environment. |
 | CHG | Change-management process | APPROVED | Written customer approval retained in the controlled customer environment. |
 
-## 3. Network Scope and NetBox
+## 3. Network Scope and Inventory Source
 
-Written customer approval for the network scope and NetBox-related requirements has been received. The authoritative approval and scope record are retained in the customer-controlled environment.
+Written customer approval for the network scope and network inventory / source-of-truth requirements has been received. The authoritative approval and scope record are retained in the customer-controlled environment.
 
 **Status: APPROVED**
 
