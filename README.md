@@ -2,9 +2,9 @@
 
 ## Project overview
 
-This is a real, ongoing customer engagement for an Australian financial services organisation operating in Australia only. The Delivery Partner manages the engagement remotely. The project focuses on understanding the impact of quantum computing on current cryptographic usage and assessing Post-Quantum Cryptography (PQC) readiness through evidence-based discovery, technical validation, risk assessment and readiness planning.
+This is a real, ongoing customer engagement for an Australian financial services organisation with operations in Australia and New Zealand. I am directly engaged by the customer as an independent consultant. The project focuses on understanding the impact of quantum computing on current cryptographic usage and assessing Post-Quantum Cryptography (PQC) readiness through evidence-based discovery, technical validation, risk assessment and readiness planning.
 
-This GitHub repository is my personal professional portfolio record of the real project and my delivery leadership role. It is not a simulation, sample exercise or hypothetical project. The engagement is ongoing; this repository records progress only up to the stated status date.
+This GitHub repository is my personal professional portfolio record of the engagement and my delivery leadership role. The engagement is ongoing; this repository records progress only up to the stated status date.
 
 ## My role
 
@@ -30,11 +30,11 @@ Delivery Manager / Project Manager: remotely lead and coordinate the confirmed s
 | T03 | Scope definition and sign-off | COMPLETED – SIGNED |
 | T04 | Network, asset, access, privacy, monitoring and change readiness | COMPLETED – APPROVED |
 
-T04 initial readiness approvals are complete. Ongoing access, asset and change controls continue during execution. Sign-off records are held by the customer and are not published in this repository.
+T04 initial readiness approvals were completed within the approved T04 planning window (21 December 2026–3 January 2027). Individual approval dates are not listed in this public register. Ongoing access, asset and change controls continue during execution. Sign-off records are held by the customer and are not published in this repository.
 
 ## Scope at a glance
 
-- Customer operations and discovery scope are in Australia only.
+- Customer operations and discovery scope cover Australia and New Zealand.
 - Delivery management and coordination are performed remotely.
 - Approved data-centre, corporate network, selected cloud and application environments.
 - Passive network metadata, certificate/configuration evidence, inventory, validation, risk assessment and PQC readiness roadmap.
@@ -51,15 +51,14 @@ T04 initial readiness approvals are complete. Ongoing access, asset and change c
 **Week 1: 21–27 December 2026**
 
 - Completed: delivery team availability and role coverage; internal mobilisation and scope-boundary review; customer-approved communication/escalation routes; task, RAID, decision and action tracking.
-- Planned next: methodology and technical-prerequisite review; validate permitted discovery sources and collection methods; confirm evidence handling and retention controls; prepare discovery collection checklist.
+- Planned next: EX-005 methodology and technical-prerequisite review; EX-006 validation of permitted discovery sources and methods; EX-007 evidence handling and retention confirmation; EX-008 discovery data request and collection checklist; EX-009 technical validation workshop scheduling.
 - Weekly status: Week 1 is in progress. Only confirmed completed tasks are shown as completed.
 
-## Project case study and interview material
+## Project case study
 
 The following documents describe this real customer engagement and my responsibilities. They are prepared for professional portfolio and interview discussion. Customer identity and restricted operational information are not included.
 
 - [Project case study](PROJECT_CASE_STUDY_INTERVIEW.md) – business context, scope, delivery model, my role, governance and planned outputs.
-- [Interview preparation guide](INTERVIEW_PREPARATION_GUIDE.md) – project narrative, likely HR/hiring-manager questions and technical concepts relevant to a Project Manager.
 - [WBS status register](project-governance/WBS_Status_Register.md)
 - [Execution task register](project-governance/Execution_Task_Register.md)
 - [Daily project activity log](project-governance/Daily_Project_Activity_Log.md)
@@ -68,7 +67,7 @@ The following documents describe this real customer engagement and my responsibi
 
 ## What this project demonstrates
 
-- Remote delivery leadership for an Australian-only customer engagement.
+- Remote delivery leadership for an Australia and New Zealand customer engagement.
 - Coordination of a seven-role specialist delivery team.
 - Governance, schedule, RAID, customer communication, dependency and change control.
 - Clear separation between project management accountability and specialist technical ownership.
@@ -80,7 +79,7 @@ The following documents describe this real customer engagement and my responsibi
 
 ## Repository contents
 
-- Project case study and interview preparation guide
+- Project case study
 - WBS Status Register
 - Execution Task Register
 - Daily Project Activity Log
