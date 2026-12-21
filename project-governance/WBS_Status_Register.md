@@ -37,7 +37,7 @@ The project scope document has been signed and completed, as confirmed for the p
 
 Written customer approvals have been received for all six T04 approval areas within the approved T04 planning window of 21 December 2026–3 January 2027. Individual approval dates are not recorded in this public register:
 
-- Network scope and NetBox-related requirements.
+- Network scope and network inventory / source-of-truth requirements.
 - Asset inventory.
 - Network and system access permissions.
 - Privacy and data handling.
