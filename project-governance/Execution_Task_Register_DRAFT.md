@@ -1,0 +1,121 @@
+# Execution Task Register
+## Enterprise Cryptography Discovery & Assessment
+
+**Document status:** Working Draft – for delivery-team validation  
+**Version:** 0.1  
+**Delivery start:** 21 December 2026  
+**Planned delivery end:** 14 March 2027  
+**Hypercare / operational handover:** 15 March – 4 April 2027  
+**Project kickoff:** 18 December 2026
+
+> **Confidentiality note:** This is a sanitised working document. Do not add customer names, internal hostnames, IP addresses, network diagrams, asset identifiers, credentials, raw packet captures, sensitive cryptographic configurations, or customer evidence. Keep such information only in the authorised customer-controlled repository.
+
+## 1. Purpose
+
+This register breaks delivery work into trackable tasks with one accountable owner role, planned dates, dependencies, outputs and status. It is a working execution tracker, not a replacement for the approved Delivery Plan or WBS baseline.
+
+## 2. Baseline controls
+
+- Preserve the approved project dates. Any date or scope change must follow formal change control.
+- T01, T02 and T03 remain completed; T04 remains **COMPLETED – APPROVED**.
+- T04 initial readiness approvals are complete. Ongoing access, privacy, monitoring and change controls continue during delivery and do not reopen T04 automatically.
+- Task dates and work breakdown below are proposed planning detail for team validation. They must not be treated as a formally approved baseline until reviewed by the Delivery Manager and relevant workstream leads.
+- Status values: Not Started, In Progress, Blocked, In Review, Completed, Deferred (approved change only).
+
+## 3. Role definitions
+
+| Role | Primary accountability |
+|---|---|
+| Delivery Manager / Project Manager | Plan, coordination, RAID, customer governance, decisions, reporting and acceptance tracking |
+| Network Discovery Engineer | Network discovery approach, approved data collection and network-flow analysis |
+| Network Architect | Network topology interpretation, segmentation and traffic-path validation |
+| Cryptography / PKI SME | Cryptographic protocol, certificate, key-management and cryptographic-use analysis |
+| Security Analyst | Security review, risk analysis, findings quality and evidence traceability |
+| SIEM / Monitoring Engineer | Approved log/telemetry review and monitoring-use-case assessment |
+| Customer Network / Service Owner | Customer-side access coordination, technical validation and operational decisions |
+| Quality Reviewer / Technical Lead | Independent technical review and deliverable quality check |
+
+One role is assigned as the accountable task owner. Supporting roles may contribute, but accountability remains with the named owner role. Actual individual names can be maintained in the customer-controlled copy if required.
+
+## 4. Detailed task register
+
+**Important:** The workstream names and task breakdown below are proposed generic cryptography-discovery activities. Validate them against the approved scope before execution. Do not infer customer-specific systems or technical coverage from this draft.
+
+| Task ID | Workstream / task | Accountable owner role | Supporting roles | Planned start | Target date | Dependency | Expected output | Initial status |
+|---|---|---|---|---|---|---|---|---|
+| EX-001 | Confirm delivery team availability and role coverage | Delivery Manager / Project Manager | Technical Lead | 21-Dec-2026 | 21-Dec-2026 | T01–T04 complete | Team responsibility and availability record | Not Started |
+| EX-002 | Conduct internal delivery mobilisation and review approved scope boundaries | Delivery Manager / Project Manager | Technical Lead, Customer Service Owner | 21-Dec-2026 | 21-Dec-2026 | T03, T04 | Mobilisation notes and scope boundary checklist | Not Started |
+| EX-003 | Confirm customer-approved communication and escalation routes | Delivery Manager / Project Manager | Customer Service Owner | 21-Dec-2026 | 22-Dec-2026 | T01, T04 | Communication and escalation route confirmation | Not Started |
+| EX-004 | Set up sanitised task, RAID, decision and action tracking | Delivery Manager / Project Manager | Technical Lead | 21-Dec-2026 | 22-Dec-2026 | EX-001 | Live delivery registers | Not Started |
+| EX-005 | Review approved discovery methodology and technical prerequisites | Technical Lead | Network Discovery Engineer, Cryptography / PKI SME, Security Analyst | 22-Dec-2026 | 23-Dec-2026 | T02, T03, T04 | Methodology review record and prerequisite checklist | Not Started |
+| EX-006 | Validate permitted discovery sources and collection methods with customer owners | Network Discovery Engineer | Customer Network / Service Owner, Security Analyst | 22-Dec-2026 | 24-Dec-2026 | T04, EX-005 | Approved source/method confirmation (no sensitive details in this register) | Not Started |
+| EX-007 | Confirm evidence handling, retention and secure transfer process | Security Analyst | Delivery Manager / Project Manager, Customer Service Owner | 22-Dec-2026 | 24-Dec-2026 | T04 | Evidence handling procedure confirmation | Not Started |
+| EX-008 | Prepare discovery data request and collection checklist | Network Discovery Engineer | Cryptography / PKI SME, SIEM / Monitoring Engineer | 23-Dec-2026 | 28-Dec-2026 | EX-005, EX-006 | Sanitised collection checklist | Not Started |
+| EX-009 | Confirm technical validation workshops and stakeholder availability | Delivery Manager / Project Manager | Technical Lead, Customer Service Owner | 23-Dec-2026 | 28-Dec-2026 | EX-001, EX-003 | Workshop schedule and invite record | Not Started |
+| EX-010 | Review available network architecture and approved traffic-flow information | Network Architect | Network Discovery Engineer, Customer Network / Service Owner | 28-Dec-2026 | 04-Jan-2027 | EX-006, EX-008 | Network-flow review notes in controlled repository | Not Started |
+| EX-011 | Review approved cryptographic protocol and service data sources | Cryptography / PKI SME | Network Discovery Engineer, Security Analyst | 28-Dec-2026 | 06-Jan-2027 | EX-006, EX-008 | Cryptographic source review record | Not Started |
+| EX-012 | Review certificate and PKI lifecycle information within approved scope | Cryptography / PKI SME | Customer Service Owner, Security Analyst | 04-Jan-2027 | 08-Jan-2027 | EX-006, EX-007 | Certificate / PKI review record | Not Started |
+| EX-013 | Review approved monitoring and logging coverage relevant to cryptographic activity | SIEM / Monitoring Engineer | Security Analyst, Customer Service Owner | 04-Jan-2027 | 08-Jan-2027 | EX-006, EX-007 | Monitoring coverage assessment | Not Started |
+| EX-014 | Consolidate discovery observations and identify data gaps | Security Analyst | Network Discovery Engineer, Cryptography / PKI SME | 07-Jan-2027 | 13-Jan-2027 | EX-010 to EX-013 | Consolidated observation and data-gap log | Not Started |
+| EX-015 | Validate technical observations with relevant customer service owners | Technical Lead | Network Architect, Cryptography / PKI SME, Customer Service Owner | 11-Jan-2027 | 15-Jan-2027 | EX-014 | Validation notes and disposition of observations | Not Started |
+| EX-016 | Assess cryptographic protocol, algorithm and configuration risks against agreed criteria | Cryptography / PKI SME | Security Analyst, Technical Lead | 14-Jan-2027 | 22-Jan-2027 | EX-015 | Cryptographic risk assessment records | Not Started |
+| EX-017 | Assess certificate, key-management and lifecycle risks within agreed scope | Cryptography / PKI SME | Security Analyst, Customer Service Owner | 18-Jan-2027 | 27-Jan-2027 | EX-012, EX-015 | PKI and key-management risk records | Not Started |
+| EX-018 | Assess network visibility, monitoring and detection gaps | SIEM / Monitoring Engineer | Security Analyst, Network Architect | 18-Jan-2027 | 27-Jan-2027 | EX-013, EX-015 | Monitoring and detection gap assessment | Not Started |
+| EX-019 | Consolidate and deduplicate findings; map each finding to supporting evidence | Security Analyst | Technical Lead, relevant SMEs | 25-Jan-2027 | 29-Jan-2027 | EX-016 to EX-018 | Draft findings register with controlled evidence references | Not Started |
+| EX-020 | Conduct technical challenge and quality review of findings | Quality Reviewer / Technical Lead | Cryptography / PKI SME, Network Architect, Security Analyst | 01-Feb-2027 | 05-Feb-2027 | EX-019 | Technical review comments and disposition log | Not Started |
+| EX-021 | Hold customer findings-validation workshops | Delivery Manager / Project Manager | Technical Lead, Customer Service Owner, relevant SMEs | 08-Feb-2027 | 12-Feb-2027 | EX-020 | Workshop minutes and customer feedback/action log | Not Started |
+| EX-022 | Update findings based on agreed customer feedback | Security Analyst | Relevant technical SMEs | 11-Feb-2027 | 17-Feb-2027 | EX-021 | Updated findings register and change traceability | Not Started |
+| EX-023 | Develop prioritised remediation recommendations | Technical Lead | Cryptography / PKI SME, Network Architect, Security Analyst | 15-Feb-2027 | 22-Feb-2027 | EX-022 | Prioritised recommendations | Not Started |
+| EX-024 | Develop post-quantum cryptography (PQC) readiness considerations and roadmap inputs, where in scope | Cryptography / PKI SME | Technical Lead, Customer Service Owner | 18-Feb-2027 | 26-Feb-2027 | EX-022 | PQC readiness considerations and roadmap inputs | Not Started |
+| EX-025 | Prepare draft assessment report and executive summary | Delivery Manager / Project Manager | Technical Lead, Security Analyst, relevant SMEs | 22-Feb-2027 | 03-Mar-2027 | EX-023, EX-024 | Draft assessment report | Not Started |
+| EX-026 | Complete technical, quality and management review of report | Quality Reviewer / Technical Lead | Delivery Manager / Project Manager, SMEs | 04-Mar-2027 | 08-Mar-2027 | EX-025 | Review record and approved report changes | Not Started |
+| EX-027 | Present final findings, risks and recommendations to customer stakeholders | Delivery Manager / Project Manager | Technical Lead, Customer Service Owner | 09-Mar-2027 | 11-Mar-2027 | EX-026 | Final readout and decision/action record | Not Started |
+| EX-028 | Obtain formal deliverable acceptance and record outstanding actions | Delivery Manager / Project Manager | Customer Service Owner, Technical Lead | 11-Mar-2027 | 14-Mar-2027 | EX-027 | Acceptance record and residual action list | Not Started |
+| EX-029 | Prepare operational handover pack and knowledge-transfer sessions | Delivery Manager / Project Manager | Technical Lead, relevant SMEs, Customer Service Owner | 15-Mar-2027 | 26-Mar-2027 | EX-028 | Handover pack and knowledge-transfer record | Not Started |
+| EX-030 | Track hypercare queries, defects and agreed follow-up actions | Delivery Manager / Project Manager | Technical Lead, relevant SMEs | 15-Mar-2027 | 02-Apr-2027 | EX-028 | Hypercare issue and action log | Not Started |
+| EX-031 | Confirm closure criteria, residual ownership and project closure | Delivery Manager / Project Manager | Customer Service Owner, Technical Lead | 03-Apr-2027 | 04-Apr-2027 | EX-029, EX-030 | Closure report and residual ownership confirmation | Not Started |
+
+## 5. Daily task update format
+
+Update each active task using the following fields:
+
+| Field | Update required |
+|---|---|
+| Status | Not Started / In Progress / Blocked / In Review / Completed |
+| Actual start | Actual date work began |
+| Actual completion | Actual date completed; blank until complete |
+| Progress | Short factual update |
+| Blocker / dependency | What is preventing progress, if anything |
+| Next action | Specific next step |
+| Evidence reference | Reference to the authorised customer-controlled record; never paste sensitive evidence here |
+| Updated by / date | Role and update date |
+
+## 6. Daily delivery control
+
+The Delivery Manager should check:
+1. Tasks due today and overdue tasks.
+2. Owner updates and dependencies.
+3. Customer decisions or access dependencies.
+4. New risks, issues, assumptions and changes.
+5. Evidence completeness and secure storage.
+6. Deliverables due for technical or customer review.
+7. Schedule impact and escalation needs.
+
+## 7. Change control
+
+If a task needs a different date, scope, owner role or deliverable:
+- Record the reason and impact.
+- Assess impact on scope, schedule, cost, quality, security and dependencies.
+- Obtain the required approval through the project change process.
+- Update the controlled baseline only after approval.
+- Retain the previous version and decision trail.
+
+## 8. Items requiring validation before baseline approval
+
+- Confirm that the proposed workstreams and tasks match the approved scope.
+- Confirm the accountable owner roles and actual resource availability.
+- Confirm dependencies and target dates against the approved detailed schedule.
+- Confirm whether PQC readiness roadmap inputs are within the contracted scope.
+- Confirm acceptance criteria for each formal deliverable.
+
+**Document control:** This version is a proposed task-level breakdown for validation. It does not change the approved WBS, scope or project schedule.
