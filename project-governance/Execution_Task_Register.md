@@ -11,7 +11,7 @@
 
 ## 1. Purpose
 
-This register breaks delivery work into trackable tasks with one accountable owner role, planned dates, dependencies, outputs and status. It supports day-to-day execution tracking and does not replace the approved Delivery Plan or WBS baseline.
+This register breaks delivery work into trackable tasks with one accountable owner role, planned dates, dependencies, outputs and status. The customer operates in Australia only; the Delivery Partner manages the engagement remotely. The Delivery Manager / Project Manager leads the confirmed seven-role delivery team and owns planning, schedule, RAID, customer governance, stakeholder communication, decisions, deliverable tracking and reporting. Technical discovery and specialist conclusions are produced and reviewed by the Technical Lead and assigned specialists. This register supports day-to-day execution tracking and does not replace the approved Delivery Plan or WBS baseline.
 
 ## 2. Baseline controls
 
