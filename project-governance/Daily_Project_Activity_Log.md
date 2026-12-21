@@ -4,7 +4,7 @@
 
 | Field | Details |
 |---|---|
-| Project | Enterprise Cryptography Discovery & Assessment |
+| Project | Quantum Computing Impact on Enterprise Network Cryptography – Discovery & Post-Quantum Cryptography Readiness Assessment |
 | Delivery start date | 21 December 2026 |
 | Delivery duration | 12 weeks |
 | Planned delivery end | 14 March 2027 |
@@ -36,11 +36,11 @@ This log records day-to-day delivery progress, completed activities, decisions, 
 
 **Decisions taken:** No specific project decision has been recorded for this date.
 
-**Issues / blockers:** No issue or blocker has been reported for this date.
+**Issues / blockers:** Issues / blockers: Not recorded for this date.
 
 **Deliverable / document updates:** Execution Task Register updated to record EX-001 to EX-004 as completed.
 
-**Next working day priorities:** To be updated based on the activities confirmed for the next working day.
+**Next working day priorities:** To be confirmed against the next working day's agreed plan.
 
 ---
 
