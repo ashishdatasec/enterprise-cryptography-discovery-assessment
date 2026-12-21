@@ -4,7 +4,7 @@
 
 | Field | Details |
 |---|---|
-| Project | Quantum Computing Impact on Enterprise Network Cryptography – Discovery & Post-Quantum Cryptography Readiness Assessment |
+| Project | Quantum Computing Impact Assessment – Enterprise Network Cryptography Discovery & Post-Quantum Cryptography Readiness |
 | Delivery start date | 21 December 2026 |
 | Delivery duration | 12 weeks |
 | Planned delivery end | 14 March 2027 |
