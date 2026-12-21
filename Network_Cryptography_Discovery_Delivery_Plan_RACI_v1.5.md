@@ -12,6 +12,8 @@ Approved. EX-001 to EX-004 were completed on 21 December 2026. Project
 Delivery Day 1: 21 December 2026. Baseline dates remain unchanged; any
 change requires formal change control.*
 
+**Customer geography and engagement arrangement:** The customer is a financial services organisation with operations in Australia and New Zealand. The discovery scope covers approved environments in both countries. The Delivery Manager / Project Manager is directly engaged by the customer as an independent consultant.
+
 # 1. Project Delivery Baseline
 
 | **Item**           | **Baseline**                                                                                                                                                                                                                                               |
