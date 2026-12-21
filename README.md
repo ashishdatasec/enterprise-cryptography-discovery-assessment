@@ -32,9 +32,6 @@ The WBS baseline is the approved planning reference; individual execution tasks 
 ## Repository areas
 Requirements, architecture, project plan, sprint management, governance, RAID logs, change requests, testing and UAT, reports, handover and hypercare, and releases. Folders will be created when actual files are added; no placeholder records will be created.
 
-## Public repository and privacy
-Customer-identifying details must remain anonymised. “Australian Financial Services Customer (Anonymised)” is a generic descriptor, not a verified legal customer name. Do not upload customer names, personal names, IP addresses, credentials, production configurations, packet payloads, certificates/private keys or confidential evidence.
-
 ## Working principles
 - Record only work actually completed and decisions actually made.
 - Mark estimates, assumptions and pending approvals clearly.
