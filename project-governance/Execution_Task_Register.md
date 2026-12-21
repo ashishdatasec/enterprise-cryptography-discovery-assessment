@@ -43,8 +43,8 @@ All formal technical outputs follow this approval sequence:
 
 1. **Preparation:** Assigned task owner prepares the output and records supporting evidence in the authorised customer-controlled environment.
 2. **First-line review:** Technical Lead reviews technical accuracy, completeness, consistency with agreed scope and evidence traceability. Review comments are recorded and resolved.
-3. **Final approval:** Delivery Manager / Project Manager is the decision-maker and final approver. You confirm delivery quality, scope alignment, readiness for customer submission and provide the final sign-off.
-4. **Customer submission:** Only after your approval is the deliverable submitted through the agreed customer communication channel.
+3. **Final approval:** Delivery Manager / Project Manager is the decision-maker and final approver. The Delivery Manager confirms delivery quality, scope alignment and readiness for customer submission, and provides final sign-off.
+4. **Customer submission:** Only after Delivery Manager approval is the deliverable submitted through the agreed customer communication channel.
 5. **Record keeping:** Project status, document version and approval status are recorded in the project registers.
 
 No deliverable should be marked **Approved for Customer Submission** until the Delivery Manager / Project Manager has given final approval.
@@ -62,7 +62,7 @@ The task breakdown below reflects the planned project execution activities. Task
 | EX-005 | Review approved discovery methodology and technical prerequisites | Technical Lead | Network Discovery Engineer, Cryptography / PKI SME, Security Analyst | 22-Dec-2026 | 23-Dec-2026 | T02, T03, T04 | Methodology review record and prerequisite checklist | Not Started |
 | EX-006 | Validate permitted discovery sources and collection methods with customer owners | Network Discovery Engineer | Customer Network / Service Owner, Security Analyst | 22-Dec-2026 | 24-Dec-2026 | T04, EX-005 | Approved source/method confirmation (no sensitive details in this register) | Not Started |
 | EX-007 | Confirm evidence handling, retention and secure transfer process | Security Analyst | Delivery Manager / Project Manager, Customer Network / Service Owner | 22-Dec-2026 | 24-Dec-2026 | T04 | Evidence handling procedure confirmation | Not Started |
-| EX-008 | Prepare discovery data request and collection checklist | Network Discovery Engineer | Cryptography / PKI SME, SIEM / Monitoring Engineer | 23-Dec-2026 | 28-Dec-2026 | EX-005, EX-006 | Sanitised collection checklist | Not Started |
+| EX-008 | Prepare discovery data request and collection checklist | Network Discovery Engineer | Cryptography / PKI SME, SIEM / Monitoring Engineer | 23-Dec-2026 | 28-Dec-2026 | EX-005, EX-006 | Discovery collection checklist | Not Started |
 | EX-009 | Confirm technical validation workshops and stakeholder availability | Delivery Manager / Project Manager | Technical Lead, Customer Service Owner | 23-Dec-2026 | 28-Dec-2026 | EX-001, EX-003 | Workshop schedule and invite record | Not Started |
 | EX-010 | Review available network architecture and approved traffic-flow information | Network Architect | Network Discovery Engineer, Customer Network / Service Owner | 28-Dec-2026 | 04-Jan-2027 | EX-006, EX-008 | Network-flow review notes in controlled repository | Not Started |
 | EX-011 | Review approved cryptographic protocol and service data sources | Cryptography / PKI SME | Network Discovery Engineer, Security Analyst | 28-Dec-2026 | 06-Jan-2027 | EX-006, EX-008 | Cryptographic source review record | Not Started |
