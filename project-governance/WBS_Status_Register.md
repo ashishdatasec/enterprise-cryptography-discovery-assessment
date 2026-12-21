@@ -73,21 +73,19 @@ Future changes do not automatically reopen completed WBS activities.
 
 These dates are retained exactly. Any change requires formal change control.
 
-## 9. Document Control
-
-| Field | Value |
-|---|---|
-| Document Owner | Project Manager |
-## 10. Change History
+## 9. Change History
 
 | Version | Date | Change |
 |---|---|---|
 | 2.2 | 21 December 2026 | Previous approved status register |
 | 2.3 | 21 December 2026 | Clarified T04 approval timing against the approved planning window; individual dates remain unpublished |
 
-## 11. Document Control
+## 10. Document Control
 
-| Version | 2.2 |
+| Field | Value |
+|---|---|
+| Document Owner | Project Manager |
+| Version | 2.3 |
 | Status | Current approved status register |
 | Status Authority | Project Manager |
 | Last Reviewed | 21 December 2026 |
