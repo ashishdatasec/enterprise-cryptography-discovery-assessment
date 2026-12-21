@@ -1,6 +1,6 @@
 # WBS Status Register – Current Project Baseline
 
-**Version:** 2.2  
+**Version:** 2.3  
 **Last Reviewed:** 21 December 2026  
 **Status Authority:** Project Manager  
 
@@ -35,7 +35,7 @@ The project scope document has been signed and completed, as confirmed for the p
 
 **Status: COMPLETED – APPROVED**
 
-Written customer approvals have been received for all six T04 approval areas:
+Written customer approvals have been received for all six T04 approval areas within the approved T04 planning window of 21 December 2026–3 January 2027. Individual approval dates are not recorded in this public register:
 
 - Network scope and NetBox-related requirements.
 - Asset inventory.
@@ -67,7 +67,7 @@ Future changes do not automatically reopen completed WBS activities.
 - Customer kick-off: 18 December 2026.
 - Formal delivery start: 21 December 2026.
 - 12-week delivery: 21 December 2026–14 March 2027.
-- T04 planned window: 21 December 2026–3 January 2027.
+- T04 planned window: 21 December 2026–3 January 2027; completion is recorded within this window.
 - 3-week hypercare and operational handover: 15 March–4 April 2027.
 - Total estimated engagement: 15 weeks.
 
@@ -78,6 +78,15 @@ These dates are retained exactly. Any change requires formal change control.
 | Field | Value |
 |---|---|
 | Document Owner | Project Manager |
+## 10. Change History
+
+| Version | Date | Change |
+|---|---|---|
+| 2.2 | 21 December 2026 | Previous approved status register |
+| 2.3 | 21 December 2026 | Clarified T04 approval timing against the approved planning window; individual dates remain unpublished |
+
+## 11. Document Control
+
 | Version | 2.2 |
 | Status | Current approved status register |
 | Status Authority | Project Manager |
