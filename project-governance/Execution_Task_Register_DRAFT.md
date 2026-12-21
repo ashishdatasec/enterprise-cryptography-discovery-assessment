@@ -1,5 +1,5 @@
 # Execution Task Register
-## Quantum Computing Impact on Enterprise Network Cryptography – Discovery & Post-Quantum Cryptography Readiness Assessment
+## Quantum Computing Impact Assessment – Enterprise Network Cryptography Discovery & Post-Quantum Cryptography Readiness
 
 **Document status:** Execution Task Register  
 **Version:** 0.2  
