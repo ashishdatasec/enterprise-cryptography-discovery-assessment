@@ -29,6 +29,12 @@ The WBS baseline is the approved planning reference; individual execution tasks 
 - Hybrid on-premises, corporate network and selected cloud environment
 - Passive network metadata, certificate/configuration evidence, inventory, validation, risk assessment and PQC readiness roadmap
 
+## Delivery progress as at 21 December 2026
+
+- T01–T04: completed; T02 approved, T03 signed and T04 approved.
+- EX-001–EX-004: completed on 21 December 2026.
+- EX-005: scheduled for 22–23 December 2026; not yet due as at this status date.
+
 ## Repository contents
 - Business Requirements Document and architecture
 - Delivery Plan and RACI Matrix
