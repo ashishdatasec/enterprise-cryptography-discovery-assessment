@@ -2,7 +2,7 @@
 ## Quantum Computing Impact Assessment – Enterprise Network Cryptography Discovery & Post-Quantum Cryptography Readiness
 
 **Document status:** Working Register – Live Tracker  
-**Version:** 1.1  
+**Version:** 1.2  
 **Last updated:** 21 December 2026  
 **Delivery period:** 21 December 2026 – 14 March 2027  
 **Hypercare / operational handover:** 15 March – 4 April 2027
@@ -43,7 +43,7 @@ Items marked Completed reflect the current project status. Future deliverables r
 
 | ID | Deliverable / approval item | Prepared by (role) | Technical Lead review | Delivery Manager final approval | Customer submission / acceptance | Overall status | Planned window / note |
 |---|---|---|---|---|---|---|---|
-| DA-001 | T01 – Project initiation / governance output | Delivery Manager / Project Manager | Completed – approval recorded in project governance | Completed – approval recorded | Completed / as recorded | Completed | T01 confirmed complete |
+| DA-001 | T01 – Project initiation / governance output | Delivery Manager / Project Manager | Completed – approval recorded in project governance | Completed – approval recorded | Approval status recorded; customer submission detail not published | Completed | T01 confirmed complete |
 | DA-002 | Business Requirements Document (BRD) – T02 | Delivery Manager / Project Manager | Completed / as recorded in project governance | Completed / as recorded | Completed / as recorded | Completed | T02 confirmed completed and approved |
 | DA-003 | T03 – Scope definition and sign-off | Delivery Manager / Project Manager | Completed / as recorded in project governance | Completed / as recorded | Completed / as recorded | Completed | T03 confirmed completed and signed |
 | DA-004 | T04 – Approval and access readiness pack | Delivery Manager / Project Manager | Completed / as recorded in project governance | Completed / as recorded | Completed / as recorded | Completed | T04 confirmed COMPLETED – APPROVED; six approval areas have written approval |
