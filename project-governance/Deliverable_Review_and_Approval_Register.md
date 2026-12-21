@@ -2,12 +2,10 @@
 ## Enterprise Cryptography Discovery & Assessment
 
 **Document status:** Working Register – Live Tracker  
-**Version:** 1.0  
+**Version:** 1.1  
 **Last updated:** 21 December 2026  
 **Delivery period:** 21 December 2026 – 14 March 2027  
 **Hypercare / operational handover:** 15 March – 4 April 2027
-
-> **Confidentiality:** This is a sanitised portfolio register. Do not place customer names, confidential deliverable contents, internal system details, evidence, actual signature images, or sensitive approval records in this public repository. Record only a non-sensitive approval reference here; retain the digital signature and formal approval record in the authorised customer-controlled environment. Keep source deliverables and formal customer approvals in the authorised customer-controlled environment. This register records only safe metadata and status.
 
 ## 1. Purpose
 
