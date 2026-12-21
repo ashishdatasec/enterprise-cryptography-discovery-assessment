@@ -1,8 +1,8 @@
 # Execution Task Register
 ## Quantum Computing Impact Assessment – Enterprise Network Cryptography Discovery & Post-Quantum Cryptography Readiness
 
-**Document status:** Approved execution task register  
-**Version:** 1.0  
+**Document status:** Working Register – Live Tracker  
+**Version:** 1.1  
 **Delivery start:** 21 December 2026  
 **Planned delivery end:** 14 March 2027  
 **Hypercare / operational handover:** 15 March – 4 April 2027  
@@ -11,30 +11,30 @@
 
 ## 1. Purpose
 
-This register breaks delivery work into trackable tasks with one accountable owner role, planned dates, dependencies, outputs and status. The customer operates in Australia only; the Delivery Partner manages the engagement remotely. The Delivery Manager / Project Manager leads the confirmed seven-role delivery team and owns planning, schedule, RAID, customer governance, stakeholder communication, decisions, deliverable tracking and reporting. Technical discovery and specialist conclusions are produced and reviewed by the Technical Lead and assigned specialists. This register supports day-to-day execution tracking and does not replace the approved Delivery Plan or WBS baseline.
+This register breaks delivery work into trackable tasks with one accountable owner role, planned dates, dependencies, outputs and status. The customer operates in Australia and New Zealand. I am directly engaged by the customer as an independent consultant. The Delivery Manager / Project Manager leads the confirmed seven-role delivery team and owns planning, schedule, RAID, customer governance, stakeholder communication, decisions, deliverable tracking and reporting. Technical discovery and specialist conclusions are produced and reviewed by the Technical Lead and assigned specialists. This register supports day-to-day execution tracking and does not replace the approved Delivery Plan or WBS baseline.
 
 ## 2. Baseline controls
 
 - Preserve the approved project dates. Any date or scope change must follow formal change control.
 - T01, T02 and T03 remain completed; T04 remains **COMPLETED – APPROVED**.
-- T04 initial readiness approvals are complete. Ongoing access, privacy, monitoring and change controls continue during delivery and do not reopen T04 automatically.
+- T04 initial readiness approvals were received within the approved T04 planning window (21 December 2026–3 January 2027). Individual approval dates are not listed in this public register. Ongoing access, privacy, monitoring and change controls continue during delivery and do not reopen T04 automatically.
 - Status values: Not Started, In Progress, Blocked, In Review, Completed, Deferred (approved change only).
 
 ## 3. Role definitions
 
 | Role | Primary accountability |
 |---|---|
-| Delivery Manager / Project Manager | Overall delivery accountability, planning, coordination, RAID, customer governance, decisions, reporting, acceptance tracking and final approval |
+| Delivery Manager / Project Manager | Overall delivery accountability, planning, coordination, RAID, customer governance, decisions, reporting, acceptance tracking and final approval for delivery quality and readiness for customer submission |
 | Network Discovery Engineer | Network discovery approach, approved data collection and network-flow analysis |
 | Network Architect | Network topology interpretation, segmentation and traffic-path validation |
 | Cryptography / PKI SME | Cryptographic protocol, certificate, key-management and cryptographic-use analysis |
 | Security Analyst | Security review, risk analysis, findings quality and evidence traceability |
 | SIEM / Monitoring Engineer | Approved log/telemetry review and monitoring-use-case assessment |
-| Customer Network / Service Owner | Customer-side access coordination, technical validation and operational decisions |
+
 | Technical Lead | First-line technical review of work products, technical accuracy, completeness and evidence traceability |
 
 
-The delivery owner pool is confirmed for the project. Customer-side owners remain dependencies and validators, not members of the delivery-team owner pool. One role is assigned as the accountable task owner. Supporting roles may contribute, but accountability remains with the named owner role. Actual individual names can be maintained in the customer-controlled copy if required.
+The seven delivery roles are confirmed for the project. Customer Network / Service Owners are customer-side dependencies and validators, not members of the delivery team. One role is assigned as the accountable task owner. Supporting roles may contribute, but accountability remains with the named owner role. Actual individual names can be maintained in the customer-controlled copy if required.
 
 
 ## 3A. Deliverable review and approval workflow
@@ -43,7 +43,7 @@ All formal technical outputs follow this approval sequence:
 
 1. **Preparation:** Assigned task owner prepares the output and records supporting evidence in the authorised customer-controlled environment.
 2. **First-line review:** Technical Lead reviews technical accuracy, completeness, consistency with agreed scope and evidence traceability. Review comments are recorded and resolved.
-3. **Final approval:** Delivery Manager / Project Manager is the decision-maker and final approver. The Delivery Manager confirms delivery quality, scope alignment and readiness for customer submission, and provides final sign-off.
+3. **Final approval:** Delivery Manager / Project Manager is the decision-maker and final approver. The Delivery Manager confirms delivery quality, scope alignment and readiness for customer submission, and provides final sign-off. This approval does not replace the Technical Lead's technical review or specialist ownership of technical conclusions.
 4. **Customer submission:** Only after Delivery Manager approval is the deliverable submitted through the agreed customer communication channel.
 5. **Record keeping:** Project status, document version and approval status are recorded in the project registers.
 
@@ -59,11 +59,11 @@ The task breakdown below reflects the planned project execution activities. Task
 | EX-002 | Conduct internal delivery mobilisation and review approved scope boundaries | Delivery Manager / Project Manager | Technical Lead, Customer Network / Service Owner | 21-Dec-2026 | 21-Dec-2026 | T03, T04 | Mobilisation notes and scope boundary checklist | Completed | 21-Dec-2026 |
 | EX-003 | Confirm customer-approved communication and escalation routes | Delivery Manager / Project Manager | Customer Network / Service Owner | 21-Dec-2026 | 22-Dec-2026 | T01, T04 | Communication and escalation route confirmation | Completed | 21-Dec-2026 |
 | EX-004 | Set up task, RAID, decision and action tracking | Delivery Manager / Project Manager | Technical Lead | 21-Dec-2026 | 22-Dec-2026 | EX-001 | Live delivery registers | Completed | 21-Dec-2026 |
-| EX-005 | Review approved discovery methodology and technical prerequisites | Technical Lead | Network Discovery Engineer, Cryptography / PKI SME, Security Analyst | 22-Dec-2026 | 23-Dec-2026 | T02, T03, T04 | Methodology review record and prerequisite checklist | Not Started |
-| EX-006 | Validate permitted discovery sources and collection methods with customer owners | Network Discovery Engineer | Customer Network / Service Owner, Security Analyst | 22-Dec-2026 | 24-Dec-2026 | T04, EX-005 | Approved source/method confirmation (no sensitive details in this register) | Not Started |
-| EX-007 | Confirm evidence handling, retention and secure transfer process | Security Analyst | Delivery Manager / Project Manager, Customer Network / Service Owner | 22-Dec-2026 | 24-Dec-2026 | T04 | Evidence handling procedure confirmation | Not Started |
-| EX-008 | Prepare discovery data request and collection checklist | Network Discovery Engineer | Cryptography / PKI SME, SIEM / Monitoring Engineer | 23-Dec-2026 | 28-Dec-2026 | EX-005, EX-006 | Discovery collection checklist | Not Started |
-| EX-009 | Confirm technical validation workshops and stakeholder availability | Delivery Manager / Project Manager | Technical Lead, Customer Network / Service Owner | 23-Dec-2026 | 28-Dec-2026 | EX-001, EX-003 | Workshop schedule and invite record | Not Started |
+| EX-005 | Review approved discovery methodology and technical prerequisites | Technical Lead | Network Discovery Engineer, Cryptography / PKI SME, Security Analyst | 22-Dec-2026 | 23-Dec-2026 | T02, T03, T04 | Methodology review record and prerequisite checklist | Not Started  – |
+| EX-006 | Validate permitted discovery sources and collection methods with customer owners | Network Discovery Engineer | Customer Network / Service Owner, Security Analyst | 22-Dec-2026 | 24-Dec-2026 | T04, EX-005 | Approved source/method confirmation (no sensitive details in this register) | Not Started  – |
+| EX-007 | Confirm evidence handling, retention and secure transfer process | Security Analyst | Delivery Manager / Project Manager, Customer Network / Service Owner | 22-Dec-2026 | 24-Dec-2026 | T04 | Evidence handling procedure confirmation | Not Started  – |
+| EX-008 | Prepare discovery data request and collection checklist | Network Discovery Engineer | Cryptography / PKI SME, SIEM / Monitoring Engineer | 23-Dec-2026 | 28-Dec-2026 | EX-005, EX-006 | Discovery collection checklist | Not Started  – |
+| EX-009 | Confirm technical validation workshops and stakeholder availability | Delivery Manager / Project Manager | Technical Lead, Customer Network / Service Owner | 23-Dec-2026 | 28-Dec-2026 | EX-001, EX-003 | Workshop schedule and invite record | Not Started  – |
 | EX-010 | Review available network architecture and approved traffic-flow information | Network Architect | Network Discovery Engineer, Customer Network / Service Owner | 28-Dec-2026 | 04-Jan-2027 | EX-006, EX-008 | Network-flow review notes in controlled repository | Not Started |
 | EX-011 | Review approved cryptographic protocol and service data sources | Cryptography / PKI SME | Network Discovery Engineer, Security Analyst | 28-Dec-2026 | 06-Jan-2027 | EX-006, EX-008 | Cryptographic source review record | Not Started |
 | EX-012 | Review certificate and PKI lifecycle information within approved scope | Cryptography / PKI SME | Customer Network / Service Owner, Security Analyst | 04-Jan-2027 | 08-Jan-2027 | EX-006, EX-007 | Certificate / PKI review record | Not Started |
@@ -122,6 +122,13 @@ If a task needs a different date, scope, owner role or deliverable:
 - Update the controlled baseline only after approval.
 - Retain the previous version and decision trail.
 
-## 8. Document control
+## 8. Change history
+
+| Version | Date | Change |
+|---|---|---|
+| 1.0 | 21 December 2026 | Initial execution task register |
+| 1.1 | 21 December 2026 | Updated engagement geography and arrangement; clarified register status and Delivery Manager approval boundary; corrected task table completion cells |
+
+## 9. Document control
 
 This register supports execution tracking against the approved project plan. Changes to approved scope, dates or deliverables must follow formal change control.
