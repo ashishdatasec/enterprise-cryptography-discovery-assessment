@@ -71,8 +71,7 @@ This repository is a sanitised project portfolio demonstrating delivery leadersh
 **Confidentiality:** Customer identity, detailed asset counts, infrastructure identifiers, security evidence and customer-controlled approvals are excluded from this public portfolio.
 
 ## Repository contents
-- Business Requirements Document and Solution Architecture
-- Delivery Plan and RACI Matrix
+- Sanitised project case study and interview preparation guide
 - WBS Status Register
 - Execution Task Register
 - Daily Project Activity Log
