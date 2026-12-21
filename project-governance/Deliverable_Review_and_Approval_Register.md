@@ -1,5 +1,5 @@
 # Deliverable Review & Approval Register
-## Quantum Computing Impact on Enterprise Network Cryptography – Discovery & Post-Quantum Cryptography Readiness Assessment
+## Quantum Computing Impact Assessment – Enterprise Network Cryptography Discovery & Post-Quantum Cryptography Readiness
 
 **Document status:** Working Register – Live Tracker  
 **Version:** 1.1  
