@@ -9,7 +9,7 @@
 
 This document records completion of the customer approval and access-readiness work package required for the Network Cryptography Discovery & Assessment engagement.
 
-All six T04 customer approval areas have written approvals. The signed/customer-specific approval records and evidence references remain in the authorised customer-controlled environment and are not reproduced in this public portfolio repository.
+All six T04 customer approval areas have written approvals. 
 
 ## 2. Customer Approval Register
 
@@ -80,4 +80,4 @@ The T04 exit criteria are met:
 | Status | Completed – approved |
 | Last Reviewed | 20 December 2026 |
 | Evidence Location | Authorised customer-controlled environment |
-| Repository Copy | Sanitised project status record |
+| Repository Copy | Project status record |
