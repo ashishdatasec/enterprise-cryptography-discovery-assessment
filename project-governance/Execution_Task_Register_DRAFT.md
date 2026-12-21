@@ -1,5 +1,5 @@
 # Execution Task Register
-## Enterprise Cryptography Discovery & Assessment
+## Quantum Computing Impact on Enterprise Network Cryptography – Discovery & Post-Quantum Cryptography Readiness Assessment
 
 **Document status:** Execution Task Register  
 **Version:** 0.2  
@@ -44,7 +44,7 @@ All formal technical outputs follow this approval sequence:
 
 1. **Preparation:** Assigned task owner prepares the output and records supporting evidence in the authorised customer-controlled environment.
 2. **First-line review:** Technical Lead reviews technical accuracy, completeness, consistency with agreed scope and evidence traceability. Review comments are recorded and resolved.
-3. **Final approval:** Delivery Manager / Project Manager (you) is the decision-maker and final approver. You confirm delivery quality, scope alignment, readiness for customer submission and provide the final sign-off.
+3. **Final approval:** Delivery Manager / Project Manager is the decision-maker and final approver. You confirm delivery quality, scope alignment, readiness for customer submission and provide the final sign-off.
 4. **Customer submission:** Only after your approval is the deliverable submitted through the agreed customer communication channel.
 5. **Record keeping:** Project status, document version and approval status are recorded in the project registers.
 
@@ -57,7 +57,7 @@ No deliverable should be marked **Approved for Customer Submission** until the D
 | Task ID | Workstream / task | Accountable owner role | Supporting roles | Planned start | Target date | Dependency | Expected output | Status | Actual completion |
 |---|---|---|---|---|---|---|---|---|
 | EX-001 | Confirm delivery team availability and role coverage | Delivery Manager / Project Manager | Technical Lead | 21-Dec-2026 | 21-Dec-2026 | T01–T04 complete | Team responsibility and availability record | Completed | 21-Dec-2026 |
-| EX-002 | Conduct internal delivery mobilisation and review approved scope boundaries | Delivery Manager / Project Manager | Technical Lead, Customer Service Owner | 21-Dec-2026 | 21-Dec-2026 | T03, T04 | Mobilisation notes and scope boundary checklist | Completed | 21-Dec-2026 |
+| EX-002 | Conduct internal delivery mobilisation and review approved scope boundaries | Delivery Manager / Project Manager | Technical Lead, Customer Network / Service Owner | 21-Dec-2026 | 21-Dec-2026 | T03, T04 | Mobilisation notes and scope boundary checklist | Completed | 21-Dec-2026 |
 | EX-003 | Confirm customer-approved communication and escalation routes | Delivery Manager / Project Manager | Customer Service Owner | 21-Dec-2026 | 22-Dec-2026 | T01, T04 | Communication and escalation route confirmation | Completed | 21-Dec-2026 |
 | EX-004 | Set up task, RAID, decision and action tracking | Delivery Manager / Project Manager | Technical Lead | 21-Dec-2026 | 22-Dec-2026 | EX-001 | Live delivery registers | Completed | 21-Dec-2026 |
 | EX-005 | Review approved discovery methodology and technical prerequisites | Technical Lead | Network Discovery Engineer, Cryptography / PKI SME, Security Analyst | 22-Dec-2026 | 23-Dec-2026 | T02, T03, T04 | Methodology review record and prerequisite checklist | Not Started |
@@ -81,7 +81,7 @@ No deliverable should be marked **Approved for Customer Submission** until the D
 | EX-023 | Develop prioritised remediation recommendations | Technical Lead | Cryptography / PKI SME, Network Architect, Security Analyst | 15-Feb-2027 | 22-Feb-2027 | EX-022 | Prioritised recommendations | Not Started |
 | EX-024 | Develop post-quantum cryptography (PQC) readiness considerations and roadmap inputs, where in scope | Cryptography / PKI SME | Technical Lead, Customer Service Owner | 18-Feb-2027 | 26-Feb-2027 | EX-022 | PQC readiness considerations and roadmap inputs | Not Started |
 | EX-025 | Prepare draft assessment report and executive summary | Delivery Manager / Project Manager | Technical Lead, Security Analyst, relevant SMEs | 22-Feb-2027 | 03-Mar-2027 | EX-023, EX-024 | Draft assessment report | Not Started |
-| EX-026 | Complete technical, quality and management review of report | Quality Reviewer / Technical Lead | Delivery Manager / Project Manager, SMEs | 04-Mar-2027 | 08-Mar-2027 | EX-025 | Review record and approved report changes | Not Started |
+| EX-026 | Complete technical, quality and management review of report | Technical Lead | Delivery Manager / Project Manager, SMEs | 04-Mar-2027 | 08-Mar-2027 | EX-025 | Review record and approved report changes | Not Started |
 | EX-027 | Present final findings, risks and recommendations to customer stakeholders | Delivery Manager / Project Manager | Technical Lead, Customer Service Owner | 09-Mar-2027 | 11-Mar-2027 | EX-026 | Final readout and decision/action record | Not Started |
 | EX-028 | Obtain formal deliverable acceptance and record outstanding actions | Delivery Manager / Project Manager | Customer Service Owner, Technical Lead | 11-Mar-2027 | 14-Mar-2027 | EX-027 | Acceptance record and residual action list | Not Started |
 | EX-029 | Prepare operational handover pack and knowledge-transfer sessions | Delivery Manager / Project Manager | Technical Lead, relevant SMEs, Customer Service Owner | 15-Mar-2027 | 26-Mar-2027 | EX-028 | Handover pack and knowledge-transfer record | Not Started |
