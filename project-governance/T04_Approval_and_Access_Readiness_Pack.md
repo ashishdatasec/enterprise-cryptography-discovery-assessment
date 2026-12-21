@@ -7,7 +7,7 @@
 
 ## 1. Purpose
 
-This document records completion of the customer approval and access-readiness work package required for the Quantum Computing Impact on Enterprise Network Cryptography – Discovery & Post-Quantum Cryptography Readiness Assessment engagement.
+This document records completion of the customer approval and access-readiness work package required for the Quantum Computing Impact Assessment – Enterprise Network Cryptography Discovery & Post-Quantum Cryptography Readiness engagement.
 
 All six T04 customer approval areas have written approvals. 
 
