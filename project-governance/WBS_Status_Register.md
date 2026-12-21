@@ -1,7 +1,7 @@
 # WBS Status Register – Current Project Baseline
 
 **Version:** 2.2  
-**Last Reviewed:** 20 December 2026  
+**Last Reviewed:** 21 December 2026  
 **Status Authority:** Project Manager  
 
 ## 1. Overall WBS Status
@@ -81,6 +81,6 @@ These dates are retained exactly. Any change requires formal change control.
 | Version | 2.2 |
 | Status | Current approved status register |
 | Status Authority | Project Manager |
-| Last Reviewed | 20 December 2026 |
+| Last Reviewed | 21 December 2026 |
 | Evidence Location | Customer-controlled environment |
 | Repository Copy | Project status record |
