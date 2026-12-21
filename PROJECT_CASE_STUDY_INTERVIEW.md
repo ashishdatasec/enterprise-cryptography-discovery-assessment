@@ -1,0 +1,50 @@
+# Project Case Study – Enterprise Cryptography Discovery & PQC Readiness
+
+## Engagement at a glance
+- **Industry:** Banking and financial services
+- **Customer geography:** Australia only; the Delivery Partner manages the engagement remotely
+- **Engagement:** Enterprise network cryptography discovery and post-quantum cryptography (PQC) readiness assessment
+- **Duration:** 12-week delivery (21 Dec 2026–14 Mar 2027) plus 3-week hypercare and operational handover (15 Mar–4 Apr 2027)
+- **Delivery approach:** Six two-week Agile sprints, supported by project governance and formal change control
+- **Delivery team:** Seven roles
+
+## Business challenge
+Cryptographic information is spread across network, infrastructure, cloud, application and security records. The engagement is designed to establish an evidence-based view of observable cryptographic usage, validate important findings, assess exposure and produce a prioritised PQC readiness roadmap.
+
+## My role – Delivery Manager / Project Manager
+I lead and coordinate the seven-role delivery team remotely. My accountability covers the integrated plan and schedule, RAID, dependencies, customer governance, stakeholder communication, decisions and actions, deliverable tracking, reporting and final delivery-quality approval before customer submission. Specialist technical discovery and conclusions are produced by the Technical Lead and assigned engineers/SMEs; I do not present myself as the hands-on cryptography engineer.
+
+## Delivery team
+1. Delivery Manager / Project Manager
+2. Technical Lead
+3. Network Discovery Engineer
+4. Network Architect
+5. Cryptography / PKI SME
+6. Security Analyst
+7. SIEM / Monitoring Engineer
+
+Customer Network / Service Owners provide access coordination, technical validation and operational decisions as customer-side stakeholders; they are not counted in the seven-role Delivery Partner team.
+
+## Governance and delivery controls
+- T01 – Kick-off and project governance: completed
+- T02 – Business requirements and BRD: completed / approved
+- T03 – Scope definition and sign-off: completed / signed
+- T04 – Network, asset, access, privacy, monitoring and change readiness: completed / approved; written approvals cover six areas and remain in the customer-controlled environment
+- EX-001 to EX-004: completed on 21 Dec 2026 (team availability, internal mobilisation/scope review, communication/escalation routes, and task/RAID/decision/action tracking)
+- Subsequent execution tasks remain governed by the live task register and are not represented here as completed.
+
+## Scope and boundaries
+**In scope:** approved network/infrastructure/cloud/application sources; passive network metadata where approved; certificate and configuration evidence; asset/application mapping; technical validation; risk assessment; PQC readiness roadmap.
+
+**Out of scope:** PQC implementation; production certificate/key replacement; production cryptographic configuration changes; penetration testing; full source-code audit; guarantee of 100% discovery from traffic alone. Active scanning or production changes require customer authorisation and applicable change control.
+
+## Planned outputs
+Cryptographic inventory with provenance/confidence; coverage and visibility-gap register; validated observations; cryptographic risk assessment; prioritised PQC readiness roadmap; technical and executive reporting; UAT and handover records. These are planned deliverables, not claims of completed outcomes.
+
+## Interview positioning
+**What this project demonstrates:** remote delivery leadership, multi-specialist team coordination, governance across customer/vendor boundaries, scope and change control, risk/dependency management, deliverable assurance and the ability to manage a technically complex security assessment without overstating personal engineering involvement.
+
+**Evidence available in this repository:** sanitised project case study, interview guide, WBS status register, execution task register, daily activity log, deliverable review register and T04 readiness status pack. Customer-confidential approval evidence and operational details are intentionally excluded.
+
+## Confidentiality note
+The customer name, detailed asset counts, infrastructure identifiers, security evidence and customer-controlled approvals are not published. This case study is sanitised for professional portfolio and interview discussion.
