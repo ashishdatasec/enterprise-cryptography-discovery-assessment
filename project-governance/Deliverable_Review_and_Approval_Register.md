@@ -15,7 +15,7 @@ This register tracks the preparation, technical review, final Delivery Manager a
 
 1. **Preparation:** Assigned owner prepares the deliverable and stores the source material in the authorised customer-controlled environment.
 2. **Technical Lead review:** Technical Lead checks technical accuracy, completeness, scope alignment and evidence traceability. Comments must be resolved or formally recorded.
-3. **Final approval:** The **Delivery Manager and Final Approver** is the final decision-maker. The Delivery Manager confirms delivery quality and readiness for customer submission and provides final sign-off using their digital signature (digital pen) or an authorised approval reference.
+3. **Final approval:** The **Delivery Manager and Final Approver** is the final decision-maker. The Delivery Manager confirms delivery quality and readiness for customer submission and provides final sign-off using an authorised approval reference. This does not replace the Technical Lead's technical review.
 4. **Customer submission:** Submission takes place only after the Delivery Manager's approval.
 5. **Status update:** The register is updated with version, review status, approval date and submission status. Do not upload customer-confidential content or signatures here.
 
@@ -43,8 +43,8 @@ Items marked Completed reflect the current project status. Future deliverables r
 
 | ID | Deliverable / approval item | Prepared by (role) | Technical Lead review | Delivery Manager final approval | Customer submission / acceptance | Overall status | Planned window / note |
 |---|---|---|---|---|---|---|---|
-| DA-001 | T01 – Project initiation / governance output | Delivery Manager / Project Manager | Completed / as recorded in project governance | Completed / as recorded | Completed / as recorded | Completed | T01 confirmed complete |
-| DA-002 | T02 – Business analysis / scope output | Delivery Manager / Project Manager | Completed / as recorded in project governance | Completed / as recorded | Completed / as recorded | Completed | T02 confirmed completed and approved |
+| DA-001 | T01 – Project initiation / governance output | Delivery Manager / Project Manager | Completed – approval recorded in project governance | Completed – approval recorded | Completed / as recorded | Completed | T01 confirmed complete |
+| DA-002 | Business Requirements Document (BRD) – T02 | Delivery Manager / Project Manager | Completed / as recorded in project governance | Completed / as recorded | Completed / as recorded | Completed | T02 confirmed completed and approved |
 | DA-003 | T03 – Scope definition and sign-off | Delivery Manager / Project Manager | Completed / as recorded in project governance | Completed / as recorded | Completed / as recorded | Completed | T03 confirmed completed and signed |
 | DA-004 | T04 – Approval and access readiness pack | Delivery Manager / Project Manager | Completed / as recorded in project governance | Completed / as recorded | Completed / as recorded | Completed | T04 confirmed COMPLETED – APPROVED; six approval areas have written approval |
 | DA-005 | Discovery methodology and technical prerequisite checklist | Technical Lead | Pending | Pending | Pending | Pending | Planned preparation window: 22–23 Dec 2026 |
@@ -91,7 +91,7 @@ For each update, record:
 - Technical Lead reviewer and review date
 - Review outcome and open comments
 - Final approver title: **Delivery Manager and Final Approver**
-- Delivery Manager's digital signature (digital pen) or authorised approval reference, sign-off date and version approved
+- Authorised approval reference, sign-off date and version approved
 - Customer submission date and safe reference number
 - Customer acceptance date / status, where applicable
 - Link or reference to the controlled customer repository (do not expose restricted links publicly)
@@ -102,5 +102,6 @@ For each update, record:
 |---|---|---|
 | 1.0 | 21-Dec-2026 | Initial approval register created with completed T01–T04 items and pending future deliverables |
 | 1.1 | 21-Dec-2026 | Confirmed final approval title as Delivery Manager and Final Approver; added digital signature / approval-reference recording method |
+| 1.2 | 21-Dec-2026 | Clarified Delivery Manager approval boundary, corrected DA-002 to BRD, and standardised approval-reference wording |
 
 **Document control:** This is a live status register. Update it as work progresses. Do not backdate approvals or mark a deliverable complete based only on a planned date or a completed preparation task.
