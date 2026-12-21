@@ -34,9 +34,23 @@ This register breaks delivery work into trackable tasks with one accountable own
 | Security Analyst | Security review, risk analysis, findings quality and evidence traceability |
 | SIEM / Monitoring Engineer | Approved log/telemetry review and monitoring-use-case assessment |
 | Customer Network / Service Owner | Customer-side access coordination, technical validation and operational decisions |
-| Quality Reviewer / Technical Lead | Independent technical review and deliverable quality check |
+| Technical Lead | First-line technical review of work products, technical accuracy, completeness and evidence traceability |
+| Delivery Manager / Project Manager (you) | Final decision-maker and approver; confirms delivery quality, scope alignment and readiness for customer submission; provides final sign-off |
 
 The delivery owner pool is accepted for this working draft. Customer-side owners remain dependencies and validators, not members of the delivery-team owner pool. One role is assigned as the accountable task owner. Supporting roles may contribute, but accountability remains with the named owner role. Actual individual names can be maintained in the customer-controlled copy if required.
+
+
+## 3A. Deliverable review and approval workflow
+
+All formal technical outputs follow this approval sequence:
+
+1. **Preparation:** Assigned task owner prepares the output and records supporting evidence in the authorised customer-controlled environment.
+2. **First-line review:** Technical Lead reviews technical accuracy, completeness, consistency with agreed scope and evidence traceability. Review comments are recorded and resolved.
+3. **Final approval:** Delivery Manager / Project Manager (you) is the decision-maker and final approver. You confirm delivery quality, scope alignment, readiness for customer submission and provide the final sign-off.
+4. **Customer submission:** Only after your approval is the deliverable submitted through the agreed customer communication channel.
+5. **Record keeping:** The sanitised portfolio repository may contain the document title, version, status and approval workflow, but not customer-confidential content or signatures unless explicitly authorised.
+
+No deliverable should be marked **Approved for Customer Submission** until the Delivery Manager / Project Manager has given final approval.
 
 ## 4. Detailed task register
 
