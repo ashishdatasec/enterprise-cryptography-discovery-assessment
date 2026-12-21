@@ -1,15 +1,13 @@
 # Execution Task Register
 ## Enterprise Cryptography Discovery & Assessment
 
-**Document status:** Working Draft – for delivery-team validation  
+**Document status:** Execution Task Register  
 **Version:** 0.2  
 **Delivery start:** 21 December 2026  
 **Planned delivery end:** 14 March 2027  
 **Hypercare / operational handover:** 15 March – 4 April 2027  
 **Project kickoff:** 18 December 2026  
 **Last updated:** 21 December 2026
-
-> **Confidentiality note:** This is a sanitised working document. Do not add customer names, internal hostnames, IP addresses, network diagrams, asset identifiers, credentials, raw packet captures, sensitive cryptographic configurations, or customer evidence. Keep such information only in the authorised customer-controlled repository.
 
 ## 1. Purpose
 
@@ -35,7 +33,7 @@ This register breaks delivery work into trackable tasks with one accountable own
 | SIEM / Monitoring Engineer | Approved log/telemetry review and monitoring-use-case assessment |
 | Customer Network / Service Owner | Customer-side access coordination, technical validation and operational decisions |
 | Technical Lead | First-line technical review of work products, technical accuracy, completeness and evidence traceability |
-| Delivery Manager / Project Manager (you) | Final decision-maker and approver; confirms delivery quality, scope alignment and readiness for customer submission; provides final sign-off |
+| Delivery Manager / Project Manager | Final decision-maker and approver; confirms delivery quality, scope alignment and readiness for customer submission; provides final sign-off |
 
 The delivery owner pool is accepted for this working draft. Customer-side owners remain dependencies and validators, not members of the delivery-team owner pool. One role is assigned as the accountable task owner. Supporting roles may contribute, but accountability remains with the named owner role. Actual individual names can be maintained in the customer-controlled copy if required.
 
@@ -48,7 +46,7 @@ All formal technical outputs follow this approval sequence:
 2. **First-line review:** Technical Lead reviews technical accuracy, completeness, consistency with agreed scope and evidence traceability. Review comments are recorded and resolved.
 3. **Final approval:** Delivery Manager / Project Manager (you) is the decision-maker and final approver. You confirm delivery quality, scope alignment, readiness for customer submission and provide the final sign-off.
 4. **Customer submission:** Only after your approval is the deliverable submitted through the agreed customer communication channel.
-5. **Record keeping:** The sanitised portfolio repository may contain the document title, version, status and approval workflow, but not customer-confidential content or signatures unless explicitly authorised.
+5. **Record keeping:** Project status, document version and approval status are recorded in the project registers.
 
 No deliverable should be marked **Approved for Customer Submission** until the Delivery Manager / Project Manager has given final approval.
 
@@ -61,7 +59,7 @@ No deliverable should be marked **Approved for Customer Submission** until the D
 | EX-001 | Confirm delivery team availability and role coverage | Delivery Manager / Project Manager | Technical Lead | 21-Dec-2026 | 21-Dec-2026 | T01–T04 complete | Team responsibility and availability record | Completed | 21-Dec-2026 |
 | EX-002 | Conduct internal delivery mobilisation and review approved scope boundaries | Delivery Manager / Project Manager | Technical Lead, Customer Service Owner | 21-Dec-2026 | 21-Dec-2026 | T03, T04 | Mobilisation notes and scope boundary checklist | Completed | 21-Dec-2026 |
 | EX-003 | Confirm customer-approved communication and escalation routes | Delivery Manager / Project Manager | Customer Service Owner | 21-Dec-2026 | 22-Dec-2026 | T01, T04 | Communication and escalation route confirmation | Completed | 21-Dec-2026 |
-| EX-004 | Set up sanitised task, RAID, decision and action tracking | Delivery Manager / Project Manager | Technical Lead | 21-Dec-2026 | 22-Dec-2026 | EX-001 | Live delivery registers | Completed | 21-Dec-2026 |
+| EX-004 | Set up task, RAID, decision and action tracking | Delivery Manager / Project Manager | Technical Lead | 21-Dec-2026 | 22-Dec-2026 | EX-001 | Live delivery registers | Completed | 21-Dec-2026 |
 | EX-005 | Review approved discovery methodology and technical prerequisites | Technical Lead | Network Discovery Engineer, Cryptography / PKI SME, Security Analyst | 22-Dec-2026 | 23-Dec-2026 | T02, T03, T04 | Methodology review record and prerequisite checklist | Not Started |
 | EX-006 | Validate permitted discovery sources and collection methods with customer owners | Network Discovery Engineer | Customer Network / Service Owner, Security Analyst | 22-Dec-2026 | 24-Dec-2026 | T04, EX-005 | Approved source/method confirmation (no sensitive details in this register) | Not Started |
 | EX-007 | Confirm evidence handling, retention and secure transfer process | Security Analyst | Delivery Manager / Project Manager, Customer Service Owner | 22-Dec-2026 | 24-Dec-2026 | T04 | Evidence handling procedure confirmation | Not Started |
@@ -77,7 +75,7 @@ No deliverable should be marked **Approved for Customer Submission** until the D
 | EX-017 | Assess certificate, key-management and lifecycle risks within agreed scope | Cryptography / PKI SME | Security Analyst, Customer Service Owner | 18-Jan-2027 | 27-Jan-2027 | EX-012, EX-015 | PKI and key-management risk records | Not Started |
 | EX-018 | Assess network visibility, monitoring and detection gaps | SIEM / Monitoring Engineer | Security Analyst, Network Architect | 18-Jan-2027 | 27-Jan-2027 | EX-013, EX-015 | Monitoring and detection gap assessment | Not Started |
 | EX-019 | Consolidate and deduplicate findings; map each finding to supporting evidence | Security Analyst | Technical Lead, relevant SMEs | 25-Jan-2027 | 29-Jan-2027 | EX-016 to EX-018 | Draft findings register with controlled evidence references | Not Started |
-| EX-020 | Conduct technical challenge and quality review of findings | Quality Reviewer / Technical Lead | Cryptography / PKI SME, Network Architect, Security Analyst | 01-Feb-2027 | 05-Feb-2027 | EX-019 | Technical review comments and disposition log | Not Started |
+| EX-020 | Conduct technical challenge and quality review of findings | Technical Lead | Cryptography / PKI SME, Network Architect, Security Analyst | 01-Feb-2027 | 05-Feb-2027 | EX-019 | Technical review comments and disposition log | Not Started |
 | EX-021 | Hold customer findings-validation workshops | Delivery Manager / Project Manager | Technical Lead, Customer Service Owner, relevant SMEs | 08-Feb-2027 | 12-Feb-2027 | EX-020 | Workshop minutes and customer feedback/action log | Not Started |
 | EX-022 | Update findings based on agreed customer feedback | Security Analyst | Relevant technical SMEs | 11-Feb-2027 | 17-Feb-2027 | EX-021 | Updated findings register and change traceability | Not Started |
 | EX-023 | Develop prioritised remediation recommendations | Technical Lead | Cryptography / PKI SME, Network Architect, Security Analyst | 15-Feb-2027 | 22-Feb-2027 | EX-022 | Prioritised recommendations | Not Started |
