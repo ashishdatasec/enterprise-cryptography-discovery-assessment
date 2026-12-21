@@ -36,7 +36,7 @@ This log records day-to-day delivery progress, completed activities, decisions, 
 
 **Decisions taken:** No specific project decision has been recorded for this date.
 
-**Issues / blockers:** Issues / blockers: Not recorded for this date.
+**Issues / blockers:** Not recorded for this date.
 
 **Deliverable / document updates:** Execution Task Register updated to record EX-001 to EX-004 as completed.
 
