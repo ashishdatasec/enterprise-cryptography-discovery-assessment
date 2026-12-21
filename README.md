@@ -1,4 +1,4 @@
-# Quantum Computing Impact on Enterprise Network Cryptography – Discovery & Post-Quantum Cryptography Readiness Assessment
+# Quantum Computing Impact Assessment – Enterprise Network Cryptography Discovery & Post-Quantum Cryptography Readiness
 
 ## Project overview
 Project delivery workspace for an enterprise network cryptography discovery and assessment engagement, focused on understanding the impact of quantum computing on current cryptographic usage and assessing Post-Quantum Cryptography (PQC) readiness. The work covers evidence-based discovery, technical validation, risk assessment and readiness planning.
