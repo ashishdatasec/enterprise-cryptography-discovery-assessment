@@ -13,7 +13,7 @@
 
 ## Purpose
 
-This log records day-to-day delivery progress, completed activities, decisions, deliverable updates, dependencies and next steps. The customer operates in Australia only; delivery management and coordination are performed remotely. The Delivery Manager / Project Manager leads the confirmed seven-role delivery team and owns governance, planning, RAID, stakeholder communication and reporting. Entries reflect activities confirmed during project execution.
+This log records day-to-day delivery progress, completed activities, decisions, deliverable updates, dependencies and next steps. The customer operates in Australia and New Zealand. I am directly engaged by the customer as an independent consultant. The Delivery Manager / Project Manager leads the confirmed seven-role delivery team and owns governance, planning, RAID, stakeholder communication and reporting. Entries reflect activities confirmed during project execution.
 
 ## Daily Activity Record
 
@@ -40,7 +40,7 @@ This log records day-to-day delivery progress, completed activities, decisions, 
 
 **Deliverable / document updates:** Execution Task Register updated to record EX-001 to EX-004 as completed.
 
-**Next working day priorities:** To be confirmed against the next working day's agreed plan.
+**Next working day priorities:** EX-005 – review the approved discovery methodology and technical prerequisites; EX-006 – validate permitted discovery sources and collection methods; EX-007 – confirm evidence handling, retention and secure transfer requirements. EX-008 and EX-009 are planned to start on 23 December 2026.
 
 ---
 
@@ -79,6 +79,13 @@ Use one copy of this section for each subsequent working day.
 
 ---
 
+## Change history
+
+| Version | Date | Change |
+|---|---|---|
+| 1.0 | 21 December 2026 | Initial daily project activity log |
+| 1.1 | 21 December 2026 | Updated engagement geography and arrangement; recorded next working day priorities against the execution timeline |
+
 ## Activity Recording Principles
 
 1. Record completed work only after it has been confirmed.
@@ -92,4 +99,4 @@ Use one copy of this section for each subsequent working day.
 
 **Completed on 21 December:** EX-001 to EX-004 (team availability and role coverage; internal mobilisation and scope review; communication and escalation routes; task, RAID, decision and action tracking).
 
-**Planned next:** EX-005 methodology and prerequisite review; EX-006 validation of permitted discovery sources and methods; EX-007 evidence handling and retention confirmation; EX-008 discovery data request and collection checklist. These remain planned until completion is confirmed.
+**Planned next:** EX-005 methodology and prerequisite review; EX-006 validation of permitted discovery sources and methods; EX-007 evidence handling and retention confirmation. EX-008 discovery data request and collection checklist and EX-009 technical validation workshop scheduling are planned to start on 23 December 2026. All remain planned until completion is confirmed.
