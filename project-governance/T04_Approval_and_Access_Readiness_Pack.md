@@ -3,30 +3,30 @@
 **Version:** 1.4  
 **WBS:** T04  
 **Overall Status:** IN PROGRESS  
-**Last Reviewed:** 21 December 2026
+**Last Reviewed:** 22 December 2026
 
 ## 1. Purpose
 
 This document records completion of the customer approval and access-readiness work package required for the Quantum Computing Impact Assessment – Enterprise Network Cryptography Discovery & Post-Quantum Cryptography Readiness engagement.
 
-T04 is scheduled from 21 December 2026 to 3 January 2027. Only activities confirmed as completed on 21 December 2026 may be recorded as complete. The remaining approval and readiness activities are pending until confirmed by the relevant customer owner. 
+T04 is scheduled from 21 December 2026 to 3 January 2027. T04.1 was completed on 21 December and T04.2 on 22 December 2026. Required approval areas and operational prerequisites are confirmed. T04.8 final readiness consolidation and the overall exit decision remain pending. 
 
 ## 2. Customer Approval Register
 
 | Ref | Approval area | Current status | Evidence record |
 |---|---|---|---|
-| NET | Network scope, boundaries and network inventory / source-of-truth requirements | Pending confirmation | Record customer decision and evidence reference when received. |
-| AST | Asset inventory | Pending confirmation | Record customer decision and evidence reference when received. |
-| ACC | Network and system access permissions | Pending confirmation | Record customer decision and evidence reference when received. |
-| PRI | Privacy and data handling | Pending confirmation | Record customer decision and evidence reference when received. |
-| MON | Monitoring approach and requirements | Pending confirmation | Record customer decision and evidence reference when received. |
-| CHG | Change-management process | Pending confirmation | Record customer decision and evidence reference when received. |
+| NET | Network scope, boundaries and network inventory / source-of-truth requirements | Confirmed – customer approval received | Authoritative record retained in customer-controlled environment. |
+| AST | Asset inventory | Confirmed – customer approval received | Authoritative record retained in customer-controlled environment. |
+| ACC | Network and system access permissions | Confirmed – customer approval received | Authoritative record retained in customer-controlled environment. |
+| PRI | Privacy and data handling | Confirmed – customer approval received | Authoritative record retained in customer-controlled environment. |
+| MON | Monitoring approach and requirements | Confirmed – customer approval received | Authoritative record retained in customer-controlled environment. |
+| CHG | Change-management process | Confirmed – customer approval received | Authoritative record retained in customer-controlled environment. |
 
 ## 3. Network Scope and Inventory Source
 
 Written customer approval for the network scope and network inventory / source-of-truth requirements has been received. The authoritative approval and scope record are retained in the customer-controlled environment.
 
-**Status: Pending confirmation**
+**Status: Confirmed – customer approval received**
 
 ## 4. Asset Inventory
 
@@ -62,17 +62,17 @@ Written customer approval for the change-management process has been received. I
 
 The T04 exit criteria are not yet met. T04 remains open until:
 
-1. Written customer approvals have been received for all six approval areas.
-2. The authoritative approval records are retained in the controlled customer environment.
-3. The delivery team is to follow the approved scope, access, privacy, monitoring and change constraints.
-4. Customer-specific evidence is excluded from this public repository.
-5. The Project Manager has updated the WBS status register to reflect completion.
+1. The six required approval areas are consolidated in the readiness record.
+2. The authoritative approval records remain retained in the controlled customer environment.
+3. The final readiness decision and any residual actions are recorded.
+4. Customer-specific evidence remains excluded from this public repository.
+5. The Project Manager updates the WBS status register after the T04 exit decision.
 
 **T04 Overall Status: IN PROGRESS**
 
 ## 10. Timeline and approval record
 
-The approved T04 planning window is 21 December 2026–3 January 2027. T04.1 (readiness workstream owners and approval route) is recorded as completed on 21 December 2026 based on the Delivery Manager's confirmation. The six approval areas remain individually pending until their respective activities and decisions are confirmed.
+The approved T04 planning window is 21 December 2026–3 January 2027. T04.1 (readiness workstream owners and approval route) is recorded as completed on 21 December 2026 based on the Delivery Manager's confirmation. The six approval areas and required operational prerequisites are confirmed. T04.8 consolidation and the final readiness decision remain pending.
 
 ## 11. Change History
 
@@ -89,6 +89,6 @@ The approved T04 planning window is 21 December 2026–3 January 2027. T04.1 (re
 | Approval Authority | Relevant customer authorities |
 | Version | 1.4 |
 | Status | In Progress |
-| Last Reviewed | 21 December 2026 |
+| Last Reviewed | 22 December 2026 |
 | Evidence Location | Authorised customer-controlled environment |
 | Repository Copy | Project status record |
