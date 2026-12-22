@@ -28,9 +28,9 @@ Delivery Manager / Project Manager: remotely lead and coordinate the confirmed s
 | T01 | Kick-off and project governance | COMPLETED |
 | T02 | Business requirements and BRD | COMPLETED – APPROVED |
 | T03 | Scope definition and sign-off | COMPLETED – SIGNED |
-| T04 | Network, asset, access, privacy, monitoring and change readiness | COMPLETED – APPROVED |
+| T04 | Network, asset, access, privacy, monitoring and change readiness | IN PROGRESS – 21 Dec activities only completed |
 
-T04 initial readiness approvals were completed within the approved T04 planning window (21 December 2026–3 January 2027). Individual approval dates are not listed in this public register. Ongoing access, asset and change controls continue during execution. Sign-off records are held by the customer and are not published in this repository.
+T04 remains in progress within the approved planning window (21 December 2026–3 January 2027). Only confirmed activities scheduled for 21 December are complete; later activities remain pending. Individual approval dates are not listed in this public register. Ongoing access, asset and change controls continue during execution. Sign-off records are held by the customer and are not published in this repository.
 
 ## Scope at a glance
 
@@ -42,7 +42,7 @@ T04 initial readiness approvals were completed within the approved T04 planning 
 
 ## Delivery progress as at 21 December 2026
 
-- T01–T04: completed; T02 approved, T03 signed and T04 approved.
+- T01–T04: in progress; T02 approved and T03 signed.
 - EX-001–EX-004: completed on 21 December 2026.
 - EX-005: planned for 22–23 December 2026; not yet started as at this status date.
 
