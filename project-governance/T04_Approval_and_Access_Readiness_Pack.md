@@ -32,7 +32,7 @@ Written customer approval for the network scope and network inventory / source-o
 
 Written customer approval for the asset inventory readiness area has been received. The authoritative approval and inventory record are retained in the customer-controlled environment.
 
-**Status: Pending confirmation**
+**Status: Confirmed – customer approval received**
 
 ## 5. Access Permissions
 
@@ -60,7 +60,7 @@ Written customer approval for the change-management process has been received. I
 
 ## 9. T04 Exit Criteria and Completion
 
-The T04 exit criteria are not yet met. T04 remains open until:
+The six approval areas and required operational prerequisites are confirmed. The T04 exit criteria are not yet met because final consolidation and the overall readiness decision have not yet been recorded. T04 remains open until:
 
 1. The six required approval areas are consolidated in the readiness record.
 2. The authoritative approval records remain retained in the controlled customer environment.
