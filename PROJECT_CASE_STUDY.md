@@ -7,7 +7,7 @@
 - **Customer geography:** Australia and New Zealand; I am directly engaged by the customer as an independent consultant
 - **Engagement:** Enterprise network cryptography discovery and post-quantum cryptography (PQC) readiness assessment
 - **Duration:** 12-week delivery (21 Dec 2026–14 Mar 2027) plus 3-week hypercare and operational handover (15 Mar–4 Apr 2027)
-- **Delivery approach:** Six two-week Agile sprints, supported by project governance and formal change control
+- **Delivery approach:** Hybrid Agile/Scrum – six two-week sprints supported by formal project governance, customer approval gates and change control
 - **Delivery team:** Seven roles
 
 ## Purpose of this case study
