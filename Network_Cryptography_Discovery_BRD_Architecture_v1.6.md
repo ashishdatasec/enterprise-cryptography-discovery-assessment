@@ -1,7 +1,7 @@
 **BUSINESS REQUIREMENTS DOCUMENT  
 & SOLUTION ARCHITECTURE**
 
-Version 1.6 \| 21 December 2026 \| 12-week Project Delivery (21 December
+Version 1.7 | 22 December 2026 \| 12-week Project Delivery (21 December
 2026–14 March 2027) + 3-week Post-Delivery Hypercare (15 March–4 April
 2027)
 
@@ -295,10 +295,10 @@ authorised customer risk owner.
 | Project Manager / Delivery Lead |                      |
 
 Project status note (21 December 2026): T01 – Completed; T02 – Completed
-/ Approved; T03 – Completed / Signed; T04 – Completed / Approved (six written customer approval areas confirmed). T04
+/ Approved; T03 – Completed / Signed; T04 – In Progress (only confirmed 21 December activities completed). T04
 status is tracked against the approved 21 December 2026–3 January 2027
 activity window. Only activities scheduled for 21 December are recorded
-as completed; later T04 activities remain pending until completed.
+as completed; later T04 activities scheduled after 21 December remain pending until completion is confirmed.
 Approval evidence is retained in the customer-controlled project
 environment. Ongoing access, privacy, monitoring and change controls
 continue to apply during delivery.
