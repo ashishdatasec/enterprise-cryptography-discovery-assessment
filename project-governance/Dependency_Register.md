@@ -23,7 +23,7 @@ The Delivery Manager will validate each item with the relevant owner, record the
 | DEP-007 | Approved endpoint, configuration and cloud inventory sources | Customer Platform / Cloud Owners | Non-network-visible cryptographic settings may be missed | Identify source owners, export formats and access prerequisites | Confirmed – all sources available and accessible |
 | DEP-008 | Certificate inventory, PKI and lifecycle records | Customer PKI / Certificate Owners | Certificate and key-property assessment may be incomplete | Confirm approved exports and responsible SMEs | Confirmed – all records available and accessible |
 | DEP-009 | Technical access accounts, least-privilege roles and MFA | Customer Access / IAM Owners | Collection and validation work may be delayed | Confirm access request path, approvals and lead times | Confirmed – accounts, permissions and MFA ready |
-| DEP-010 | Privacy, data classification and permitted evidence fields | Customer Privacy / Legal / Security | Collection may need to be restricted or redesigned | Confirm minimum data, exclusions and handling conditions | Monitor |
+| DEP-010 | Privacy, data classification and permitted evidence fields | Customer Privacy / Legal / Security | Collection may need to be restricted or redesigned | Confirm minimum data, exclusions and handling conditions | Confirmed and documented |
 | DEP-011 | Data residency, cross-border transfer and approved processing locations for Australia and New Zealand | Customer Privacy / Security / Legal | Data movement or processing may be restricted | Confirm permitted locations and transfer route before data movement | Monitor |
 | DEP-012 | Retention, secure storage, transfer and deletion requirements | Customer Security / Records Owner | Evidence handling and close-out may be delayed | Agree controls, retention period and deletion confirmation process | Monitor |
 | DEP-013 | SIEM export access, log schema and integration permissions | Customer SOC / SIEM Owner | Correlation and monitoring coverage analysis may be limited | Confirm supported exports, fields and access permissions | Monitor |
@@ -46,6 +46,7 @@ The Delivery Manager will validate each item with the relevant owner, record the
 - DEP-007 – Endpoint, configuration and cloud inventory sources: **All available and accessible**.
 - DEP-008 – Certificate inventory, PKI and lifecycle records: **All available and accessible**.
 - DEP-009 – Technical accounts, permissions and MFA: **All ready**.
+- DEP-010 – Privacy, data classification and permitted evidence fields: **Confirmed and documented**.
 - T04.2 – Review permitted network scope and source-of-truth requirements: **Completed**, based on Delivery Manager confirmation.
 - EX-005 – Review approved discovery methodology and technical prerequisites: **In Progress**, based on Delivery Manager update.
 - EX-006 – Validate permitted discovery sources and collection methods: **Expected to start later today**; start/progress confirmation is pending.
