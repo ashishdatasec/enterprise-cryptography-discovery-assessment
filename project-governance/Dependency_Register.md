@@ -6,7 +6,7 @@
 
 ## Purpose and status rules
 
-This register captures dependencies that may affect delivery. Items below are **candidate dependencies identified from the approved project scope, architecture, delivery plan and current task sequence**. They are not statements that a blocker has occurred or that a customer commitment is overdue.
+This register captures dependencies that may affect delivery. Items below are confirmed project dependencies and readiness inputs. Their statuses are based on Delivery Manager confirmation; detailed customer-controlled evidence remains in the authorised customer environment.
 
 The Delivery Manager will validate each item with the relevant owner, record the required-by date and impact, and update its status as information becomes available. Customer-controlled technical details and access information must remain in the customer environment.
 
@@ -37,7 +37,7 @@ The Delivery Manager will validate each item with the relevant owner, record the
 | DEP-021 | Data quality checks across source records (missing, duplicate, outdated and inconsistent information) | Customer source owners and technical specialists | Inaccurate or incomplete analysis may affect findings and coverage | Record data-quality checks, exceptions and treatment; retain detailed evidence in the customer-controlled environment | Confirmed – checks completed; no major gaps (Delivery Manager confirmed) |
 | DEP-022 | Named ownership for each data source, including clarification, validation and issue resolution | Customer source owners and technical specialists | Questions or data issues may remain unresolved and affect delivery decisions | Maintain source-to-owner mapping and agreed escalation route in the controlled project records | Confirmed – all data sources have responsible owners (Delivery Manager confirmed) |
 | DEP-023 | Operational approvals for planned discovery activities, including monitoring, access and required change windows | Customer operational and control owners | Discovery activity may be delayed or operate outside approved controls | Confirm and track approvals against the approved activity and change process | Completed – all required operational approvals confirmed (Delivery Manager confirmed for 22-Dec-2026) |
-| DEP-023 | Operational approvals for planned discovery activities, including monitoring, access and required change windows | Customer operational, access and change-control owners | Discovery activities may be delayed or conducted outside approved operating conditions | Confirm approval coverage before the relevant activity; retain restricted approval records in the customer-controlled environment | Completed – all required operational approvals confirmed (Delivery Manager confirmed) |
+
 
 ## Current delivery position – 22 December 2026
 
@@ -64,9 +64,8 @@ The Delivery Manager will validate each item with the relevant owner, record the
 - DEP-020 – Correlation between inventory, telemetry, certificate and configuration records: **Complete and validated**, based on Delivery Manager confirmation.
 - DEP-021 – Data quality checks across source records: **Completed; no major gaps identified**, based on Delivery Manager confirmation.
 - DEP-022 – Data source ownership: **All sources mapped to confirmed responsible owners**, based on Delivery Manager confirmation.
-- DEP-023 – Operational approvals: **All required approvals confirmed**, based on Delivery Manager confirmation for 22 December 2026.
-- DEP-023 – Operational approvals: **All required approvals confirmed**, based on Delivery Manager confirmation.
-- The candidate dependencies above are monitoring items. No item should be labelled a blocker unless an actual constraint is confirmed and its impact is assessed.
+- DEP-023 – Operational approvals: **All required operational approvals confirmed**, based on Delivery Manager confirmation for 22 December 2026.
+- All listed dependencies are confirmed available or complete. No current dependency is recorded as a blocker; reassess if a new constraint is reported.
 
 ## Daily PM review
 
