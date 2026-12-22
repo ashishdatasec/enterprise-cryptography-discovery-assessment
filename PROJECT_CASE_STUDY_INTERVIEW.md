@@ -32,14 +32,14 @@ I lead and coordinate the seven-role delivery team remotely. My accountability c
 6. Security Analyst
 7. SIEM / Monitoring Engineer
 
-Customer Network / Service Owners provide access coordination, technical validation and operational decisions as customer-side stakeholders; they are not counted in the seven-role Delivery Partner team.
+Customer Network / Service Owners provide access coordination, technical validation and operational decisions as customer-side stakeholders; they are not part of the seven-role delivery team.
 
 ## Governance and delivery controls
 
 - T01 – Kick-off and project governance: completed
 - T02 – Business requirements and BRD: completed / approved
 - T03 – Scope definition and sign-off: completed / signed
-- T04 – Network, asset, access, privacy, monitoring and change readiness: completed / approved within the approved T04 planning window (21 December 2026–3 January 2027); individual approval dates are not listed publicly, and written approvals remain in the customer-controlled environment
+- T04 – Network, asset, access, privacy, monitoring and change readiness: in progress; only confirmed 21 December activities are complete, and later activities remain pending
 - EX-001 to EX-004: completed on 21 Dec 2026 (team availability, internal mobilisation/scope review, communication/escalation routes, and task/RAID/decision/action tracking)
 - Subsequent execution tasks remain governed by the live task register and are not represented here as completed.
 
@@ -55,7 +55,7 @@ Cryptographic inventory with provenance/confidence; coverage and visibility-gap 
 
 ## What this project demonstrates
 
-**What this real project demonstrates:** remote delivery leadership, multi-specialist team coordination, governance across customer/vendor boundaries, scope and change control, risk/dependency management, deliverable assurance and the ability to manage a technically complex security assessment without overstating personal engineering involvement.
+**What this real project demonstrates:** remote delivery leadership, multi-specialist team coordination, governance across the customer and independent-consultant delivery arrangement, scope and change control, risk/dependency management, deliverable assurance and the ability to manage a technically complex security assessment without overstating personal engineering involvement.
 
 **Related project records:** WBS status register, execution task register, daily activity log, deliverable review register and T04 readiness status pack. Customer-controlled approval evidence and restricted operational details are not included.
 
