@@ -1,14 +1,13 @@
 **DELIVERY PLAN  
 & RACI MATRIX**
 
-Version 1.5 \| 21 December 2026 \| Estimated delivery: 21 December
+Version 1.6 | 22 December 2026 \| Estimated delivery: 21 December
 2026–14 March 2027 \| Hypercare: 15 March–4 April 2027
 
 *Document status: Updated project baseline, reviewed 21 December 2026.
 Pre-sales and business analysis: 7–17 December 2026 (completed).
 Customer kickoff: 18 December 2026 (held). T01 – Completed; T02 –
-Completed / Approved; T03 – Completed / Signed; T04 – Completed –
-Approved. EX-001 to EX-004 were completed on 21 December 2026. Project
+Completed / Approved; T03 – Completed / Signed; T04 – In Progress (21 December activities completed; remaining activities pending). EX-001 to EX-004 were completed on 21 December 2026. Project
 Delivery Day 1: 21 December 2026. Baseline dates remain unchanged; any
 change requires formal change control.*
 
@@ -121,8 +120,8 @@ where the decision concerns its environment, risk or acceptance. PM is
 accountable for managing delivery artefacts, not for making customer
 business or risk decisions.
 
-| **Activity / work package**                                   | **PM** | **BA** | **SA** | **SNE** | **NE** | **DA** | **PQC** | **SIEM** | **INF** | **QA** | **Customer** |
-|---------------------------------------------------------------|--------|--------|--------|---------|--------|--------|---------|----------|---------|--------|--------------|
+| **Activity / work package**                                   | **Delivery Manager** | **Technical Lead** | **Network Discovery Engineer** | **Network Architect** | **Cryptography / PKI SME** | **Security Analyst** | **SIEM / Monitoring Engineer** | **Customer** |
+|---------------------------------------------------------------|---------------------|-----------------|-------------------------------|------------------|--------------------------|----------------|--------------------------|------------|
 | Kickoff, governance and integrated plan                       | A/R    | C      | C      | I       | I      | I      | I       | I        | I       | I      | C            |
 | Elicitation, BRD and requirements traceability                | R      | R      | C      | C       | C      | C      | C       | I        | I       | C      | A\*          |
 | Scope, exclusions and change control                          | R      | R      | C      | C       | I      | I      | I       | I        | I       | I      | A\*          |
@@ -152,7 +151,7 @@ customer authority retains approval.
 | T01    | Kickoff, governance, stakeholder map and communication plan                            | PM / Delivery Manager                    | 18 Dec 2026             | Kickoff minutes, governance and contact list | Completed            |
 | T02    | Elicit, validate and baseline requirements; confirm Product Owner                      | Business Analyst                         | 7–17 Dec 2026           | Approved BRD, decision log and backlog       | Completed / Approved |
 | T03    | Confirm in-scope segments, applications, cloud accounts and exclusions                 | PM + Network Lead                        | 7–17 Dec 2026           | Signed scope and coverage register           | Completed / Signed   |
-| T04    | Access, privacy, monitoring and change approvals                                       | Customer owners; PM tracks               | 21 Dec 2026–3 Jan 2027  | Approved access and collection plan          | COMPLETED – APPROVED; six written approval areas confirmed |
+| T04    | Access, privacy, monitoring and change approvals                                       | Customer owners; PM tracks               | 21 Dec 2026–3 Jan 2027  | Approved access and collection plan          | In Progress; only 21 Dec activities completed |
 | T05    | AS-IS assessment: network diagrams, CMDB, SIEM, certificates and configurations        | BA + Architect                           | 4–17 Jan 2027           | AS-IS and source assessment                  | Not Started          |
 | T06    | TO-BE architecture, data flow, security and retention design                           | Solution Architect                       | 4–17 Jan 2027           | Reviewed architecture and design decisions   | Not Started          |
 | T07    | Discovery runbook, sensor placement and pilot plan                                     | Senior Network Engineer                  | 4–17 Jan 2027           | Approved runbook and pilot plan              | Not Started          |
@@ -170,7 +169,7 @@ customer authority retains approval.
 | T19    | Executive presentation, customer sign-off and handover                                 | PM / Delivery Manager                    | 10–14 Mar 2027          | Accepted deliverables and closure report     | Not Started          |
 | T20    | Daily RAID, sprint reporting, change control and stakeholder communication             | PM / Delivery Manager                    | 21 Dec 2026–14 Mar 2027 | Current RAID, status reports and decisions   | Not Started          |
 
-# 8. Agile Sprint Plan and Milestones
+# 8. Detailed Task-wise Calendar (baseline plan)\n\nThe dates below break the approved WBS windows into practical work packages. T04 sub-activities are planning slots only; no customer approval is assumed complete unless separately confirmed and evidenced. Dates remain subject to customer availability and formal change control.\n\n| Task ID | Planned dates | Activity | Owner | Status as at 22 Dec 2026 |\n|---|---|---|---|---|\n| T04.1 | 21 Dec 2026 | Confirm readiness workstream owners and approval route | Delivery Manager; customer owners | Completed only if confirmed in Day 1 record; otherwise pending confirmation |\n| T04.2 | 22–23 Dec 2026 | Review permitted network scope and source-of-truth requirements | Network Architect; Network Discovery Engineer; customer Network Owner | Planned / In Progress |\n| T04.3 | 22–24 Dec 2026 | Validate asset inventory sources and owner contacts | Security Analyst; customer Asset Owner | Planned / In Progress |\n| T04.4 | 23–28 Dec 2026 | Confirm least-privilege access, access route and account prerequisites | Technical Lead; customer access owners | Pending |\n| T04.5 | 24–29 Dec 2026 | Confirm privacy, data handling, retention, transfer and deletion requirements | Security Analyst; customer Privacy/Legal | Pending |\n| T04.6 | 28–30 Dec 2026 | Confirm passive monitoring boundaries, telemetry sources and operational constraints | Network Discovery Engineer; SIEM/Monitoring Engineer; customer Network/SOC | Pending |\n| T04.7 | 30 Dec 2026–2 Jan 2027 | Confirm change-control route, maintenance windows and escalation conditions | Delivery Manager; Technical Lead; customer Change Owner | Pending |\n| T04.8 | 3 Jan 2027 | Consolidate approval evidence, gaps and readiness decision; update T04 status | Delivery Manager; customer approval owners | Pending |\n\n## 8.1 Execution tasks – dated working schedule\n\n| Task ID | Planned dates | Activity | Accountable owner | Status as at 22 Dec 2026 |\n|---|---|---|---|---|\n| EX-001 | 21 Dec | Confirm delivery team availability and role coverage | Delivery Manager | Completed – 21 Dec |\n| EX-002 | 21 Dec | Internal delivery mobilisation and review approved scope boundaries | Delivery Manager | Completed – 21 Dec |\n| EX-003 | 21 Dec (target 22 Dec) | Confirm customer-approved communication and escalation routes | Delivery Manager | Completed – 21 Dec |\n| EX-004 | 21 Dec (target 22 Dec) | Set up task, RAID, decision and action tracking | Delivery Manager | Completed – 21 Dec |\n| EX-005 | 22–23 Dec | Review approved discovery methodology and technical prerequisites | Technical Lead | Not Started / In Progress only on confirmation |\n| EX-006 | 22–24 Dec | Validate permitted discovery sources and collection methods | Technical Lead | Not Started / In Progress only on confirmation |\n| EX-007 | 22–24 Dec | Confirm evidence handling, retention and secure transfer process | Security Analyst | Not Started / In Progress only on confirmation |\n| EX-008 | 23–28 Dec | Prepare discovery data request and collection checklist | Security Analyst | Not Started |\n| EX-009 | 23–28 Dec | Confirm technical validation workshops and stakeholder availability | Delivery Manager | Not Started |\n\n# 9. Agile Sprint Plan and Milestones
 
 | **Sprint** | **Dates**              | **Primary outcomes**                                                          |
 |------------|------------------------|-------------------------------------------------------------------------------|
