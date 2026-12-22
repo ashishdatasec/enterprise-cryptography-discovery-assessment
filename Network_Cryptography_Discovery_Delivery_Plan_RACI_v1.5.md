@@ -160,7 +160,42 @@ The Delivery Manager owns delivery governance and document readiness. The Techni
 | T19    | Executive presentation, customer sign-off and handover                                 | PM / Delivery Manager                    | 10–14 Mar 2027          | Accepted deliverables and closure report     | Not Started          |
 | T20    | Daily RAID, sprint reporting, change control and stakeholder communication             | PM / Delivery Manager                    | 21 Dec 2026–14 Mar 2027 | Current RAID, status reports and decisions   | Not Started          |
 
-# 8. Detailed Task-wise Calendar (baseline plan)\n\nThe dates below break the approved WBS windows into practical work packages. T04 sub-activities are tracked against their planned dates. Required approval areas and operational prerequisites are confirmed; T04.8 final readiness consolidation remains pending. Dates remain subject to customer availability and formal change control.\n\n| Task ID | Planned dates | Activity | Owner | Status as at 22 Dec 2026 |\n|---|---|---|---|---|\n| T04.1 | 21 Dec 2026 | Confirm readiness workstream owners and approval route | Delivery Manager; customer owners | Completed – 21 Dec 2026 (user-confirmed) |\n| T04.2 | 22–23 Dec 2026 | Review permitted network scope and source-of-truth requirements | Network Architect; Network Discovery Engineer; customer Network Owner | Completed – 22 Dec 2026 (user-confirmed) |\n| T04.3 | 22–24 Dec 2026 | Validate asset inventory sources and owner contacts | Security Analyst; customer Asset Owner | Planned / In Progress |\n| T04.4 | 23–28 Dec 2026 | Confirm least-privilege access, access route and account prerequisites | Technical Lead; customer access owners | Pending |\n| T04.5 | 24–29 Dec 2026 | Confirm privacy, data handling, retention, transfer and deletion requirements | Security Analyst; customer Privacy/Legal | Pending |\n| T04.6 | 28–30 Dec 2026 | Confirm passive monitoring boundaries, telemetry sources and operational constraints | Network Discovery Engineer; SIEM/Monitoring Engineer; customer Network/SOC | Pending |\n| T04.7 | 30 Dec 2026–2 Jan 2027 | Confirm change-control route, maintenance windows and escalation conditions | Delivery Manager; Technical Lead; customer Change Owner | Pending |\n| T04.8 | 3 Jan 2027 | Consolidate approval evidence, gaps and readiness decision; update T04 status | Delivery Manager; customer approval owners | Pending |\n\n## 8.1 Execution tasks – dated working schedule\n\n| Task ID | Planned dates | Activity | Accountable owner | Status as at 22 Dec 2026 |\n|---|---|---|---|---|\n| EX-001 | 21 Dec | Confirm delivery team availability and role coverage | Delivery Manager | Completed – 21 Dec |\n| EX-002 | 21 Dec | Internal delivery mobilisation and review approved scope boundaries | Delivery Manager | Completed – 21 Dec |\n| EX-003 | 21 Dec (target 22 Dec) | Confirm customer-approved communication and escalation routes | Delivery Manager | Completed – 21 Dec |\n| EX-004 | 21 Dec (target 22 Dec) | Set up task, RAID, decision and action tracking | Delivery Manager | Completed – 21 Dec |\n| EX-005 | 22–23 Dec | Review approved discovery methodology and technical prerequisites | Technical Lead | Completed – 22 Dec (user-confirmed) |\n| EX-006 | 22–24 Dec | Validate permitted discovery sources and collection methods | Network Discovery Engineer | Completed – 22 Dec (user-confirmed) |\n| EX-007 | 22–24 Dec | Confirm evidence handling, retention and secure transfer process | Security Analyst | Completed – 22 Dec (user-confirmed and approved) |\n| EX-008 | 23–28 Dec | Prepare discovery data request and collection checklist | Network Discovery Engineer | Not Started |\n| EX-009 | 23–28 Dec | Confirm technical validation workshops and stakeholder availability | Delivery Manager | Not Started |\n\n# 9. Agile Sprint Plan and Milestones
+# 8. Detailed Readiness and Execution Schedule
+
+This section translates the approved work breakdown structure into a dated activity schedule. It identifies the planned work, accountable owners and delivery status as at 22 December 2026. Readiness inputs and dependencies are recorded separately from task closure: a confirmed prerequisite does not, by itself, mean that the related activity has been formally closed.
+
+## 8.1 Readiness Workstream – T04
+
+| Task ID | Planned dates | Activity and expected outcome | Accountable owner | Status as at 22 Dec 2026 |
+|---|---|---|---|---|
+| T04.1 | 21 Dec 2026 | Confirm readiness workstream owners and approval route | Delivery Manager, with customer owners | **Completed** – 21 Dec 2026 |
+| T04.2 | 22–23 Dec 2026 | Review permitted network scope and source-of-truth requirements | Network Architect / Network Discovery Engineer | **Completed** – 22 Dec 2026 |
+| T04.3 | 22–24 Dec 2026 | Validate asset inventory sources and owner contacts | Security Analyst | **Inputs confirmed; task closure pending.** Asset inventory and source ownership dependencies are confirmed. |
+| T04.4 | 23–28 Dec 2026 | Confirm least-privilege access, access route and account prerequisites | Technical Lead | **Prerequisites confirmed; task closure pending.** Access and account readiness dependencies are confirmed. |
+| T04.5 | 24–29 Dec 2026 | Confirm privacy, data handling, retention, transfer and deletion requirements | Security Analyst | **Requirements confirmed; task closure pending.** Privacy, residency, retention and evidence-handling requirements are confirmed. |
+| T04.6 | 28–30 Dec 2026 | Confirm passive monitoring boundaries, telemetry sources and operational constraints | Network Discovery Engineer, supported by SIEM / Monitoring Engineer | **Inputs and operational approvals confirmed; task closure pending.** |
+| T04.7 | 30 Dec 2026–2 Jan 2027 | Confirm change-control route, maintenance windows and escalation conditions | Delivery Manager, supported by Technical Lead | **Route and approval requirements confirmed; task closure pending.** |
+| T04.8 | 3 Jan 2027 | Consolidate readiness records, confirm any outstanding gaps and record the final readiness decision | Delivery Manager, with authorised customer approval owners | **Pending.** This is the final T04 work-package readiness gate. |
+
+**T04 work-package status: In Progress.** The T04.1 and T04.2 activities are complete. The required readiness inputs, dependencies and operational approval areas have been confirmed. T04 remains open until the remaining activity records are closed and the T04.8 readiness decision is documented. No unresolved dependency has been confirmed as a blocker.
+
+## 8.2 Execution Tasks – Dated Working Schedule
+
+| Task ID | Planned dates | Activity and expected outcome | Accountable owner | Status as at 22 Dec 2026 |
+|---|---|---|---|---|
+| EX-001 | 21 Dec 2026 | Confirm delivery team availability and role coverage | Delivery Manager | **Completed** – 21 Dec 2026 |
+| EX-002 | 21 Dec 2026 | Complete internal delivery mobilisation and review approved scope boundaries | Delivery Manager | **Completed** – 21 Dec 2026 |
+| EX-003 | 21 Dec 2026 (target 22 Dec) | Confirm customer-approved communication and escalation routes | Delivery Manager | **Completed** – 21 Dec 2026 |
+| EX-004 | 21 Dec 2026 (target 22 Dec) | Establish task, RAID, decision and action tracking | Delivery Manager | **Completed** – 21 Dec 2026 |
+| EX-005 | 22–23 Dec 2026 | Review approved discovery methodology and technical prerequisites | Technical Lead | **Completed** – 22 Dec 2026 |
+| EX-006 | 22–24 Dec 2026 | Validate permitted discovery sources and collection methods | Network Discovery Engineer | **Completed** – 22 Dec 2026 |
+| EX-007 | 22–24 Dec 2026 | Confirm evidence handling, retention and secure transfer process | Security Analyst | **Completed and approved** – 22 Dec 2026 |
+| EX-008 | 23–28 Dec 2026 | Prepare the discovery data request and collection checklist | Network Discovery Engineer | **Not Started** |
+| EX-009 | 23–28 Dec 2026 | Confirm technical validation workshops and stakeholder availability | Delivery Manager | **Not Started** |
+
+**Status management:** Completed activities are recorded against confirmed delivery outcomes. Activities whose prerequisites are available but whose closure has not yet been confirmed remain open. Future activities retain their planned status until work begins. Any change to the approved dates or scope will be managed through formal change control.
+
+# 9. Agile Sprint Plan and Milestones
 
 | **Sprint** | **Dates**              | **Primary outcomes**                                                          |
 |------------|------------------------|-------------------------------------------------------------------------------|
