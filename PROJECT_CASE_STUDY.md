@@ -39,8 +39,9 @@ Customer Network / Service Owners provide access coordination, technical validat
 - T01 – Kick-off and project governance: completed
 - T02 – Business requirements and BRD: completed / approved
 - T03 – Scope definition and sign-off: completed / signed
-- T04 – Network, asset, access, privacy, monitoring and change readiness: in progress; only confirmed 21 December activities are complete, and later activities remain pending
+- T04 – Network, asset, access, privacy, monitoring and change readiness: in progress; T04.1 and T04.2 are complete, required approval areas are confirmed, and T04.8 final readiness consolidation remains pending
 - EX-001 to EX-004: completed on 21 Dec 2026 (team availability, internal mobilisation/scope review, communication/escalation routes, and task/RAID/decision/action tracking)
+- T04.2 and EX-005 to EX-007: completed on 22 Dec 2026; evidence handling, retention and secure transfer process confirmed approved
 - Subsequent execution tasks remain governed by the live task register and are not represented here as completed.
 
 ## Scope and boundaries
