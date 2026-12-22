@@ -6,7 +6,7 @@
 
 ## Schedule rules
 - Dates below retain the approved WBS and execution-register windows.
-- T04 sub-task dates are proposed planning slots within the approved T04 window (21 December 2026–3 January 2027); they are not evidence that customer approvals have been granted.
+- T04 sub-task dates are planned activities within the approved T04 window (21 December 2026–3 January 2027). Required approval areas and operational prerequisites are confirmed; activity closure is tracked separately.
 - EX-001 to EX-004 are confirmed complete on 21 December 2026.
 - T04.2 and EX-005 to EX-007 are confirmed complete on 22 December 2026.
 - EX-008 onward must remain pending, in progress or completed only when actual work is confirmed.
@@ -44,11 +44,11 @@
 |---|---|---|---|---|
 | T04.1 | 21 Dec 2026 | Confirm readiness workstream owners and approval route | Delivery Manager / customer owners | Completed – 21 Dec 2026 (user-confirmed) |
 | T04.2 | 22–23 Dec 2026 | Review permitted network scope and source-of-truth requirements | Network Architect / Network Discovery Engineer / customer Network Owner | Completed – 22 Dec 2026 (user-confirmed) |
-| T04.3 | 22–24 Dec 2026 | Validate asset inventory sources and owner contacts | Security Analyst / customer Asset Owner | Pending confirmation |
-| T04.4 | 23–28 Dec 2026 | Confirm least-privilege access, access route and account prerequisites | Technical Lead / customer access owners | Pending |
-| T04.5 | 24–29 Dec 2026 | Confirm privacy, data handling, retention, transfer and deletion requirements | Security Analyst / customer Privacy-Legal | Pending |
-| T04.6 | 28–30 Dec 2026 | Confirm passive monitoring boundaries, telemetry sources and operational constraints | Network Discovery Engineer / SIEM-Monitoring Engineer / customer Network-SOC | Pending |
-| T04.7 | 30 Dec 2026–2 Jan 2027 | Confirm change-control route, maintenance windows and escalation conditions | Delivery Manager / Technical Lead / customer Change Owner | Pending |
+| T04.3 | 22–24 Dec 2026 | Validate asset inventory sources and owner contacts | Security Analyst | Inputs confirmed; task closure pending |
+| T04.4 | 23–28 Dec 2026 | Confirm least-privilege access, access route and account prerequisites | Technical Lead | Prerequisites confirmed; task closure pending |
+| T04.5 | 24–29 Dec 2026 | Confirm privacy, data handling, retention, transfer and deletion requirements | Security Analyst | Requirements confirmed; task closure pending |
+| T04.6 | 28–30 Dec 2026 | Confirm passive monitoring boundaries, telemetry sources and operational constraints | Network Discovery Engineer / SIEM-Monitoring Engineer | Inputs and operational approvals confirmed; task closure pending |
+| T04.7 | 30 Dec 2026–2 Jan 2027 | Confirm change-control route, maintenance windows and escalation conditions | Delivery Manager / Technical Lead | Route and approval requirements confirmed; task closure pending |
 | T04.8 | 3 Jan 2027 | Consolidate approval evidence, gaps and readiness decision; update T04 status | Delivery Manager / relevant customer approval owners | Pending |
 
 ## 3. Execution task calendar
@@ -60,7 +60,7 @@
 | EX-003 | 21 Dec (target 22 Dec) | Confirm customer-approved communication and escalation routes | Delivery Manager | Completed – 21 Dec |
 | EX-004 | 21 Dec (target 22 Dec) | Set up task, RAID, decision and action tracking | Delivery Manager | Completed – 21 Dec |
 | EX-005 | 22–23 Dec | Review approved discovery methodology and technical prerequisites | Technical Lead | Completed – 22 Dec (user-confirmed) |
-| EX-006 | 22–24 Dec | Validate permitted discovery sources and collection methods | Technical Lead | Completed – 22 Dec (user-confirmed) |
+| EX-006 | 22–24 Dec | Validate permitted discovery sources and collection methods | Network Discovery Engineer | Completed – 22 Dec (user-confirmed) |
 | EX-007 | 22–24 Dec | Confirm evidence handling, retention and secure transfer process | Security Analyst | Completed – 22 Dec 2026 (user-confirmed and approved) |
 | EX-008 | 23–28 Dec | Prepare discovery data request and collection checklist | Security Analyst | Not started |
 | EX-009 | 23–28 Dec | Confirm technical validation workshops and stakeholder availability | Delivery Manager | Not started |
@@ -69,6 +69,8 @@
 | EX-029–EX-031 | 15 Mar–4 Apr 2027 | Handover, hypercare and engagement closure | Delivery Manager / Technical Lead | Not started |
 
 ## 4. Sprint and milestone calendar
+
+The six two-week sprints operate under a hybrid Agile/Scrum approach. Sprint planning, daily coordination, sprint reviews and retrospectives are managed through existing project registers and team working sessions. Formal governance, RAID, customer approval gates and change control remain in place; no separate project-management platform is required.
 
 | Sprint | Dates | Planned focus |
 |---|---|---|
