@@ -110,39 +110,30 @@ assigned by the Delivery Manager and Technical Lead.
 
 # 6. RACI Matrix
 
-The RACI columns use the seven confirmed delivery roles. Specialist
-activities shown in earlier planning breakdowns are covered within these
-roles and do not represent additional delivery-team positions.
+The RACI uses the seven confirmed delivery roles. Customer decision-makers are shown in a separate Customer column and are not part of the delivery team.
 
-R = Responsible (performs the work); A = Accountable (one final owner);
-C = Consulted; I = Informed. Customer approvals remain with the customer
-where the decision concerns its environment, risk or acceptance. PM is
-accountable for managing delivery artefacts, not for making customer
-business or risk decisions.
+R = Responsible; A = Accountable; C = Consulted; I = Informed. Customer approval, business acceptance and risk acceptance remain with the authorised customer role.
 
-| **Activity / work package**                                   | **Delivery Manager** | **Technical Lead** | **Network Discovery Engineer** | **Network Architect** | **Cryptography / PKI SME** | **Security Analyst** | **SIEM / Monitoring Engineer** | **Customer** |
-|---------------------------------------------------------------|---------------------|-----------------|-------------------------------|------------------|--------------------------|----------------|--------------------------|------------|
-| Kickoff, governance and integrated plan                       | A/R    | C      | C      | I       | I      | I      | I       | I        | I       | I      | C            |
-| Elicitation, BRD and requirements traceability                | R      | R      | C      | C       | C      | C      | C       | I        | I       | C      | A\*          |
-| Scope, exclusions and change control                          | R      | R      | C      | C       | I      | I      | I       | I        | I       | I      | A\*          |
-| Network/data-source access approvals                          | R      | I      | C      | C       | I      | I      | I       | I        | C       | I      | A            |
-| AS-IS assessment and source mapping                           | A      | R      | R      | C       | C      | C      | C       | C        | C       | I      | C            |
-| Architecture and security design                              | A      | C      | R      | C       | C      | C      | C       | C        | C       | C      | C            |
-| passive network monitoring sensor setup and network discovery | A      | I      | C      | R       | R      | C      | C       | I        | C       | C      | I            |
-| Endpoint/cloud/certificate evidence collection                | A      | C      | C      | I       | I      | C      | C       | I        | R       | C      | C            |
-| SIEM integration and field mapping                            | A      | I      | C      | C       | I      | C      | I       | R        | C       | C      | C            |
-| Inventory normalisation and asset mapping                     | A      | R      | C      | C       | C      | R      | C       | C        | C       | C      | C            |
-| Cryptographic technical validation                            | A      | I      | C      | R       | R      | R      | R       | I        | C       | C      | C            |
-| Risk assessment and gap analysis                              | R      | C      | C      | C       | C      | R      | R       | I        | C       | C      | A            |
-| PQC readiness roadmap                                         | A      | C      | R      | C       | I      | R      | R       | I        | C       | C      | C            |
-| Testing, report QA and UAT support                            | A      | R      | C      | C       | C      | C      | C       | C        | C       | R      | C            |
-| Business/risk acceptance                                      | R      | C      | C      | C       | I      | C      | C       | I        | I       | C      | A            |
-| Executive reporting and project closure                       | R      | C      | I      | I       | I      | C      | C       | I        | I       | C      | A            |
+| Activity / work package | Delivery Manager | Technical Lead | Network Discovery Engineer | Network Architect | Cryptography / PKI SME | Security Analyst | SIEM / Monitoring Engineer | Customer |
+|---|---|---|---|---|---|---|---|---|
+| Kickoff, governance and integrated plan | A/R | C | I | I | I | I | I | C |
+| BRD and requirements traceability | R | C | I | C | C | C | I | A |
+| Scope, exclusions and change control | R | C | C | C | I | I | I | A |
+| Network/data-source access approvals | R | C | C | C | I | C | C | A |
+| AS-IS assessment and source mapping | A | R | R | R | C | C | C | C |
+| Architecture and security design | C | A | C | R | C | C | C | C |
+| Passive monitoring setup and network discovery | I | A | R | C | C | C | C | C |
+| Endpoint/cloud/certificate evidence collection | I | A | C | C | R | R | C | C |
+| SIEM integration and field mapping | I | A | C | C | I | C | R | C |
+| Inventory normalisation and asset mapping | I | A | C | C | C | R | C | C |
+| Cryptographic technical validation | I | A | C | C | R | R | C | C |
+| Risk assessment and gap analysis | C | C | C | C | R | R | C | A |
+| PQC readiness roadmap | C | A | I | R | R | C | I | C |
+| Testing, report QA and UAT support | A | R | C | C | C | R | C | C |
+| Business/risk acceptance | R | C | I | I | C | C | I | A |
+| Executive reporting and project closure | A/R | C | I | I | C | C | I | A (customer acceptance) |
 
-\*For BRD and scope, the customer Product Owner/CISO is accountable for
-business approval; PM is accountable for preparing, coordinating and
-maintaining the artefact. For technical and risk decisions, the relevant
-customer authority retains approval.
+The Delivery Manager owns delivery governance and document readiness. The Technical Lead owns technical coordination and first-line technical review. Specialist roles own their technical work and conclusions. The customer retains authority for customer-environment approvals, business acceptance and risk acceptance.
 
 # 7. Work Breakdown Structure and Task Register
 
