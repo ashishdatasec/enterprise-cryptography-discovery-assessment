@@ -17,7 +17,7 @@ This register breaks delivery work into trackable tasks with one accountable own
 
 - Preserve the approved project dates. Any date or scope change must follow formal change control.
 - T01, T02 and T03 remain completed; T04 remains **IN PROGRESS**. T04.1 was completed on 21 December and T04.2 on 22 December 2026. EX-001 to EX-004 were completed on 21 December; EX-005 to EX-007 were completed on 22 December.
-- T04 covers 21 December 2026–3 January 2027. The T04 sub-activities are tracked by planned dates in the Delivery Plan. Required approval areas and operational prerequisites are confirmed in the Dependency Register. T04 remains open until T04.8 final readiness consolidation and exit decision are recorded.
+- T04 covers 21 December 2026–3 January 2027. T04.1 and T04.2 are complete. Required approval areas and operational prerequisites are confirmed in the Dependency Register; this confirms readiness inputs, not automatic closure of each T04 sub-task. T04 remains open until T04.8 final readiness consolidation and exit decision are recorded.
 - Status values: Not Started, In Progress, Blocked, In Review, Completed, Deferred (approved change only).
 
 ## 3. Role definitions
@@ -50,6 +50,8 @@ All formal technical outputs follow this approval sequence:
 No deliverable should be marked **Approved for Customer Submission** until the Delivery Manager / Project Manager has given final approval.
 
 ## 4. Detailed task register
+
+The project follows a hybrid Agile/Scrum approach across six two-week sprints. Sprint planning, daily coordination, sprint reviews and retrospectives use the existing project registers and agreed team working sessions. No separate project-management platform is required.
 
 The task breakdown below reflects the planned project execution activities. Task progress and actual completion dates are updated as delivery proceeds.
 
