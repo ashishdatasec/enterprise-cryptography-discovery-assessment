@@ -41,7 +41,7 @@
 
 | Sub-task | Planned date | Activity | Owner | Status at schedule issue |
 |---|---|---|---|---|
-| T04.1 | 21 Dec 2026 | Confirm readiness workstream owners and approval route | Delivery Manager / customer owners | Only mark complete if confirmed in Day 1 record |
+| T04.1 | 21 Dec 2026 | Confirm readiness workstream owners and approval route | Delivery Manager / customer owners | Completed – 21 Dec 2026 (user-confirmed) |
 | T04.2 | 22–23 Dec 2026 | Review permitted network scope and source-of-truth requirements | Network Architect / Network Discovery Engineer / customer Network Owner | Pending confirmation |
 | T04.3 | 22–24 Dec 2026 | Validate asset inventory sources and owner contacts | Security Analyst / customer Asset Owner | Pending confirmation |
 | T04.4 | 23–28 Dec 2026 | Confirm least-privilege access, access route and account prerequisites | Technical Lead / customer access owners | Pending |
