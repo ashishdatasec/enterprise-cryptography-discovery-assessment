@@ -7,7 +7,7 @@
 **Planned delivery end:** 14 March 2027  
 **Hypercare / operational handover:** 15 March – 4 April 2027  
 **Project kickoff:** 18 December 2026  
-**Last updated:** 21 December 2026
+**Last updated:** 22 December 2026
 
 ## 1. Purpose
 
@@ -16,8 +16,8 @@ This register breaks delivery work into trackable tasks with one accountable own
 ## 2. Baseline controls
 
 - Preserve the approved project dates. Any date or scope change must follow formal change control.
-- T01, T02 and T03 remain completed; T04 remains **COMPLETED – APPROVED**.
-- T04 initial readiness approvals were received within the approved T04 planning window (21 December 2026–3 January 2027). Individual approval dates are not listed in this public register. Ongoing access, privacy, monitoring and change controls continue during delivery and do not reopen T04 automatically.
+- T01, T02 and T03 remain completed; T04 remains **IN PROGRESS**. Only activities confirmed as completed on 21 December 2026 may be recorded as complete; later activities remain pending.
+- T04 covers 21 December 2026–3 January 2027. The T04 sub-activities are tracked by planned dates in the Delivery Plan. Do not mark an approval area complete without a confirmed customer decision and an evidence reference. Activities scheduled after 21 December remain pending until confirmed.
 - Status values: Not Started, In Progress, Blocked, In Review, Completed, Deferred (approved change only).
 
 ## 3. Role definitions
