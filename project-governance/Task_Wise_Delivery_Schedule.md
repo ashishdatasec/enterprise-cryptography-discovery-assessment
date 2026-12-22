@@ -62,7 +62,7 @@
 | EX-005 | 22–23 Dec | Review approved discovery methodology and technical prerequisites | Technical Lead | Completed – 22 Dec (user-confirmed) |
 | EX-006 | 22–24 Dec | Validate permitted discovery sources and collection methods | Network Discovery Engineer | Completed – 22 Dec (user-confirmed) |
 | EX-007 | 22–24 Dec | Confirm evidence handling, retention and secure transfer process | Security Analyst | Completed – 22 Dec 2026 (user-confirmed and approved) |
-| EX-008 | 23–28 Dec | Prepare discovery data request and collection checklist | Security Analyst | Not started |
+| EX-008 | 23–28 Dec | Prepare discovery data request and collection checklist | Network Discovery Engineer | Not started |
 | EX-009 | 23–28 Dec | Confirm technical validation workshops and stakeholder availability | Delivery Manager | Not started |
 | EX-010–EX-013 | Use dates in Execution Task Register | Source and evidence collection activities | Named owner roles in Execution Task Register | Not started |
 | EX-014–EX-028 | Use dates in Execution Task Register | Analysis, validation, risk, roadmap, reporting and customer acceptance | Named owner roles in Execution Task Register | Not started |
