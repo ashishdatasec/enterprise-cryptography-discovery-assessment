@@ -54,6 +54,11 @@ T04 initial readiness approvals were completed within the approved T04 planning 
 - Planned next: EX-005 methodology and technical-prerequisite review; EX-006 validation of permitted discovery sources and methods; EX-007 evidence handling and retention confirmation; EX-008 discovery data request and collection checklist; EX-009 technical validation workshop scheduling.
 - Weekly status: Week 1 is in progress. Only confirmed completed tasks are shown as completed.
 
+## Controlled project documents
+
+- [Business Requirements Document and Solution Architecture v1.6](Network_Cryptography_Discovery_BRD_Architecture_v1.6.md)
+- [Delivery Plan and RACI v1.5](Network_Cryptography_Discovery_Delivery_Plan_RACI_v1.5.md)
+
 ## Project case study
 
 The following documents describe this real customer engagement and my responsibilities. They are prepared for professional portfolio and interview discussion. Customer identity and restricted operational information are not included.
