@@ -1,7 +1,7 @@
 **BUSINESS REQUIREMENTS DOCUMENT  
 & SOLUTION ARCHITECTURE**
 
-Version 1.7 | 22 December 2026 \| 12-week Project Delivery (21 December
+Version 1.6 | 22 December 2026 \| 12-week Project Delivery (21 December
 2026–14 March 2027) + 3-week Post-Delivery Hypercare (15 March–4 April
 2027)
 
