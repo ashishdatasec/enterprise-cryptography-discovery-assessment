@@ -8,7 +8,8 @@
 - Dates below retain the approved WBS and execution-register windows.
 - T04 sub-task dates are proposed planning slots within the approved T04 window (21 December 2026–3 January 2027); they are not evidence that customer approvals have been granted.
 - EX-001 to EX-004 are confirmed complete on 21 December 2026.
-- EX-005 onward must remain pending, in progress or completed only when actual work is confirmed.
+- T04.2 and EX-005 to EX-007 are confirmed complete on 22 December 2026.
+- EX-008 onward must remain pending, in progress or completed only when actual work is confirmed.
 - A task is complete only when its output and evidence reference are recorded.
 - Customer approval, technical validation and risk acceptance remain with the relevant customer authority / specialist owner.
 
@@ -91,8 +92,8 @@
 
 ## 5. Status position on 22 December 2026
 
-**Confirmed complete:** T01, T02, T03, T04.2 and EX-001 to EX-007.
+**Confirmed complete:** T01, T02, T03, T04.1, T04.2 and EX-001 to EX-007.
 
-**Not confirmed complete:** T04 as a whole; EX-008, EX-009 and all later WBS and execution activities.
+**Not confirmed complete:** T04 as a whole (T04.8 final readiness consolidation is pending); EX-008, EX-009 and all later WBS and execution activities.
 
 The schedule is a planning baseline, not a record of work performed. Update actual start, actual completion, evidence reference, owner and status from confirmed project activity only.
