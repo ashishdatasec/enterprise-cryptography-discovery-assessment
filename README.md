@@ -61,7 +61,7 @@ T04 remains in progress within the approved planning window (21 December 2026–
 
 ## Project case study
 
-The following documents describe this real customer engagement and my responsibilities. They are prepared for professional portfolio and interview discussion. Customer identity and restricted operational information are not included.
+The following documents describe this real customer engagement and my responsibilities. They are prepared for professional portfolio discussion. Customer identity and restricted operational information are not included.
 
 - [Project case study](PROJECT_CASE_STUDY.md) – business context, scope, delivery model, my role, governance and planned outputs.
 - [WBS status register](project-governance/WBS_Status_Register.md)
