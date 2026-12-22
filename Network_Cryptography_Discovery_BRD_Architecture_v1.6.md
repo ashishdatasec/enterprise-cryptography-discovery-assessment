@@ -18,7 +18,7 @@ discovery.
 *Document status: Updated project baseline, reviewed 21 December 2026.
 Pre-sales and business analysis were completed from 7–17 December 2026.
 Customer kickoff was held on 18 December 2026. T01 is completed, T02 is
-completed/approved, T03 is completed/signed, and T04 is completed and approved; all six written customer approval areas are confirmed in the T04 readiness records. Ongoing access, asset, privacy, monitoring and change controls continue during execution. EX-001 to EX-004 were completed on 21 December 2026. Project
+completed/approved, T03 is completed/signed, and T04 is in progress; only T04.1 was confirmed completed on 21 December 2026. Remaining T04 activities and approval areas are pending their scheduled completion and confirmation. Ongoing access, asset, privacy, monitoring and change controls continue during execution. EX-001 to EX-004 were completed on 21 December 2026. Project
 Delivery Day 1 is 21 December 2026. Baseline dates remain unchanged; any
 change requires formal project change control.*
 
@@ -176,7 +176,7 @@ placement, ports, sizing and product configuration will be confirmed by
 the Technical Lead after approval of discovery sources and security
 constraints.
 
-<img src="media/image1.png" style="width:6.5in;height:3.58949in" />
+![Logical solution architecture](media/image1.svg)
 
 | **Layer**              | **Components**                                                                                    | **Purpose**                                         |
 |------------------------|---------------------------------------------------------------------------------------------------|-----------------------------------------------------|
