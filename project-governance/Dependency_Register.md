@@ -25,7 +25,7 @@ The Delivery Manager will validate each item with the relevant owner, record the
 | DEP-009 | Technical access accounts, least-privilege roles and MFA | Customer Access / IAM Owners | Collection and validation work may be delayed | Confirm access request path, approvals and lead times | Confirmed – accounts, permissions and MFA ready |
 | DEP-010 | Privacy, data classification and permitted evidence fields | Customer Privacy / Legal / Security | Collection may need to be restricted or redesigned | Confirm minimum data, exclusions and handling conditions | Confirmed and documented |
 | DEP-011 | Data residency, cross-border transfer and approved processing locations for Australia and New Zealand | Customer Privacy / Security / Legal | Data movement or processing may be restricted | Confirm permitted locations and transfer route before data movement | Confirmed and documented; processing locations approved |
-| DEP-012 | Retention, secure storage, transfer and deletion requirements | Customer Security / Records Owner | Evidence handling and close-out may be delayed | Agree controls, retention period and deletion confirmation process | Monitor |
+| DEP-012 | Retention, secure storage, transfer and deletion requirements | Customer Security / Records Owner | Evidence handling and close-out may be delayed | Agree controls, retention period and deletion confirmation process | All confirmed and documented |
 | DEP-013 | SIEM export access, log schema and integration permissions | Customer SOC / SIEM Owner | Correlation and monitoring coverage analysis may be limited | Confirm supported exports, fields and access permissions | Monitor |
 | DEP-014 | Change-control route, maintenance windows and escalation conditions | Customer Change Owner | Any approved active activity or sensor change may be delayed | Confirm change process; passive-first approach remains default | Monitor |
 | DEP-015 | Availability of Network, Security, PKI, Cloud and Application SMEs | Customer functional owners / Delivery Team leads | Reviews, validation and decisions may slip | Secure workshop slots and named role coverage | Monitor |
@@ -48,6 +48,7 @@ The Delivery Manager will validate each item with the relevant owner, record the
 - DEP-009 – Technical accounts, permissions and MFA: **All ready**.
 - DEP-010 – Privacy, data classification and permitted evidence fields: **Confirmed and documented**.
 - DEP-011 – Australia–New Zealand data residency and cross-border transfer: **Confirmed and documented; processing locations approved**.
+- DEP-012 – Evidence retention, secure storage, transfer and deletion: **All confirmed and documented**.
 - T04.2 – Review permitted network scope and source-of-truth requirements: **Completed**, based on Delivery Manager confirmation.
 - EX-005 – Review approved discovery methodology and technical prerequisites: **In Progress**, based on Delivery Manager update.
 - EX-006 – Validate permitted discovery sources and collection methods: **Expected to start later today**; start/progress confirmation is pending.
