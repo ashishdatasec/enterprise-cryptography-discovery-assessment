@@ -28,7 +28,7 @@ The Delivery Manager will validate each item with the relevant owner, record the
 | DEP-012 | Retention, secure storage, transfer and deletion requirements | Customer Security / Records Owner | Evidence handling and close-out may be delayed | Agree controls, retention period and deletion confirmation process | All confirmed and documented |
 | DEP-013 | SIEM export access, log schema and integration permissions | Customer SOC / SIEM Owner | Correlation and monitoring coverage analysis may be limited | Confirm supported exports, fields and access permissions | Confirmed – access, log schema and permissions ready |
 | DEP-014 | Change-control route, maintenance windows and escalation conditions | Customer Change Owner | Any approved active activity or sensor change may be delayed | Confirm change process; passive-first approach remains default | Confirmed – process and required windows available |
-| DEP-015 | Availability of Network, Security, PKI, Cloud and Application SMEs | Customer functional owners / Delivery Team leads | Reviews, validation and decisions may slip | Secure workshop slots and named role coverage | Monitor |
+| DEP-015 | Availability of Network, Security, PKI, Cloud and Application SMEs | Customer functional owners / Delivery Team leads | Reviews, validation and decisions may slip | Secure workshop slots and named role coverage | Confirmed – specialists identified and availability confirmed |
 | DEP-016 | Timely customer decisions and approval from relevant control owners | Customer approval authorities | Readiness gates and dependent work may not proceed | Maintain decision log, due dates and escalation route | Monitor |
 | DEP-017 | Technical methodology and prerequisite review completed | Technical Lead; supporting specialists | Source validation and collection planning may be delayed | Track EX-005 and resolve prerequisite gaps | In Progress – linked to EX-005 |
 | DEP-018 | Confirmation of permitted discovery sources and collection methods | Customer Network / Service Owners; technical team | Collection checklist and discovery approach may remain unconfirmed | Track EX-006; confirm start and outcome | Scheduled to start 22-Dec-2026 |
@@ -51,6 +51,7 @@ The Delivery Manager will validate each item with the relevant owner, record the
 - DEP-012 – Evidence retention, secure storage, transfer and deletion: **All confirmed and documented**.
 - DEP-013 – SIEM export access, log schema and integration permissions: **All available and access confirmed**.
 - DEP-014 – Change-control process and maintenance windows: **Confirmed; process and required windows available**.
+- DEP-015 – SME availability: **All specialists identified and availability confirmed**.
 - T04.2 – Review permitted network scope and source-of-truth requirements: **Completed**, based on Delivery Manager confirmation.
 - EX-005 – Review approved discovery methodology and technical prerequisites: **In Progress**, based on Delivery Manager update.
 - EX-006 – Validate permitted discovery sources and collection methods: **Expected to start later today**; start/progress confirmation is pending.
