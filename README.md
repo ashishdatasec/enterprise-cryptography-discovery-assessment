@@ -32,6 +32,10 @@ Delivery Manager / Project Manager: remotely lead and coordinate the confirmed s
 
 T04 remains in progress within the approved planning window (21 December 2026–3 January 2027). T04.1 (21 December) and T04.2 (22 December) are complete. Required approval areas and operational prerequisites are confirmed; T04.8 final readiness consolidation and exit decision remain pending. Customer approval records remain in the customer-controlled environment.
 
+## Delivery approach
+
+The project follows a **hybrid Agile/Scrum approach**: six two-week sprints provide the delivery cadence, while formal project governance, customer approval gates, RAID management and change control provide oversight. Sprint planning, daily coordination, sprint reviews and retrospectives are managed through existing project registers and team working sessions. No separate project-management tool is required by this plan.
+
 ## Scope at a glance
 
 - Customer operations and discovery scope cover Australia and New Zealand.
@@ -42,7 +46,7 @@ T04 remains in progress within the approved planning window (21 December 2026–
 
 ## Delivery progress as at 22 December 2026
 
-- T01–T04: in progress; T02 approved and T03 signed.
+- T01–T03: completed (T02 approved; T03 signed). T04: in progress; T04.1 and T04.2 complete; T04.8 final readiness decision pending.
 - EX-001–EX-004: completed on 21 December 2026.
 - T04.2 and EX-005–EX-007: completed on 22 December 2026; EX-007 process confirmed approved.
 - EX-008 and EX-009: not started; planned from 23 December 2026.
@@ -51,8 +55,9 @@ T04 remains in progress within the approved planning window (21 December 2026–
 
 **Week 1: 21–27 December 2026**
 
-- Completed: delivery team availability and role coverage; internal mobilisation and scope-boundary review; customer-approved communication/escalation routes; task, RAID, decision and action tracking.
-- Planned next: EX-005 methodology and technical-prerequisite review; EX-006 validation of permitted discovery sources and methods; EX-007 evidence handling and retention confirmation; EX-008 discovery data request and collection checklist; EX-009 technical validation workshop scheduling.
+- Completed on 21 December: EX-001 to EX-004.
+- Completed on 22 December: T04.2 and EX-005 to EX-007; EX-007 was confirmed approved.
+- Planned from 23 December: EX-008 discovery data request and collection checklist; EX-009 technical validation workshop scheduling.
 - Weekly status: Week 1 is in progress. Only confirmed completed tasks are shown as completed.
 
 ## Controlled project documents
