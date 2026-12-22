@@ -1,7 +1,7 @@
 # WBS Status Register – Current Project Baseline
 
-**Version:** 2.3  
-**Last Reviewed:** 21 December 2026  
+**Version:** 2.4  
+**Last Reviewed:** 22 December 2026  
 **Status Authority:** Project Manager  
 
 ## 1. Overall WBS Status
@@ -11,7 +11,7 @@
 | T01 | Kick-off and Project Governance | COMPLETED |
 | T02 | Business Requirements and BRD | COMPLETED – APPROVED |
 | T03 | Scope Definition and Sign-off | COMPLETED – SIGNED |
-| T04 | Network, Asset, Access, Privacy, Monitoring and Change Readiness | COMPLETED – APPROVED |
+| T04 | Network, Asset, Access, Privacy, Monitoring and Change Readiness | IN PROGRESS – 21 Dec activities only completed |
 
 ## 2. T01 – Kick-off and Project Governance
 
@@ -21,7 +21,7 @@ Customer kick-off was held on 18 December 2026. The confirmed project governance
 
 ## 3. T02 – Business Requirements
 
-**Status: COMPLETED – APPROVED**
+**Status: IN PROGRESS**
 
 The Business Requirements Document (BRD) has received customer approval, as confirmed for the project status register.
 
@@ -33,9 +33,9 @@ The project scope document has been signed and completed, as confirmed for the p
 
 ## 5. T04 – Readiness and Customer Approvals
 
-**Status: COMPLETED – APPROVED**
+**Status: IN PROGRESS**
 
-Written customer approvals have been received for all six T04 approval areas within the approved T04 planning window of 21 December 2026–3 January 2027. Individual approval dates are not recorded in this public register:
+The T04 work package runs from 21 December 2026 to 3 January 2027. Only activities confirmed as completed on 21 December may be recorded as complete. No blanket approval is assumed for the six areas. Each area remains pending until the relevant customer owner confirms the decision and the evidence reference is recorded:
 
 - Network scope and network inventory / source-of-truth requirements.
 - Asset inventory.
@@ -57,7 +57,7 @@ Future changes do not automatically reopen completed WBS activities.
 1. T01 is completed.
 2. T02 is completed and approved.
 3. T03 is completed and signed.
-4. T04 is completed and approved; written customer approvals cover all six readiness areas.
+4. T04 remains in progress until all required readiness activities and approvals are confirmed.
 5. Customer-confidential approval records and evidence remain in the authorised customer environment and outside this public repository.
 6. The review date is not a project milestone date and must not be used to change the delivery baseline.
 
@@ -67,7 +67,7 @@ Future changes do not automatically reopen completed WBS activities.
 - Customer kick-off: 18 December 2026.
 - Formal delivery start: 21 December 2026.
 - 12-week delivery: 21 December 2026–14 March 2027.
-- T04 planned window: 21 December 2026–3 January 2027; completion is recorded within this window.
+- T04 planned window: 21 December 2026–3 January 2027; only confirmed 21 December activities are complete.
 - 3-week hypercare and operational handover: 15 March–4 April 2027.
 - Total estimated engagement: 15 weeks.
 
@@ -78,15 +78,15 @@ These dates are retained exactly. Any change requires formal change control.
 | Version | Date | Change |
 |---|---|---|
 | 2.2 | 21 December 2026 | Previous approved status register |
-| 2.3 | 21 December 2026 | Clarified T04 approval timing against the approved planning window; individual dates remain unpublished |
+| 2.4 | 22 December 2026 | Corrected T04 status; removed unsupported blanket approval claims; aligned dated work plan |
 
 ## 10. Document Control
 
 | Field | Value |
 |---|---|
 | Document Owner | Project Manager |
-| Version | 2.3 |
-| Status | Current approved status register |
+| Version | 2.4 |
+| Status | Current working status register |
 | Status Authority | Project Manager |
 | Last Reviewed | 21 December 2026 |
 | Evidence Location | Customer-controlled environment |
