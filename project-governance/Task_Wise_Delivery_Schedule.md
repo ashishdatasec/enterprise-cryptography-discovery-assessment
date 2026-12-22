@@ -60,7 +60,7 @@
 | EX-004 | 21 Dec (target 22 Dec) | Set up task, RAID, decision and action tracking | Delivery Manager | Completed – 21 Dec |
 | EX-005 | 22–23 Dec | Review approved discovery methodology and technical prerequisites | Technical Lead | Completed – 22 Dec (user-confirmed) |
 | EX-006 | 22–24 Dec | Validate permitted discovery sources and collection methods | Technical Lead | Completed – 22 Dec (user-confirmed) |
-| EX-007 | 22–24 Dec | Confirm evidence handling, retention and secure transfer process | Security Analyst | Not started / in progress only on confirmation |
+| EX-007 | 22–24 Dec | Confirm evidence handling, retention and secure transfer process | Security Analyst | Completed – 22 Dec 2026 (user-confirmed and approved) |
 | EX-008 | 23–28 Dec | Prepare discovery data request and collection checklist | Security Analyst | Not started |
 | EX-009 | 23–28 Dec | Confirm technical validation workshops and stakeholder availability | Delivery Manager | Not started |
 | EX-010–EX-013 | Use dates in Execution Task Register | Source and evidence collection activities | Named owner roles in Execution Task Register | Not started |
@@ -91,8 +91,8 @@
 
 ## 5. Status position on 22 December 2026
 
-**Confirmed complete:** T01, T02, T03, T04.2 and EX-001 to EX-006.
+**Confirmed complete:** T01, T02, T03, T04.2 and EX-001 to EX-007.
 
-**Not confirmed complete:** T04 as a whole; EX-005 to EX-009; all later WBS and execution activities.
+**Not confirmed complete:** T04 as a whole; EX-008, EX-009 and all later WBS and execution activities.
 
 The schedule is a planning baseline, not a record of work performed. Update actual start, actual completion, evidence reference, owner and status from confirmed project activity only.
