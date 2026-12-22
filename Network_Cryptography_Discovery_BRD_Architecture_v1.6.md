@@ -15,10 +15,10 @@ technical discovery; the Delivery Manager does not represent themselves
 as personally carrying out specialist network or cryptographic
 discovery.
 
-*Document status: Updated project baseline, reviewed 21 December 2026.
+*Document status: Updated project baseline, reviewed 22 December 2026.
 Pre-sales and business analysis were completed from 7–17 December 2026.
 Customer kickoff was held on 18 December 2026. T01 is completed, T02 is
-completed/approved, T03 is completed/signed, and T04 is in progress; only T04.1 was confirmed completed on 21 December 2026. Remaining T04 activities and approval areas are pending their scheduled completion and confirmation. Ongoing access, asset, privacy, monitoring and change controls continue during execution. EX-001 to EX-004 were completed on 21 December 2026. Project
+completed/approved, T03 is completed/signed, and T04 is in progress; T04.1 was completed on 21 December and T04.2 on 22 December 2026. Required approval areas and operational prerequisites are confirmed; T04.8 final readiness consolidation and exit decision remain pending. EX-001 to EX-004 were completed on 21 December; EX-005 to EX-007 were completed on 22 December 2026. Project
 Delivery Day 1 is 21 December 2026. Baseline dates remain unchanged; any
 change requires formal project change control.*
 
@@ -282,7 +282,7 @@ authorised customer risk owner.
 |------------------------------------------------------------|--------------------------------------------|-----------------------------------------------------------------------------------------------------|
 | Confirm business requirements and scope                    | CISO / Product Owner                       | Approved – T02 completed; BRD approval confirmed                                                    |
 | Approve discovery sources and network segments             | Network Head / Security Authority          | Signed – T03 completed; scope sign-off confirmed                                                    |
-| Approve access, privacy, retention and monitoring controls | Relevant customer control owners           | In Progress – 21 December activities completed; later T04 activities remain pending |
+| Approve access, privacy, retention and monitoring controls | Relevant customer control owners           | Required approval areas confirmed; T04.8 final readiness consolidation pending |
 | Confirm application owners and criticality                 | Application Portfolio Manager / App Owners | Pending confirmation during delivery                                                                |
 | Confirm acceptance criteria and risk authority             | CISO / Product Owner                       | Pending confirmation during delivery                                                                |
 | Approve final BRD and architecture baseline                | CIO / CISO / Customer Product Owner        | Pending – final architecture approval not yet confirmed                                             |
@@ -294,11 +294,7 @@ authorised customer risk owner.
 | Customer Product Owner          |                      |
 | Project Manager / Delivery Lead |                      |
 
-Project status note (21 December 2026): T01 – Completed; T02 – Completed
-/ Approved; T03 – Completed / Signed; T04 – In Progress (only confirmed 21 December activities completed). T04
-status is tracked against the approved 21 December 2026–3 January 2027
-activity window. Only activities scheduled for 21 December are recorded
-as completed; later T04 activities scheduled after 21 December remain pending until completion is confirmed.
+Project status note (22 December 2026): T01 – Completed; T02 – Completed / Approved; T03 – Completed / Signed; T04 – In Progress pending T04.8 final readiness consolidation. T04.1 was completed on 21 December and T04.2 on 22 December. Required approval areas and operational prerequisites are confirmed. EX-001 to EX-004 were completed on 21 December; EX-005 to EX-007 were completed on 22 December. T04 remains open until the final readiness decision and exit criteria are recorded.
 Approval evidence is retained in the customer-controlled project
 environment. Ongoing access, privacy, monitoring and change controls
 continue to apply during delivery.
