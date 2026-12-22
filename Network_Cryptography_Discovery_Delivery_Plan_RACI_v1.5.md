@@ -433,11 +433,7 @@ immediately after Project Delivery Sign-off, for three calendar weeks.
 - Final support request register and engagement closure record are
   completed.
 
-Task status control (21 December 2026): T01 – Completed; T02 – Completed
-/ Approved; T03 – Completed / Signed; T04 – In Progress; only confirmed 21 December activities are complete and later activities remain pending. EX-001
-to EX-004 are completed on 21 December 2026. Remaining tasks retain
-their planned dates and must be updated only when completion evidence is
-available.
+Task status control (22 December 2026): T01 – Completed; T02 – Completed / Approved; T03 – Completed / Signed; T04 – In Progress pending T04.8 final readiness consolidation. T04.1 and T04.2 are complete. EX-001 to EX-004 were completed on 21 December; EX-005 to EX-007 were completed on 22 December. EX-008 onward retains its planned status until actual completion is confirmed.
 
 # 17. Phase Completion Status – Position as at 22 December 2026
 
