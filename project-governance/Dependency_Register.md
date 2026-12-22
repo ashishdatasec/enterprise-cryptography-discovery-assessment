@@ -32,7 +32,7 @@ The Delivery Manager will validate each item with the relevant owner, record the
 | DEP-016 | Timely customer decisions and approval from relevant control owners | Customer approval authorities | Readiness gates and dependent work may not proceed | Maintain decision log, due dates and escalation route | Confirmed – roles, authority and timelines clear |
 | DEP-017 | Technical methodology and prerequisite review completed | Technical Lead; supporting specialists | Source validation and collection planning may be delayed | Record methodology review outcome and track any follow-up actions | Completed – EX-005 confirmed complete |
 | DEP-018 | Confirmation of permitted discovery sources and collection methods | Customer Network / Service Owners; technical team | Collection checklist and discovery approach may remain unconfirmed | Record the validated source and collection-method outcome | Completed – EX-006 confirmed complete |
-| DEP-019 | Evidence-handling procedure confirmation | Security Analyst and customer control owners | Evidence collection and transfer may be delayed | Track EX-007 and align with DEP-010 to DEP-012 | Planned |
+| DEP-019 | Evidence-handling procedure confirmation | Security Analyst and customer control owners | Evidence collection and transfer may be delayed | Track EX-007 and align with DEP-010 to DEP-012 | Completed – EX-007 completed and approved on 22-Dec-2026 (Delivery Manager confirmed) |
 | DEP-020 | Dependencies between inventory, telemetry, certificate and configuration records | Customer source owners and technical specialists | Correlation may be incomplete or require manual validation | Identify join keys, data quality limits and fallback approach | Monitor |
 
 ## Current delivery position – 22 December 2026
@@ -56,7 +56,7 @@ The Delivery Manager will validate each item with the relevant owner, record the
 - T04.2 – Review permitted network scope and source-of-truth requirements: **Completed**, based on Delivery Manager confirmation.
 - EX-005 – Review approved discovery methodology and technical prerequisites: **Completed**, based on Delivery Manager confirmation.
 - EX-006 – Validate permitted discovery sources and collection methods: **Completed**, based on Delivery Manager confirmation.
-- EX-007 – Evidence handling, retention and secure transfer: planned; progress not yet confirmed.
+- DEP-019 / EX-007 – Evidence handling, retention and secure transfer: **Completed and approved on 22 December 2026**, based on Delivery Manager confirmation.
 - The candidate dependencies above are monitoring items. No item should be labelled a blocker unless an actual constraint is confirmed and its impact is assessed.
 
 ## Daily PM review
