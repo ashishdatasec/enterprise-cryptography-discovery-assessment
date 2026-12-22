@@ -217,6 +217,16 @@ This section translates the approved work breakdown structure into a dated activ
 | M7 – Roadmap/UAT complete                      | 11 Mar 2027     | Roadmap, QA and UAT evidence                    |
 | M8 – Final sign-off/closure                    | 14 Mar 2027     | Acceptance record and closure pack              |
 
+# 9. Scrum and Hybrid Delivery Operating Model
+
+The project follows a **hybrid Agile/Scrum approach** across six two-week sprints. Scrum provides the team planning and coordination cadence, while formal project governance provides integrated schedule control, RAID oversight, customer approval gates, reporting and change control.
+
+The Delivery Manager facilitates sprint planning, daily coordination, sprint reviews and retrospectives. The customer Product Owner prioritises business requirements and provides sprint-level feedback and acceptance. The Technical Lead coordinates technical work and performs first-line technical review. Specialist roles remain accountable for their technical activities and conclusions.
+
+The Product Backlog, Sprint Backlog, task progress, decisions and actions are managed through the existing project registers and agreed team working sessions. No separate project-management tool is required by this delivery plan.
+
+**Definition of Done:** An activity is complete when its agreed output is produced, required technical review is completed, and an evidence reference is recorded in the relevant project register. Customer approval and acceptance are recorded separately wherever required.
+
 # 9. Agile Ceremonies and Working Agreements
 
 | **Ceremony**           | **Frequency**      | **Purpose / participants**                                                            |
