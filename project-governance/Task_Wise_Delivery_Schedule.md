@@ -42,7 +42,7 @@
 | Sub-task | Planned date | Activity | Owner | Status at schedule issue |
 |---|---|---|---|---|
 | T04.1 | 21 Dec 2026 | Confirm readiness workstream owners and approval route | Delivery Manager / customer owners | Completed – 21 Dec 2026 (user-confirmed) |
-| T04.2 | 22–23 Dec 2026 | Review permitted network scope and source-of-truth requirements | Network Architect / Network Discovery Engineer / customer Network Owner | Pending confirmation |
+| T04.2 | 22–23 Dec 2026 | Review permitted network scope and source-of-truth requirements | Network Architect / Network Discovery Engineer / customer Network Owner | Completed – 22 Dec 2026 (user-confirmed) |
 | T04.3 | 22–24 Dec 2026 | Validate asset inventory sources and owner contacts | Security Analyst / customer Asset Owner | Pending confirmation |
 | T04.4 | 23–28 Dec 2026 | Confirm least-privilege access, access route and account prerequisites | Technical Lead / customer access owners | Pending |
 | T04.5 | 24–29 Dec 2026 | Confirm privacy, data handling, retention, transfer and deletion requirements | Security Analyst / customer Privacy-Legal | Pending |
@@ -58,8 +58,8 @@
 | EX-002 | 21 Dec | Internal delivery mobilisation and review approved scope boundaries | Delivery Manager | Completed – 21 Dec |
 | EX-003 | 21 Dec (target 22 Dec) | Confirm customer-approved communication and escalation routes | Delivery Manager | Completed – 21 Dec |
 | EX-004 | 21 Dec (target 22 Dec) | Set up task, RAID, decision and action tracking | Delivery Manager | Completed – 21 Dec |
-| EX-005 | 22–23 Dec | Review approved discovery methodology and technical prerequisites | Technical Lead | Not started / in progress only on confirmation |
-| EX-006 | 22–24 Dec | Validate permitted discovery sources and collection methods | Technical Lead | Not started / in progress only on confirmation |
+| EX-005 | 22–23 Dec | Review approved discovery methodology and technical prerequisites | Technical Lead | In Progress – 22 Dec (user-confirmed) |
+| EX-006 | 22–24 Dec | Validate permitted discovery sources and collection methods | Technical Lead | Scheduled to start later on 22 Dec; progress to be confirmed |
 | EX-007 | 22–24 Dec | Confirm evidence handling, retention and secure transfer process | Security Analyst | Not started / in progress only on confirmation |
 | EX-008 | 23–28 Dec | Prepare discovery data request and collection checklist | Security Analyst | Not started |
 | EX-009 | 23–28 Dec | Confirm technical validation workshops and stakeholder availability | Delivery Manager | Not started |
@@ -91,7 +91,7 @@
 
 ## 5. Status position on 22 December 2026
 
-**Confirmed complete:** T01, T02, T03 and EX-001 to EX-004.
+**Confirmed complete:** T01, T02, T03, T04.2 and EX-001 to EX-004.\n\n**In progress:** EX-005. **Scheduled later today:** EX-006.
 
 **Not confirmed complete:** T04 as a whole; EX-005 to EX-009; all later WBS and execution activities.
 
