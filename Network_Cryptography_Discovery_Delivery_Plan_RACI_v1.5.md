@@ -1,7 +1,7 @@
 **DELIVERY PLAN  
 & RACI MATRIX**
 
-Version 1.6 | 22 December 2026 \| Estimated delivery: 21 December
+Version 1.5 | 22 December 2026 \| Estimated delivery: 21 December
 2026–14 March 2027 \| Hypercare: 15 March–4 April 2027
 
 *Document status: Updated project baseline, reviewed 22 December 2026.
