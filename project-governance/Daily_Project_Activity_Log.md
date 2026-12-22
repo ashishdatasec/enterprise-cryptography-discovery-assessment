@@ -15,7 +15,7 @@
 
 This log records day-to-day delivery progress, completed activities, decisions, deliverable updates, dependencies and next steps. The customer operates in Australia and New Zealand. I am directly engaged by the customer as an independent consultant. The Delivery Manager / Project Manager leads the confirmed seven-role delivery team and owns governance, planning, RAID, stakeholder communication and reporting. Entries reflect activities confirmed during project execution.
 
-## Daily Activity Record
+## Daily Activity Record\n\n### 22 December 2026 — Day 2 (planned work; completion not yet confirmed)\n\n**Overall status:** Planned execution activities. This entry is not a completion record.\n\n| Task ID | Activity | Status | Owner role |\n|---|---|---|---|\n| EX-005 | Review approved discovery methodology and technical prerequisites | Planned / Not Started until work begins | Technical Lead |\n| EX-006 | Validate permitted discovery sources and collection methods | Planned / Not Started until work begins | Technical Lead |\n| EX-007 | Confirm evidence handling, retention and secure transfer process | Planned / Not Started until work begins | Security Analyst |\n\n**Key outcomes:** No completion outcome is recorded here.\n\n**Blockers / decisions:** To be updated from actual project activity.\n\n**Next priorities:** Continue EX-005 to EX-007; do not mark complete without confirmation and evidence reference.\n\n---\n
 
 ### 21 December 2026 — Day 1
 
