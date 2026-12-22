@@ -72,7 +72,7 @@ The T04 exit criteria are not yet met. T04 remains open until:
 
 ## 10. Timeline and approval record
 
-The approved T04 planning window is 21 December 2026–3 January 2027. The six approval areas are recorded as approved within this window. This public portfolio record does not assign separate dates to individual approvals; authoritative approval records remain in the customer-controlled environment.
+The approved T04 planning window is 21 December 2026–3 January 2027. T04.1 (readiness workstream owners and approval route) is recorded as completed on 21 December 2026 based on the Delivery Manager's confirmation. The six approval areas remain individually pending until their respective activities and decisions are confirmed.
 
 ## 11. Change History
 
