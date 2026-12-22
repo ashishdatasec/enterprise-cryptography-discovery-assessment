@@ -1,0 +1,56 @@
+# Project Dependency Register
+
+**Project:** Enterprise Cryptography Discovery & PQC Readiness  
+**Status date:** 22 December 2026  
+**Owner:** Delivery Manager / Project Manager
+
+## Purpose and status rules
+
+This register captures dependencies that may affect delivery. Items below are **candidate dependencies identified from the approved project scope, architecture, delivery plan and current task sequence**. They are not statements that a blocker has occurred or that a customer commitment is overdue.
+
+The Delivery Manager will validate each item with the relevant owner, record the required-by date and impact, and update its status as information becomes available. Customer-controlled technical details and access information must remain in the customer environment.
+
+## Candidate dependencies to monitor
+
+| ID | Dependency / required input | Dependency owner / source | Delivery impact if unavailable | PM action / control | Status |
+|---|---|---|---|---|---|
+| DEP-001 | Confirmed in-scope network segments and boundaries | Customer Network Owner | Discovery coverage and schedule may be affected | Confirm scope baseline and exclusions before collection | Monitor |
+| DEP-002 | Network source-of-truth and current network topology information | Customer Network Owner / Network Architect | Traffic paths and asset relationships may be unclear | Validate source, owner and currency | Monitor |
+| DEP-003 | Asset inventory / CMDB extracts and data definitions | Customer Asset Owner / CMDB Owner | Asset reconciliation and coverage reporting may be delayed | Confirm available fields, export route and owner | Monitor |
+| DEP-004 | Application ownership and business criticality information | Application Portfolio Manager / Application Owners | Business-service mapping and risk prioritisation may be incomplete | Agree owner-mapping approach and escalation route | Monitor |
+| DEP-005 | Approved network telemetry and protocol metadata sources | Customer Network / SOC | Passive discovery visibility may be limited | Confirm source availability and permitted collection method | Monitor |
+| DEP-006 | Sensor placement, SPAN/TAP availability and network path coverage | Customer Network Owner | Passive monitoring may miss relevant traffic | Validate placement feasibility and coverage limitations | Monitor |
+| DEP-007 | Approved endpoint, configuration and cloud inventory sources | Customer Platform / Cloud Owners | Non-network-visible cryptographic settings may be missed | Identify source owners, export formats and access prerequisites | Monitor |
+| DEP-008 | Certificate inventory, PKI and lifecycle records | Customer PKI / Certificate Owners | Certificate and key-property assessment may be incomplete | Confirm approved exports and responsible SMEs | Monitor |
+| DEP-009 | Technical access accounts, least-privilege roles and MFA | Customer Access / IAM Owners | Collection and validation work may be delayed | Confirm access request path, approvals and lead times | Monitor |
+| DEP-010 | Privacy, data classification and permitted evidence fields | Customer Privacy / Legal / Security | Collection may need to be restricted or redesigned | Confirm minimum data, exclusions and handling conditions | Monitor |
+| DEP-011 | Data residency, cross-border transfer and approved processing locations for Australia and New Zealand | Customer Privacy / Security / Legal | Data movement or processing may be restricted | Confirm permitted locations and transfer route before data movement | Monitor |
+| DEP-012 | Retention, secure storage, transfer and deletion requirements | Customer Security / Records Owner | Evidence handling and close-out may be delayed | Agree controls, retention period and deletion confirmation process | Monitor |
+| DEP-013 | SIEM export access, log schema and integration permissions | Customer SOC / SIEM Owner | Correlation and monitoring coverage analysis may be limited | Confirm supported exports, fields and access permissions | Monitor |
+| DEP-014 | Change-control route, maintenance windows and escalation conditions | Customer Change Owner | Any approved active activity or sensor change may be delayed | Confirm change process; passive-first approach remains default | Monitor |
+| DEP-015 | Availability of Network, Security, PKI, Cloud and Application SMEs | Customer functional owners / Delivery Team leads | Reviews, validation and decisions may slip | Secure workshop slots and named role coverage | Monitor |
+| DEP-016 | Timely customer decisions and approval from relevant control owners | Customer approval authorities | Readiness gates and dependent work may not proceed | Maintain decision log, due dates and escalation route | Monitor |
+| DEP-017 | Technical methodology and prerequisite review completed | Technical Lead; supporting specialists | Source validation and collection planning may be delayed | Track EX-005 and resolve prerequisite gaps | In Progress – linked to EX-005 |
+| DEP-018 | Confirmation of permitted discovery sources and collection methods | Customer Network / Service Owners; technical team | Collection checklist and discovery approach may remain unconfirmed | Track EX-006; confirm start and outcome | Scheduled to start 22-Dec-2026 |
+| DEP-019 | Evidence-handling procedure confirmation | Security Analyst and customer control owners | Evidence collection and transfer may be delayed | Track EX-007 and align with DEP-010 to DEP-012 | Planned |
+| DEP-020 | Dependencies between inventory, telemetry, certificate and configuration records | Customer source owners and technical specialists | Correlation may be incomplete or require manual validation | Identify join keys, data quality limits and fallback approach | Monitor |
+
+## Current delivery position – 22 December 2026
+
+- T04.2 – Review permitted network scope and source-of-truth requirements: **Completed**, based on Delivery Manager confirmation.
+- EX-005 – Review approved discovery methodology and technical prerequisites: **In Progress**, based on Delivery Manager update.
+- EX-006 – Validate permitted discovery sources and collection methods: **Expected to start later today**; start/progress confirmation is pending.
+- EX-007 – Evidence handling, retention and secure transfer: planned; progress not yet confirmed.
+- The candidate dependencies above are monitoring items. No item should be labelled a blocker unless an actual constraint is confirmed and its impact is assessed.
+
+## Daily PM review
+
+For each dependency, check:
+1. Is the required input clear?
+2. Is an accountable customer or delivery owner identified?
+3. Is there a required-by date linked to a task or milestone?
+4. Is the dependency on the critical path?
+5. Is a fallback or mitigation available?
+6. Does it need escalation or a decision?
+
+Update this register alongside the Execution Task Register, Daily Project Activity Log and RAID review. Do not publish customer names, asset identifiers, network details, credentials or restricted evidence here.
