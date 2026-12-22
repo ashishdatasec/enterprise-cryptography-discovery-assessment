@@ -2,8 +2,8 @@
 ## Quantum Computing Impact Assessment – Enterprise Network Cryptography Discovery & Post-Quantum Cryptography Readiness
 
 **Document status:** Working Register – Live Tracker  
-**Version:** 1.2  
-**Last updated:** 21 December 2026  
+**Version:** 1.3  
+**Last updated:** 22 December 2026  
 **Delivery period:** 21 December 2026 – 14 March 2027  
 **Hypercare / operational handover:** 15 March – 4 April 2027
 
@@ -46,7 +46,7 @@ Items marked Completed reflect the current project status. Future deliverables r
 | DA-001 | T01 – Project initiation / governance output | Delivery Manager / Project Manager | Completed – approval recorded in project governance | Completed – approval recorded | Approval status recorded; customer submission detail not published | Completed | T01 confirmed complete |
 | DA-002 | Business Requirements Document (BRD) – T02 | Delivery Manager / Project Manager | Completed / as recorded in project governance | Completed / as recorded | Completed / as recorded | Completed | T02 confirmed completed and approved |
 | DA-003 | T03 – Scope definition and sign-off | Delivery Manager / Project Manager | Completed / as recorded in project governance | Completed / as recorded | Completed / as recorded | Completed | T03 confirmed completed and signed |
-| DA-004 | T04 – Approval and access readiness pack | Delivery Manager / Project Manager | Completed / as recorded in project governance | Completed / as recorded | Completed / as recorded | Completed | T04 confirmed COMPLETED – APPROVED; six approval areas have written approval |
+| DA-004 | T04 – Approval and access readiness pack | Delivery Manager / Project Manager | In Progress in project governance | Completed / as recorded | Completed / as recorded | Completed | T04 remains IN PROGRESS; only confirmed 21 December activities are complete. Each approval area requires its own confirmation and evidence reference. |
 | DA-005 | Discovery methodology and technical prerequisite checklist | Technical Lead | Pending | Pending | Pending | Pending | Planned preparation window: 22–23 Dec 2026 |
 | DA-006 | Permitted discovery sources and collection-method confirmation | Network Discovery Engineer | Pending | Pending | Pending | Pending | Planned window: 22–24 Dec 2026 |
 | DA-007 | Evidence handling, retention and secure-transfer procedure confirmation | Security Analyst | Pending | Pending | Pending | Pending | Planned window: 22–24 Dec 2026 |
@@ -77,7 +77,7 @@ Items marked Completed reflect the current project status. Future deliverables r
 
 ## 5. Current position as at 21 December 2026
 
-- T01, T02, T03 and T04 are recorded as completed, with the approval states stated above.
+- T01, T02, T03 and T04 activities remain open; do not mark the deliverable complete until readiness activities and approvals are evidenced.
 - The four 21 December execution activities EX-001 to EX-004 are recorded as completed in the Execution Task Register. Their completion does not automatically imply that separate customer-facing deliverables have been approved or submitted.
 - The review and approval workflow is defined: Technical Lead review first, followed by final Delivery Manager approval.
 - All later deliverables in this register remain Pending until their actual preparation, review and approval milestones are reached.
