@@ -17,7 +17,7 @@ The Delivery Manager will validate each item with the relevant owner, record the
 | DEP-001 | Confirmed in-scope network segments and boundaries | Customer Network Owner | Discovery coverage and schedule may be affected | Confirm scope baseline and exclusions before collection | Confirmed – documented |
 | DEP-002 | Network source-of-truth and current network topology information | Customer Network Owner / Network Architect | Traffic paths and asset relationships may be unclear | Validate source, owner and currency | Confirmed – received and accessible |
 | DEP-003 | Asset inventory / CMDB extracts and data definitions | Customer Asset Owner / CMDB Owner | Asset reconciliation and coverage reporting may be delayed | Confirm availability and completeness of inventory inputs | Confirmed – complete and available |
-| DEP-004 | Application ownership and business criticality information | Application Portfolio Manager / Application Owners | Business-service mapping and risk prioritisation may be incomplete | Agree owner-mapping approach and escalation route | Monitor |
+| DEP-004 | Application ownership and business criticality information | Application Portfolio Manager / Application Owners | Business-service mapping and risk prioritisation may be incomplete | Confirm owner mapping and business criticality inputs | Confirmed – received, validated and complete |
 | DEP-005 | Approved network telemetry and protocol metadata sources | Customer Network / SOC | Passive discovery visibility may be limited | Confirm source availability and permitted collection method | Monitor |
 | DEP-006 | Sensor placement, SPAN/TAP availability and network path coverage | Customer Network Owner | Passive monitoring may miss relevant traffic | Validate placement feasibility and coverage limitations | Monitor |
 | DEP-007 | Approved endpoint, configuration and cloud inventory sources | Customer Platform / Cloud Owners | Non-network-visible cryptographic settings may be missed | Identify source owners, export formats and access prerequisites | Monitor |
@@ -40,6 +40,7 @@ The Delivery Manager will validate each item with the relevant owner, record the
 - DEP-001 – Scope boundaries: **Confirmed and documented**.
 - DEP-002 – Network topology: **Received and accessible**.
 - DEP-003 – Asset inventory / CMDB: **Confirmed complete and available**.
+- DEP-004 – Application ownership and business criticality: **Received, validated and complete**.
 - T04.2 – Review permitted network scope and source-of-truth requirements: **Completed**, based on Delivery Manager confirmation.
 - EX-005 – Review approved discovery methodology and technical prerequisites: **In Progress**, based on Delivery Manager update.
 - EX-006 – Validate permitted discovery sources and collection methods: **Expected to start later today**; start/progress confirmation is pending.
