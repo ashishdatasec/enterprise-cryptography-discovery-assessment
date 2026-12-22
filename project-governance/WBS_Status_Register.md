@@ -1,6 +1,6 @@
 # WBS Status Register – Current Project Baseline
 
-**Version:** 2.4  
+**Version:** 2.5  
 **Last Reviewed:** 22 December 2026  
 **Status Authority:** Project Manager  
 
@@ -11,7 +11,7 @@
 | T01 | Kick-off and Project Governance | COMPLETED |
 | T02 | Business Requirements and BRD | COMPLETED – APPROVED |
 | T03 | Scope Definition and Sign-off | COMPLETED – SIGNED |
-| T04 | Network, Asset, Access, Privacy, Monitoring and Change Readiness | IN PROGRESS – 21 Dec activities only completed |
+| T04 | Network, Asset, Access, Privacy, Monitoring and Change Readiness | IN PROGRESS – T04.1 and T04.2 complete; final readiness decision pending |
 
 ## 2. T01 – Kick-off and Project Governance
 
@@ -35,14 +35,10 @@ The project scope document has been signed and completed, as confirmed for the p
 
 **Status: IN PROGRESS**
 
-The T04 work package runs from 21 December 2026 to 3 January 2027. Only activities confirmed as completed on 21 December may be recorded as complete. No blanket approval is assumed for the six areas. Each area remains pending until the relevant customer owner confirms the decision and the evidence reference is recorded:
+The T04 work package runs from 21 December 2026 to 3 January 2027. T04.1 was completed on 21 December and T04.2 on 22 December 2026. Required approval areas and operational prerequisites are confirmed. T04.8 final readiness consolidation and the exit decision remain pending:
 
-- Network scope and network inventory / source-of-truth requirements.
-- Asset inventory.
-- Network and system access permissions.
-- Privacy and data handling.
-- Monitoring approach.
-- Change-management process.
+- Consolidate the six confirmed approval areas and readiness inputs.
+- Record the final readiness decision and any residual actions.
 
 The authoritative customer approval records and supporting evidence remain in the authorised customer-controlled environment. They are not included in this public repository. Individual future changes remain subject to the applicable customer change-control process.
 
@@ -67,7 +63,7 @@ Future changes do not automatically reopen completed WBS activities.
 - Customer kick-off: 18 December 2026.
 - Formal delivery start: 21 December 2026.
 - 12-week delivery: 21 December 2026–14 March 2027.
-- T04 planned window: 21 December 2026–3 January 2027; only confirmed 21 December activities are complete.
+- T04 planned window: 21 December 2026–3 January 2027; T04.1 and T04.2 are complete, with T04.8 final readiness consolidation pending.
 - 3-week hypercare and operational handover: 15 March–4 April 2027.
 - Total estimated engagement: 15 weeks.
 
@@ -79,6 +75,7 @@ These dates are retained exactly. Any change requires formal change control.
 |---|---|---|
 | 2.2 | 21 December 2026 | Previous approved status register |
 | 2.4 | 22 December 2026 | Corrected T04 status; removed unsupported blanket approval claims; aligned dated work plan |
+| 2.5 | 22 December 2026 | Updated T04.2 and EX-005 to EX-007 completion; recorded confirmed readiness approvals and retained T04 open pending exit decision |
 
 ## 10. Document Control
 
@@ -88,6 +85,6 @@ These dates are retained exactly. Any change requires formal change control.
 | Version | 2.4 |
 | Status | Current working status register |
 | Status Authority | Project Manager |
-| Last Reviewed | 21 December 2026 |
+| Last Reviewed | 22 December 2026 |
 | Evidence Location | Customer-controlled environment |
 | Repository Copy | Project status record |
