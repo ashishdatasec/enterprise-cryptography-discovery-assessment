@@ -21,7 +21,7 @@ Customer kick-off was held on 18 December 2026. The confirmed project governance
 
 ## 3. T02 – Business Requirements
 
-**Status: IN PROGRESS**
+**Status: COMPLETED – APPROVED**
 
 The Business Requirements Document (BRD) has received customer approval, as confirmed for the project status register.
 
