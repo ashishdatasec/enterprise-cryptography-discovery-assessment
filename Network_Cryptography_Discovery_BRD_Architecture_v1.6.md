@@ -18,7 +18,7 @@ discovery.
 *Document status: Updated project baseline, reviewed 21 December 2026.
 Pre-sales and business analysis were completed from 7–17 December 2026.
 Customer kickoff was held on 18 December 2026. T01 is completed, T02 is
-completed/approved, T03 is completed/signed, and T04 is in progress; activities scheduled for 21 December are completed and later activities remain pending. EX-001 to EX-004 were completed on 21 December 2026. Project
+completed/approved, T03 is completed/signed, and T04 is completed and approved; all six written customer approval areas are confirmed in the T04 readiness records. Ongoing access, asset, privacy, monitoring and change controls continue during execution. EX-001 to EX-004 were completed on 21 December 2026. Project
 Delivery Day 1 is 21 December 2026. Baseline dates remain unchanged; any
 change requires formal project change control.*
 
@@ -295,7 +295,7 @@ authorised customer risk owner.
 | Project Manager / Delivery Lead |                      |
 
 Project status note (21 December 2026): T01 – Completed; T02 – Completed
-/ Approved; T03 – Completed / Signed; T04 – In Progress (21 December activities completed; later activities pending). T04
+/ Approved; T03 – Completed / Signed; T04 – Completed / Approved (six written customer approval areas confirmed). T04
 status is tracked against the approved 21 December 2026–3 January 2027
 activity window. Only activities scheduled for 21 December are recorded
 as completed; later T04 activities remain pending until completed.
