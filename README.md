@@ -57,8 +57,8 @@ T04 remains in progress within the approved planning window (21 December 2026–
 
 ## Controlled project documents
 
-- [Business Requirements Document and Solution Architecture v1.6](Network_Cryptography_Discovery_BRD_Architecture_v1.6.md)
-- [Delivery Plan and RACI v1.5](Network_Cryptography_Discovery_Delivery_Plan_RACI_v1.5.md)
+- [Business Requirements Document and Solution Architecture v1.7](Network_Cryptography_Discovery_BRD_Architecture_v1.6.md)
+- [Delivery Plan and RACI v1.6](Network_Cryptography_Discovery_Delivery_Plan_RACI_v1.5.md)
 
 ## Project case study
 
