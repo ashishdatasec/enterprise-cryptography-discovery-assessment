@@ -28,9 +28,9 @@ Delivery Manager / Project Manager: remotely lead and coordinate the confirmed s
 | T01 | Kick-off and project governance | COMPLETED |
 | T02 | Business requirements and BRD | COMPLETED – APPROVED |
 | T03 | Scope definition and sign-off | COMPLETED – SIGNED |
-| T04 | Network, asset, access, privacy, monitoring and change readiness | IN PROGRESS – 21 Dec activities only completed |
+| T04 | Network, asset, access, privacy, monitoring and change readiness | IN PROGRESS – T04.1 and T04.2 complete; final readiness decision pending |
 
-T04 remains in progress within the approved planning window (21 December 2026–3 January 2027). Only confirmed activities scheduled for 21 December are complete; later activities remain pending. Individual approval dates are not listed in this public register. Ongoing access, asset and change controls continue during execution. Sign-off records are held by the customer and are not published in this repository.
+T04 remains in progress within the approved planning window (21 December 2026–3 January 2027). T04.1 (21 December) and T04.2 (22 December) are complete. Required approval areas and operational prerequisites are confirmed; T04.8 final readiness consolidation and exit decision remain pending. Customer approval records remain in the customer-controlled environment.
 
 ## Scope at a glance
 
@@ -40,11 +40,12 @@ T04 remains in progress within the approved planning window (21 December 2026–
 - Passive network metadata, certificate/configuration evidence, inventory, validation, risk assessment and PQC readiness roadmap.
 - Detailed asset and site counts are not published in this repository.
 
-## Delivery progress as at 21 December 2026
+## Delivery progress as at 22 December 2026
 
 - T01–T04: in progress; T02 approved and T03 signed.
 - EX-001–EX-004: completed on 21 December 2026.
-- EX-005: planned for 22–23 December 2026; not yet started as at this status date.
+- T04.2 and EX-005–EX-007: completed on 22 December 2026; EX-007 process confirmed approved.
+- EX-008 and EX-009: not started; planned from 23 December 2026.
 
 ## Week 1 plan and weekly update
 
@@ -78,7 +79,7 @@ The following documents describe this real customer engagement and my responsibi
 - Clear separation between project management accountability and specialist technical ownership.
 - Security-conscious delivery boundaries and evidence-based reporting.
 
-**Status discipline:** Delivery is ongoing. Only T01–T04 and EX-001–EX-004 are currently recorded as completed in the project registers. Later technical outputs are planned or in progress and must not be presented as completed outcomes.
+**Status discipline:** Delivery is ongoing. T01–T03 are complete; T04 remains in progress pending T04.8 and the final readiness decision. EX-001–EX-007 are complete. EX-008 onward remains not started unless later confirmed in the live registers.
 
 **Confidentiality:** Customer identity, detailed asset counts, infrastructure identifiers, security evidence and customer-controlled approvals are excluded from this public portfolio.
 
@@ -101,6 +102,6 @@ The following documents describe this real customer engagement and my responsibi
 
 ## Document control
 
-- Last reviewed: 21 December 2026
+- Last reviewed: 22 December 2026
 - Review frequency: daily project document-control review
 - Update review dates only when the document has actually been checked.
