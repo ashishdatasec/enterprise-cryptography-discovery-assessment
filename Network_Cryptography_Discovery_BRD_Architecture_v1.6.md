@@ -22,6 +22,10 @@ completed/approved, T03 is completed/signed, and T04 is in progress; T04.1 was c
 Delivery Day 1 is 21 December 2026. Baseline dates remain unchanged; any
 change requires formal project change control.*
 
+## Delivery Method
+
+The project uses a **hybrid Agile/Scrum approach** with six two-week sprints. Sprint planning, daily coordination, sprint reviews and retrospectives provide the delivery cadence. Formal project governance, RAID management, customer approval gates and change control remain in place. The team manages the backlog and sprint tasks through existing project registers and working sessions; no separate project-management tool is required.
+
 # 1. Executive Summary
 
 The financial services engagement requires an evidence-based view of
