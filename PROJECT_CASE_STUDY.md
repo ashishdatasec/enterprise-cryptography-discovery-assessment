@@ -61,4 +61,4 @@ Cryptographic inventory with provenance/confidence; coverage and visibility-gap 
 
 ## Confidentiality note
 
-The customer name, detailed asset counts, infrastructure identifiers, security evidence and customer-controlled approvals are not published. The case study is intended for professional portfolio and interview discussion and does not reproduce restricted customer information.
+The customer name, detailed asset counts, infrastructure identifiers, security evidence and customer-controlled approvals are not published. The case study is intended for professional portfolio discussion and does not reproduce restricted customer information.
