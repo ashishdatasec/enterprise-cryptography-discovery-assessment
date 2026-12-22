@@ -1,6 +1,6 @@
 # T04 – Approval and Access Readiness Pack
 
-**Version:** 1.4  
+**Version:** 1.5  
 **WBS:** T04  
 **Overall Status:** IN PROGRESS  
 **Last Reviewed:** 22 December 2026
@@ -80,6 +80,7 @@ The approved T04 planning window is 21 December 2026–3 January 2027. T04.1 (re
 |---|---|---|
 | 1.2 | 21 December 2026 | Previous T04 readiness status pack |
 | 1.4 | 22 December 2026 | Corrected status to In Progress; removed unsupported approval assertions; aligned with dated task plan |
+| 1.5 | 22 December 2026 | Confirmed six approval areas and retained T04 open pending final readiness consolidation |
 
 ## 12. Document Control
 
@@ -87,7 +88,7 @@ The approved T04 planning window is 21 December 2026–3 January 2027. T04.1 (re
 |---|---|
 | Document Owner | Project Manager |
 | Approval Authority | Relevant customer authorities |
-| Version | 1.4 |
+| Version | 1.5 |
 | Status | In Progress |
 | Last Reviewed | 22 December 2026 |
 | Evidence Location | Authorised customer-controlled environment |
