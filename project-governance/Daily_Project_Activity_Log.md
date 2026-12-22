@@ -15,7 +15,27 @@
 
 This log records day-to-day delivery progress, completed activities, decisions, deliverable updates, dependencies and next steps. The customer operates in Australia and New Zealand. I am directly engaged by the customer as an independent consultant. The Delivery Manager / Project Manager leads the confirmed seven-role delivery team and owns governance, planning, RAID, stakeholder communication and reporting. Entries reflect activities confirmed during project execution.
 
-## Daily Activity Record\n\n### 22 December 2026 — Day 2 (live status update)\n\n**Overall status:** Execution readiness progressing; T04 remains open pending final readiness consolidation.\n\n| Task ID | Activity | Status | Owner role |\n|---|---|---|---|\n| T04.2 | Review permitted network scope and source-of-truth requirements | Completed – 22 Dec 2026 (user-confirmed) | Network Architect / Network Discovery Engineer / customer Network Owner |\n| EX-005 | Review approved discovery methodology and technical prerequisites | Completed – 22 Dec 2026 (user-confirmed) | Technical Lead |\n| EX-006 | Validate permitted discovery sources and collection methods | Completed – 22 Dec 2026 (user-confirmed) | Network Discovery Engineer / Technical Lead |\n| EX-007 | Confirm evidence handling, retention and secure transfer process | Completed – 22 Dec 2026 (user-confirmed and approved) | Security Analyst |\n\n**Key outcomes:** T04.2 completed based on the Delivery Manager's confirmation. EX-005, EX-006 and EX-007 completed on 22 December 2026; EX-007 evidence-handling process was confirmed completed and approved.\n\n**Dependencies / blockers:** Delivery Manager is actively monitoring customer-side access, source-owner inputs, technical prerequisites, data-handling decisions and specialist availability. Candidate dependencies are listed in the Dependency Register; these are monitoring items, not confirmed blockers.\n\n**Next priorities:** Progress EX-008 and EX-009 from 23 December as scheduled; complete T04.8 consolidation and record the final readiness decision within the approved T04 window.\n\n---\n
+## Daily Activity Record
+
+### 22 December 2026 — Day 2 (live status update)
+
+**Overall status:** Execution readiness progressing; T04 remains open pending final readiness consolidation.
+
+| Task ID | Activity | Status | Owner role |
+|---|---|---|---|
+| T04.2 | Review permitted network scope and source-of-truth requirements | Completed – 22 Dec 2026 (user-confirmed) | Network Architect / Network Discovery Engineer / customer Network Owner |
+| EX-005 | Review approved discovery methodology and technical prerequisites | Completed – 22 Dec 2026 (user-confirmed) | Technical Lead |
+| EX-006 | Validate permitted discovery sources and collection methods | Completed – 22 Dec 2026 (user-confirmed) | Network Discovery Engineer / Technical Lead |
+| EX-007 | Confirm evidence handling, retention and secure transfer process | Completed – 22 Dec 2026 (user-confirmed and approved) | Security Analyst |
+
+**Key outcomes:** T04.2 completed based on the Delivery Manager's confirmation. EX-005, EX-006 and EX-007 completed on 22 December 2026; EX-007 evidence-handling process was confirmed completed and approved.
+
+**Dependencies / blockers:** Delivery Manager is actively monitoring customer-side access, source-owner inputs, technical prerequisites, data-handling decisions and specialist availability. Candidate dependencies are listed in the Dependency Register; these are monitoring items, not confirmed blockers.
+
+**Next priorities:** Progress EX-008 and EX-009 from 23 December as scheduled; complete T04.8 consolidation and record the final readiness decision within the approved T04 window.
+
+---
+
 
 ### 21 December 2026 — Day 1
 
