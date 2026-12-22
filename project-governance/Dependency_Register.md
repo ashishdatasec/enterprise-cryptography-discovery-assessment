@@ -36,6 +36,7 @@ The Delivery Manager will validate each item with the relevant owner, record the
 | DEP-020 | Dependencies between inventory, telemetry, certificate and configuration records | Customer source owners and technical specialists | Correlation may be incomplete or require manual validation | Identify join keys, data quality limits and fallback approach | Confirmed – correlation complete and validated (Delivery Manager confirmed) |
 | DEP-021 | Data quality checks across source records (missing, duplicate, outdated and inconsistent information) | Customer source owners and technical specialists | Inaccurate or incomplete analysis may affect findings and coverage | Record data-quality checks, exceptions and treatment; retain detailed evidence in the customer-controlled environment | Confirmed – checks completed; no major gaps (Delivery Manager confirmed) |
 | DEP-022 | Named ownership for each data source, including clarification, validation and issue resolution | Customer source owners and technical specialists | Questions or data issues may remain unresolved and affect delivery decisions | Maintain source-to-owner mapping and agreed escalation route in the controlled project records | Confirmed – all data sources have responsible owners (Delivery Manager confirmed) |
+| DEP-023 | Operational approvals for planned discovery activities, including monitoring, access and required change windows | Customer operational, access and change-control owners | Discovery activities may be delayed or conducted outside approved operating conditions | Confirm approval coverage before the relevant activity; retain restricted approval records in the customer-controlled environment | Completed – all required operational approvals confirmed (Delivery Manager confirmed) |
 
 ## Current delivery position – 22 December 2026
 
@@ -62,6 +63,7 @@ The Delivery Manager will validate each item with the relevant owner, record the
 - DEP-020 – Correlation between inventory, telemetry, certificate and configuration records: **Complete and validated**, based on Delivery Manager confirmation.
 - DEP-021 – Data quality checks across source records: **Completed; no major gaps identified**, based on Delivery Manager confirmation.
 - DEP-022 – Data source ownership: **All sources mapped to confirmed responsible owners**, based on Delivery Manager confirmation.
+- DEP-023 – Operational approvals: **All required approvals confirmed**, based on Delivery Manager confirmation.
 - The candidate dependencies above are monitoring items. No item should be labelled a blocker unless an actual constraint is confirmed and its impact is assessed.
 
 ## Daily PM review
