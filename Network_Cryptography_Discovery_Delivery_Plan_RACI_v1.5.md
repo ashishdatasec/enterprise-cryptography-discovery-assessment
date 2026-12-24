@@ -1,10 +1,10 @@
 **DELIVERY PLAN  
 & RACI MATRIX**
 
-Version 1.5 | 22 December 2026 \| Estimated delivery: 21 December
+Version 1.6 | 24 December 2026 \| Estimated delivery: 21 December
 2026–14 March 2027 \| Hypercare: 15 March–4 April 2027
 
-*Document status: Updated project baseline, reviewed 22 December 2026.
+*Document status: Approved project baseline, originally reviewed 22 December 2026; limited status update recorded 24 December 2026.
 Pre-sales and business analysis: 7–17 December 2026 (completed).
 Customer kickoff: 18 December 2026 (held). T01 – Completed; T02 –
 Completed / Approved; T03 – Completed / Signed; T04 – In Progress; T04.1 and T04.2 completed, required approval areas confirmed, and T04.8 final readiness decision pending. EX-001 to EX-004 were completed on 21 December; EX-005 to EX-007 were completed on 22 December 2026. Project
@@ -176,6 +176,10 @@ This section translates the approved work breakdown structure into a dated activ
 | T04.6 | 28–30 Dec 2026 | Confirm passive monitoring boundaries, telemetry sources and operational constraints | Network Discovery Engineer, supported by SIEM / Monitoring Engineer | **Inputs and operational approvals confirmed; task closure pending.** |
 | T04.7 | 30 Dec 2026–2 Jan 2027 | Confirm change-control route, maintenance windows and escalation conditions | Delivery Manager, supported by Technical Lead | **Route and approval requirements confirmed; task closure pending.** |
 | T04.8 | 3 Jan 2027 | Consolidate readiness records, confirm any outstanding gaps and record the final readiness decision | Delivery Manager, with authorised customer approval owners | **Pending.** This is the final T04 work-package readiness gate. |
+
+
+
+**Status update – 24 December 2026:** T04.3 (Validate asset inventory sources and owner contacts) is **Completed – 24 December 2026**, as confirmed by the Delivery Manager. The other T04 task statuses and all EX task dates/statuses remain unchanged from the 22 December record. In particular, EX-008 and EX-009 retain their 28 December 2026 target date and are not marked complete.
 
 **T04 work-package status: In Progress.** The T04.1 and T04.2 activities are complete. The required readiness inputs, dependencies and operational approval areas have been confirmed. T04 remains open until the remaining activity records are closed and the T04.8 readiness decision is documented. No unresolved dependency has been confirmed as a blocker.
 
