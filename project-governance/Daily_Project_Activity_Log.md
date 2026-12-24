@@ -64,6 +64,38 @@ This log records day-to-day delivery progress, completed activities, decisions, 
 
 ---
 
+
+
+### 24 December 2026 — Day 4
+
+**Overall status:** Scheduled readiness activity completed; other task statuses remain as previously recorded.
+
+| Task ID | Activity | Status | Owner role |
+|---|---|---|---|
+| T04.3 | Validate asset inventory sources and owner contacts | **Completed – 24 Dec 2026 (Delivery Manager confirmed)** | Security Analyst |
+
+**Key outcomes**
+- Asset inventory sources and owner contacts validation completed.
+
+**Decisions taken**
+- No decision recorded.
+
+**Issues / blockers**
+- No new issue or blocker reported in this update.
+
+**Deliverable / document updates**
+- Delivery Plan and RACI Matrix updated to record T04.3 completion. No other task status or baseline date changed.
+
+**Dependencies / actions**
+- No new dependency or action reported in this update.
+
+**Next working day priorities**
+- Continue EX-008 and EX-009 within their approved 23–28 December 2026 window; target date remains 28 December 2026.
+- Continue T04.4 and T04.5 within their approved timelines.
+
+**Evidence reference**
+- Completion recorded as a status update only. Supporting customer-controlled evidence remains outside the public repository.
+
 ## Daily Entry Template
 
 Use one copy of this section for each subsequent working day.
@@ -105,6 +137,7 @@ Use one copy of this section for each subsequent working day.
 |---|---|---|
 | 1.0 | 21 December 2026 | Initial daily project activity log |
 | 1.1 | 21 December 2026 | Updated engagement geography and arrangement; recorded next working day priorities against the execution timeline |
+| 1.2 | 24 December 2026 | Added confirmed T04.3 completion; preserved all prior 21–22 December entries and existing task dates/statuses |
 
 ## Activity Recording Principles
 
@@ -120,5 +153,7 @@ Use one copy of this section for each subsequent working day.
 **Completed on 21 December:** EX-001 to EX-004 (team availability and role coverage; internal mobilisation and scope review; communication and escalation routes; task, RAID, decision and action tracking).
 
 **Completed on 22 December:** T04.2 and EX-005 to EX-007. EX-007 evidence-handling, retention and secure-transfer process was confirmed approved.
+
+**Completed on 24 December:** T04.3 – Validate asset inventory sources and owner contacts.
 
 **Planned next:** EX-008 discovery data request and collection checklist and EX-009 technical validation workshop scheduling, planned to start on 23 December 2026.
