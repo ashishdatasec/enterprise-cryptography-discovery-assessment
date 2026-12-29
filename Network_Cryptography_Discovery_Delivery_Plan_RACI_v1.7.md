@@ -515,4 +515,4 @@ The approved delivery baseline remains 21 December 2026–14 March 2027, followe
 |---|---|---|
 | 1.5 | 22 December 2026 | Previous delivery plan and RACI baseline. |
 | 1.6 | 24 December 2026 | Limited status update. |
-| 1.7 | 29 December 2026 | Updated file version, delivery role wording, WBS outputs and status, T04.1–T04.8, execution task status through the 3 January 2027 cut-off, and alignment with the Execution Task Register. |
+| 1.7 | 29 December 2026 | Updated delivery status control and phase completion position as at 29 December; confirmed kickoff actions and decisions; retained EX-010/EX-011 as Pending and preserved the approved baseline dates. |
