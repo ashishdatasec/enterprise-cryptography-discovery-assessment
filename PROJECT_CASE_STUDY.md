@@ -36,13 +36,19 @@ Customer Network / Service Owners provide access coordination, technical validat
 
 ## Governance and delivery controls
 
-- T01 – Kick-off and project governance: completed
-- T02 – Business requirements and BRD: completed / approved
-- T03 – Scope definition and sign-off: completed / signed
-- T04 – Network, asset, access, privacy, monitoring and change readiness: in progress; T04.1 and T04.2 are complete, required approval areas are confirmed, and T04.8 final readiness consolidation remains pending
-- EX-001 to EX-004: completed on 21 Dec 2026 (team availability, internal mobilisation/scope review, communication/escalation routes, and task/RAID/decision/action tracking)
-- T04.2 and EX-005 to EX-007: completed on 22 Dec 2026; evidence handling, retention and secure transfer process confirmed approved
-- Subsequent execution tasks remain governed by the live task register and are not represented here as completed.
+The current status is aligned with the controlled WBS and execution registers (status position confirmed on 29 December 2026):
+
+- **T01 – Kick-off and project governance:** Completed and approved.
+- **T02 – Business requirements and BRD:** Completed and approved.
+- **T03 – Scope definition and sign-off:** Completed and approved.
+- **T04 – Network, asset, access, privacy, monitoring and change readiness:** Completed and approved; T04.1–T04.8 are each completed and approved.
+- **T05 – Validate and document the agreed network architecture and approved source information:** Completed. Separate approval status is not stated.
+- **T06 – Consolidate and document the agreed network architecture, data-flow, security and retention decisions:** Completed. Separate approval status is not stated.
+- **EX-001–EX-009:** Completed and approved.
+- **EX-010:** Pending; review of available network architecture and approved traffic-flow information; target date 4 January 2027.
+- **EX-011:** Pending; review of approved cryptographic protocol and service data sources; target date 6 January 2027.
+
+Activities with target dates on or before 3 January 2027 were confirmed complete by 29 December 2026. EX-010 and EX-011 have later target dates and remain pending. Individual actual completion dates for T05, T06, EX-008 and EX-009 are not separately recorded. The approved baseline dates remain unchanged.
 
 ## Scope and boundaries
 
@@ -67,4 +73,8 @@ The customer name, detailed asset counts, infrastructure identifiers, security e
 
 ## Project status – 29 December 2026
 
-T01 is completed; T02 is completed and approved; T03 is completed and signed; and T04 is completed and approved, including T04.1–T04.8. All work planned through 3 January 2027 was confirmed complete by 29 December 2026, except EX-010 (pending; planned 4 January 2027) and EX-011 (pending; planned 6 January 2027). These are status confirmations, not changes to the approved baseline. The delivery period remains 21 December 2026–14 March 2027, with hypercare and operational handover from 15 March–4 April 2027.
+The status position below reflects the Delivery Manager's confirmation on 29 December 2026 and is aligned with the controlled project registers.
+
+T01–T04 and T04.1–T04.8 are Completed and approved. T05 and T06 are Completed; their separate approval status is not stated. EX-001–EX-009 are Completed and approved. Activities with target dates on or before 3 January 2027 were confirmed complete by 29 December 2026. EX-010 remains Pending with a target date of 4 January 2027, and EX-011 remains Pending with a target date of 6 January 2027.
+
+These status confirmations do not change the approved baseline. The 12-week delivery period remains 21 December 2026–14 March 2027, followed by hypercare and operational handover from 15 March–4 April 2027.
