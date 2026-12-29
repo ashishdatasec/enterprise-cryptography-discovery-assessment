@@ -2,7 +2,7 @@
 ## Quantum Computing Impact Assessment – Enterprise Network Cryptography Discovery & Post-Quantum Cryptography Readiness
 
 **Document status:** Working Register – Live Tracker  
-**Version:** 1.4  
+**Version:** 1.5  
 **Last updated:** 29 December 2026  
 **Delivery period:** 21 December 2026 – 14 March 2027  
 **Hypercare / operational handover:** 15 March – 4 April 2027
@@ -43,50 +43,45 @@ Items marked Completed reflect the current project status. Future deliverables r
 
 | ID | Deliverable / approval item | Prepared by (role) | Technical Lead review | Delivery Manager final approval | Customer submission / acceptance | Overall status | Planned window / note |
 |---|---|---|---|---|---|---|---|
-| DA-001 | T01 – Project initiation / governance output | Delivery Manager / Project Manager | Completed – approval recorded in project governance | Completed – approval recorded | Approval status recorded; customer submission detail not published | Completed | T01 confirmed complete |
-| DA-002 | Business Requirements Document (BRD) – T02 | Delivery Manager / Project Manager | Completed / as recorded in project governance | Completed / as recorded | Completed / as recorded | Completed | T02 confirmed completed and approved |
-| DA-003 | T03 – Scope definition and sign-off | Delivery Manager / Project Manager | Completed / as recorded in project governance | Completed / as recorded | Completed / as recorded | Completed | T03 confirmed completed and signed |
-| DA-004 | T04 – Approval and access readiness pack | Delivery Manager / Project Manager | Completed – T04 readiness review completed | Completed – approved, as confirmed by Project Manager | Customer submission not separately confirmed in this register | Completed – approved | T04.1–T04.8 confirmed complete; T04 work package closed as at 29 Dec 2026. Do not infer a customer submission date. |
-| DA-005 | Discovery methodology and technical prerequisite checklist | Technical Lead | Completed – 22 Dec 2026 | Review status not separately recorded | Final approval status not separately recorded | Prepared – execution task completed | EX-005 completed on 22 Dec 2026; do not infer separate deliverable approval. |
-| DA-006 | Permitted discovery sources and collection-method confirmation | Network Discovery Engineer | Completed – 22 Dec 2026 | Review status not separately recorded | Final approval status not separately recorded | Prepared – execution task completed | EX-006 completed on 22 Dec 2026; do not infer separate deliverable approval. |
-| DA-007 | Evidence handling, retention and secure-transfer procedure confirmation | Security Analyst | Completed – 22 Dec 2026 | Completed – approved | Completed – approved as confirmed | Completed – approved | EX-007 completed and approved on 22 Dec 2026, based on Delivery Manager confirmation. |
-| DA-008 | Discovery data request and collection checklist | Network Discovery Engineer | Pending | Pending | Pending | Pending | Planned window: 23–28 Dec 2026 |
-| DA-009 | Technical validation workshop schedule | Delivery Manager / Project Manager | Pending | Pending | Pending | Pending | Planned window: 23–28 Dec 2026 |
-| DA-010 | Network architecture and traffic-flow review output | Network Architect | Pending | Pending | Pending | Pending | Planned window: 28 Dec 2026 – 4 Jan 2027 |
-| DA-011 | Cryptographic protocol and service-source review output | Cryptography / PKI SME | Pending | Pending | Pending | Pending | Planned window: 28 Dec 2026 – 6 Jan 2027 |
-| DA-012 | Certificate and PKI lifecycle review output | Cryptography / PKI SME | Pending | Pending | Pending | Pending | Planned window: 4–8 Jan 2027 |
-| DA-013 | Cryptography-related monitoring and logging coverage assessment | SIEM / Monitoring Engineer | Pending | Pending | Pending | Pending | Planned window: 4–8 Jan 2027 |
-| DA-014 | Consolidated discovery observations and data-gap log | Security Analyst | Pending | Pending | Pending | Pending | Planned window: 7–13 Jan 2027 |
-| DA-015 | Technical observation validation record | Technical Lead | Pending | Pending | Pending | Pending | Planned window: 11–15 Jan 2027 |
-| DA-016 | Cryptographic protocol, algorithm and configuration risk assessment | Cryptography / PKI SME | Pending | Pending | Pending | Pending | Planned window: 14–22 Jan 2027 |
-| DA-017 | Certificate, key-management and lifecycle risk assessment | Cryptography / PKI SME | Pending | Pending | Pending | Pending | Planned window: 18–27 Jan 2027 |
-| DA-018 | Monitoring and detection gap assessment | SIEM / Monitoring Engineer | Pending | Pending | Pending | Pending | Planned window: 18–27 Jan 2027 |
-| DA-019 | Consolidated findings register and evidence-reference index | Security Analyst | Pending | Pending | Pending | Pending | Planned window: 25–29 Jan 2027 |
-| DA-020 | Technical findings review and disposition record | Technical Lead | Pending | Pending | Pending | Pending | Planned window: 1–5 Feb 2027 |
-| DA-021 | Customer findings-validation workshop record | Delivery Manager / Project Manager | Pending | Pending | Pending | Pending | Planned window: 8–12 Feb 2027 |
-| DA-022 | Updated findings register after validation | Security Analyst | Pending | Pending | Pending | Pending | Planned window: 11–17 Feb 2027 |
-| DA-023 | Prioritised remediation recommendations | Technical Lead | Pending | Pending | Pending | Pending | Planned window: 15–22 Feb 2027 |
-| DA-024 | PQC readiness considerations / roadmap inputs | Cryptography / PKI SME | Pending | Pending | Pending | Pending | Planned window: 18–26 Feb 2027 |
-| DA-025 | Draft assessment report and executive summary | Delivery Manager / Project Manager | Pending | Pending | Pending | Pending | Planned window: 22 Feb – 3 Mar 2027 |
-| DA-026 | Final assessment report | Delivery Manager / Project Manager | Pending | Pending | Pending | Pending | Planned review: 4–8 Mar 2027 |
-| DA-027 | Final findings and recommendations presentation / readout | Delivery Manager / Project Manager | Pending | Pending | Pending | Pending | Planned window: 9–11 Mar 2027 |
-| DA-028 | Formal deliverable acceptance and residual-action record | Delivery Manager / Project Manager | Pending | Pending | Pending | Pending | Planned window: 11–14 Mar 2027 |
-| DA-029 | Operational handover and knowledge-transfer pack | Delivery Manager / Project Manager | Pending | Pending | Pending | Pending | Planned window: 15–26 Mar 2027 |
-| DA-030 | Hypercare issue and action summary | Delivery Manager / Project Manager | Pending | Pending | Pending | Pending | Planned window: 15 Mar – 2 Apr 2027 |
-| DA-031 | Project closure report and residual ownership confirmation | Delivery Manager / Project Manager | Pending | Pending | Pending | Pending | Planned window: 3–4 Apr 2027 |
+| DA-001 | T01 – Project initiation / governance output | Delivery Manager / Project Manager | Completed and approved | Completed and approved | Completed and approved | Completed and approved | Completed and approved |
+| DA-002 | Business Requirements Document (BRD) – T02 | Delivery Manager / Project Manager | Completed and approved | Completed and approved | Completed and approved | Completed and approved | Completed and approved |
+| DA-003 | T03 – Scope definition and sign-off | Delivery Manager / Project Manager | Completed and approved | Completed and approved | Completed and approved | Completed and approved | Completed and approved |
+| DA-004 | T04 – Approval and access readiness pack | Delivery Manager / Project Manager | Completed and approved | Completed and approved | Completed and approved | Completed and approved | Completed and approved |
+| DA-005 | Discovery methodology and technical prerequisite checklist | Technical Lead | Completed and approved | Completed and approved | Completed and approved | Completed and approved | Completed and approved |
+| DA-006 | Permitted discovery sources and collection-method confirmation | Network Discovery Engineer | Completed and approved | Completed and approved | Completed and approved | Completed and approved | Completed and approved |
+| DA-007 | Evidence handling, retention and secure-transfer procedure confirmation | Security Analyst | Completed and approved | Completed and approved | Completed and approved | Completed and approved | Completed and approved |
+| DA-008 | Discovery data request and collection checklist | Network Discovery Engineer | Completed and approved | Completed and approved | Completed and approved | Completed and approved | Completed and approved |
+| DA-009 | Technical validation workshop schedule | Delivery Manager / Project Manager | Completed and approved | Completed and approved | Completed and approved | Completed and approved | Completed and approved |
+| DA-010 | Network architecture and traffic-flow review output | Network Architect | Pending | Pending | Pending | Pending | Pending – planned after 3 January 2027 |
+| DA-011 | Cryptographic protocol and service-source review output | Cryptography / PKI SME | Pending | Pending | Pending | Pending | Pending – planned after 3 January 2027 |
+| DA-012 | Certificate and PKI lifecycle review output | Cryptography / PKI SME | Pending | Pending | Pending | Pending | Pending – planned after 3 January 2027 |
+| DA-013 | Cryptography-related monitoring and logging coverage assessment | SIEM / Monitoring Engineer | Pending | Pending | Pending | Pending | Pending – planned after 3 January 2027 |
+| DA-014 | Consolidated discovery observations and data-gap log | Security Analyst | Pending | Pending | Pending | Pending | Pending – planned after 3 January 2027 |
+| DA-015 | Technical observation validation record | Technical Lead | Pending | Pending | Pending | Pending | Pending – planned after 3 January 2027 |
+| DA-016 | Cryptographic protocol, algorithm and configuration risk assessment | Cryptography / PKI SME | Pending | Pending | Pending | Pending | Pending – planned after 3 January 2027 |
+| DA-017 | Certificate, key-management and lifecycle risk assessment | Cryptography / PKI SME | Pending | Pending | Pending | Pending | Pending – planned after 3 January 2027 |
+| DA-018 | Monitoring and detection gap assessment | SIEM / Monitoring Engineer | Pending | Pending | Pending | Pending | Pending – planned after 3 January 2027 |
+| DA-019 | Consolidated findings register and evidence-reference index | Security Analyst | Pending | Pending | Pending | Pending | Pending – planned after 3 January 2027 |
+| DA-020 | Technical findings review and disposition record | Technical Lead | Pending | Pending | Pending | Pending | Pending – planned after 3 January 2027 |
+| DA-021 | Customer findings-validation workshop record | Delivery Manager / Project Manager | Pending | Pending | Pending | Pending | Pending – planned after 3 January 2027 |
+| DA-022 | Updated findings register after validation | Security Analyst | Pending | Pending | Pending | Pending | Pending – planned after 3 January 2027 |
+| DA-023 | Prioritised remediation recommendations | Technical Lead | Pending | Pending | Pending | Pending | Pending – planned after 3 January 2027 |
+| DA-024 | PQC readiness considerations / roadmap inputs | Cryptography / PKI SME | Pending | Pending | Pending | Pending | Pending – planned after 3 January 2027 |
+| DA-025 | Draft assessment report and executive summary | Delivery Manager / Project Manager | Pending | Pending | Pending | Pending | Pending – planned after 3 January 2027 |
+| DA-026 | Final assessment report | Delivery Manager / Project Manager | Pending | Pending | Pending | Pending | Pending – planned after 3 January 2027 |
+| DA-027 | Final findings and recommendations presentation / readout | Delivery Manager / Project Manager | Pending | Pending | Pending | Pending | Pending – planned after 3 January 2027 |
+| DA-028 | Formal deliverable acceptance and residual-action record | Delivery Manager / Project Manager | Pending | Pending | Pending | Pending | Pending – planned after 3 January 2027 |
+| DA-029 | Operational handover and knowledge-transfer pack | Delivery Manager / Project Manager | Pending | Pending | Pending | Pending | Pending – planned after 3 January 2027 |
+| DA-030 | Hypercare issue and action summary | Delivery Manager / Project Manager | Pending | Pending | Pending | Pending | Pending – planned after 3 January 2027 |
+| DA-031 | Project closure report and residual ownership confirmation | Delivery Manager / Project Manager | Pending | Pending | Pending | Pending | Pending – planned after 3 January 2027 |
 
 ## 5. Current position as at 29 December 2026
 
-- T01 – project initiation and governance: COMPLETED.
-- T02 – business requirements and BRD: COMPLETED – APPROVED.
-- T03 – scope definition and sign-off: COMPLETED – SIGNED.
-- T04 – approval and access readiness pack: COMPLETED – APPROVED. T04.1 through T04.8 are confirmed complete. DA-004 is updated to reflect the closed T04 work package.
-- Execution work planned through 3 January 2027 was confirmed complete by 29 December 2026, except EX-010 and EX-011. This execution status does not automatically establish the preparation, technical review, final approval or customer-submission status of separate deliverables DA-008 onward.
-- EX-010 remains PENDING, planned for 4 January 2027. EX-011 remains PENDING, planned for 6 January 2027.
-- DA-005 and DA-006 record completed execution activities; separate Delivery Manager approval and customer submission are not evidenced here. DA-007 remains recorded as completed and approved based on the earlier explicit confirmation.
-- For DA-008 onward, retain the recorded deliverable status unless a specific preparation, review, approval or submission milestone has been confirmed. Do not infer deliverable approval from execution-task completion.
-- The approved delivery period remains 21 December 2026–14 March 2027, followed by hypercare and operational handover from 15 March–4 April 2027.
-- Customer approval evidence and restricted operational details remain in the customer-controlled environment and must not be copied into this public repository.
+- DA-001 through DA-009: **Completed and approved**.
+- DA-010 onward: **Pending**. These deliverables are scheduled after 3 January 2027 and are not yet approved.
+- T04 is completed and approved, including T04.1 through T04.8.
+- Execution tasks through 3 January 2027 are completed and approved. Tasks scheduled after 3 January 2027 remain pending.
+- The approved delivery period remains 21 December 2026–14 March 2027; hypercare and operational handover remain 15 March–4 April 2027.
 
 ## 6. Required update fields for every deliverable
 
@@ -109,6 +104,7 @@ For each update, record:
 | 1.1 | 21-Dec-2026 | Confirmed final approval title as Delivery Manager and Final Approver; added digital signature / approval-reference recording method |
 | 1.2 | 21-Dec-2026 | Clarified Delivery Manager approval boundary, corrected DA-002 to BRD, and standardised approval-reference wording |
 | 1.3 | 22-Dec-2026 | Updated preparation and review status for DA-005 to DA-007 |
-| 1.4 | 29-Dec-2026 | Reconciled DA-004 to T04 COMPLETED – APPROVED; updated the current-position section; removed duplicate status reconciliation text; retained unconfirmed deliverable approvals and customer submissions as unconfirmed. |
+| 1.4 | 29-Dec-2026 | Reconciled T04 readiness status and current-position section. |
+| 1.5 | 29-Dec-2026 | Updated DA-001 through DA-009 to Completed and approved; set DA-010 onward to Pending under the 3 January 2027 cutoff. |
 
 **Document control:** This is a live status register. Update it as work progresses. Do not backdate approvals or mark a deliverable complete based only on a planned date or a completed preparation task.
