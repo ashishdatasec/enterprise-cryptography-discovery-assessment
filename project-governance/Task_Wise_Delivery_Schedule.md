@@ -42,28 +42,28 @@
 
 | Sub-task | Planned date | Activity | Owner | Status at schedule issue |
 |---|---|---|---|---|
-| T04.1 | 21 Dec 2026 | Confirm readiness workstream owners and approval route | Delivery Manager / customer owners | Completed and approved | Completed and approved 
-| T04.2 | 22–23 Dec 2026 | Review permitted network scope and source-of-truth requirements | Network Architect / Network Discovery Engineer / customer Network Owner | Completed and approved | Completed and approved 
-| T04.3 | 22–24 Dec 2026 | Validate asset inventory sources and owner contacts | Security Analyst | Completed and approved | Completed and approved 
-| T04.4 | 23–28 Dec 2026 | Confirm least-privilege access, access route and account prerequisites | Technical Lead | Completed and approved | Completed and approved 
-| T04.5 | 24–29 Dec 2026 | Confirm privacy, data handling, retention, transfer and deletion requirements | Security Analyst | Completed and approved | Completed and approved 
-| T04.6 | 28–30 Dec 2026 | Confirm passive monitoring boundaries, telemetry sources and operational constraints | Network Discovery Engineer / SIEM-Monitoring Engineer | Completed and approved | Completed and approved 
-| T04.7 | 30 Dec 2026–2 Jan 2027 | Confirm change-control route, maintenance windows and escalation conditions | Delivery Manager / Technical Lead | Completed and approved | Completed and approved 
-| T04.8 | 3 Jan 2027 | Consolidate approval evidence, gaps and readiness decision; update T04 status | Delivery Manager / relevant customer approval owners | Completed and approved | Completed and approved 
+| T04.1 | 21 Dec 2026 | Confirm readiness workstream owners and approval route | Delivery Manager / customer owners | Completed and approved Completed and approved |
+| T04.2 | 22–23 Dec 2026 | Review permitted network scope and source-of-truth requirements | Network Architect / Network Discovery Engineer / customer Network Owner | Completed and approved Completed and approved |
+| T04.3 | 22–24 Dec 2026 | Validate asset inventory sources and owner contacts | Security Analyst | Completed and approved Completed and approved |
+| T04.4 | 23–28 Dec 2026 | Confirm least-privilege access, access route and account prerequisites | Technical Lead | Completed and approved Completed and approved |
+| T04.5 | 24–29 Dec 2026 | Confirm privacy, data handling, retention, transfer and deletion requirements | Security Analyst | Completed and approved Completed and approved |
+| T04.6 | 28–30 Dec 2026 | Confirm passive monitoring boundaries, telemetry sources and operational constraints | Network Discovery Engineer / SIEM-Monitoring Engineer | Completed and approved Completed and approved |
+| T04.7 | 30 Dec 2026–2 Jan 2027 | Confirm change-control route, maintenance windows and escalation conditions | Delivery Manager / Technical Lead | Completed and approved Completed and approved |
+| T04.8 | 3 Jan 2027 | Consolidate approval evidence, gaps and readiness decision; update T04 status | Delivery Manager / relevant customer approval owners | Completed and approved Completed and approved |
 
 ## 3. Execution task calendar
 
 | ID | Planned dates | Task | Accountable owner | Status at schedule issue |
 |---|---|---|---|---|
-| EX-001 | 21 Dec | Confirm delivery team availability and role coverage | Delivery Manager | Completed and approved | Completed and approved 
-| EX-002 | 21 Dec | Internal delivery mobilisation and review approved scope boundaries | Delivery Manager | Completed and approved | Completed and approved 
-| EX-003 | 21 Dec (target 22 Dec) | Confirm customer-approved communication and escalation routes | Delivery Manager | Completed and approved | Completed and approved 
-| EX-004 | 21 Dec (target 22 Dec) | Set up task, RAID, decision and action tracking | Delivery Manager | Completed and approved | Completed and approved 
-| EX-005 | 22–23 Dec | Review approved discovery methodology and technical prerequisites | Technical Lead | Completed and approved | Completed and approved 
-| EX-006 | 22–24 Dec | Validate permitted discovery sources and collection methods | Network Discovery Engineer | Completed and approved | Completed and approved 
-| EX-007 | 22–24 Dec | Confirm evidence handling, retention and secure transfer process | Security Analyst | Completed and approved | Completed and approved 
-| EX-008 | 23–28 Dec | Prepare discovery data request and collection checklist | Network Discovery Engineer | Completed and approved | Completed and approved 
-| EX-009 | 23–28 Dec | Confirm technical validation workshops and stakeholder availability | Delivery Manager | Completed and approved | Completed and approved 
+| EX-001 | 21 Dec | Confirm delivery team availability and role coverage | Delivery Manager | Completed and approved Completed and approved |
+| EX-002 | 21 Dec | Internal delivery mobilisation and review approved scope boundaries | Delivery Manager | Completed and approved Completed and approved |
+| EX-003 | 21 Dec (target 22 Dec) | Confirm customer-approved communication and escalation routes | Delivery Manager | Completed and approved Completed and approved |
+| EX-004 | 21 Dec (target 22 Dec) | Set up task, RAID, decision and action tracking | Delivery Manager | Completed and approved Completed and approved |
+| EX-005 | 22–23 Dec | Review approved discovery methodology and technical prerequisites | Technical Lead | Completed and approved Completed and approved |
+| EX-006 | 22–24 Dec | Validate permitted discovery sources and collection methods | Network Discovery Engineer | Completed and approved Completed and approved |
+| EX-007 | 22–24 Dec | Confirm evidence handling, retention and secure transfer process | Security Analyst | Completed and approved Completed and approved |
+| EX-008 | 23–28 Dec | Prepare discovery data request and collection checklist | Network Discovery Engineer | Completed and approved Completed and approved |
+| EX-009 | 23–28 Dec | Confirm technical validation workshops and stakeholder availability | Delivery Manager | Completed and approved Completed and approved |
 | EX-010–EX-013 | Use dates in Execution Task Register | Source and evidence collection activities | Named owner roles in Execution Task Register | Not started |
 | EX-014–EX-028 | Use dates in Execution Task Register | Analysis, validation, risk, roadmap, reporting and customer acceptance | Named owner roles in Execution Task Register | Not started |
 | EX-029–EX-031 | 15 Mar–4 Apr 2027 | Handover, hypercare and engagement closure | Delivery Manager / Technical Lead | Not started |
