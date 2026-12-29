@@ -64,9 +64,9 @@
 | EX-007 | 22–24 Dec | Confirm evidence handling, retention and secure transfer process | Security Analyst | Completed and approved |
 | EX-008 | 23–28 Dec | Prepare discovery data request and collection checklist | Network Discovery Engineer | Completed and approved |
 | EX-009 | 23–28 Dec | Confirm technical validation workshops and stakeholder availability | Delivery Manager | Completed and approved |
-| EX-010–EX-013 | Use dates in Execution Task Register | Source and evidence collection activities | Named owner roles in Execution Task Register | Not started |
-| EX-014–EX-028 | Use dates in Execution Task Register | Analysis, validation, risk, roadmap, reporting and customer acceptance | Named owner roles in Execution Task Register | Not started |
-| EX-029–EX-031 | 15 Mar–4 Apr 2027 | Handover, hypercare and engagement closure | Delivery Manager / Technical Lead | Not started |
+| EX-010–EX-013 | Use dates in Execution Task Register | Source and evidence collection activities | Named owner roles in Execution Task Register | Pending |
+| EX-014–EX-028 | Use dates in Execution Task Register | Analysis, validation, risk, roadmap, reporting and customer acceptance | Named owner roles in Execution Task Register | Pending |
+| EX-029–EX-031 | 15 Mar–4 Apr 2027 | Handover, hypercare and engagement closure | Delivery Manager / Technical Lead | Pending |
 
 ## 4. Sprint and milestone calendar
 
