@@ -9,21 +9,21 @@
 - Dates below retain the approved WBS and execution-register windows.
 - T04.1 through T04.8 are Completed and approved within the approved T04 window (21 December 2026–3 January 2027).
 - EX-001 to EX-009 are Completed and approved as at 29 December 2026.
-- Tasks scheduled after 3 January 2027 remain Pending.
-- EX-008 and EX-009 are Completed and approved. EX-010 onward are Pending under the 3 January 2027 cutoff.
+- Tasks scheduled after 3 January 2027 remain Pending unless separately confirmed complete. T05 and T06 are confirmed Completed; their approved planned dates remain unchanged.
+- EX-008 and EX-009 are Completed and approved. EX-010 and EX-011 remain Pending. T05 and T06 are separately confirmed Completed; other later tasks remain Pending unless separately confirmed complete.
 - A task is complete only when its output and evidence reference are recorded.
 - Customer approval, technical validation and risk acceptance remain with the relevant customer authority / specialist owner.
 
 ## 1. WBS task calendar
 
-| WBS | Task | Planned dates | Accountable lead | Output / exit condition |
+| WBS | Task | Planned dates | Accountable lead | Output / exit condition | Status |
 |---|---|---|---|---|
 | T01 | Kickoff, governance, stakeholder map and communication plan | 18 Dec 2026 | Delivery Manager / Project Manager | Kickoff record, governance and stakeholder/contact register |
 | T02 | Elicit, validate and baseline business requirements; confirm Product Owner | 7–17 Dec 2026 | Delivery Manager / Project Manager with customer Product Owner | Approved BRD, requirements traceability and prioritised backlog |
 | T03 | Confirm in-scope network segments, business applications, internet-facing applications, cloud environments and exclusions | 7–17 Dec 2026 | Delivery Manager / Project Manager with Network and Application Owners | Approved scope, coverage and exclusions register |
 | T04 | Complete access, privacy, monitoring, evidence-handling and change-readiness approvals | 21 Dec 2026–3 Jan 2027 | Delivery Manager / Project Manager with authorised customer owners | Approved readiness and collection-control pack, including T04.1–T04.8 |
-| T05 | AS-IS assessment: network diagrams, CMDB, SIEM, certificates and configurations | 4–17 Jan 2027 | Technical Lead / Network Architect | AS-IS and source assessment |
-| T06 | TO-BE architecture, data flow, security and retention design | 4–17 Jan 2027 | Network Architect | Reviewed architecture and design decisions |
+| T05 | Validate and document the agreed network architecture and approved source information, including network diagrams, CMDB, SIEM, certificates and configurations | 4–17 Jan 2027 | Technical Lead / Network Architect | Validated network architecture and source baseline | Completed |
+| T06 | Consolidate and document the agreed network architecture, data-flow, security and retention decisions | 4–17 Jan 2027 | Network Architect | Documented architecture and design decisions | Completed |
 | T07 | Discovery runbook, sensor placement and pilot plan | 4–17 Jan 2027 | Network Discovery Engineer / Technical Lead | Approved runbook and pilot plan |
 | T08 | Pilot sensor setup and protocol metadata collection | 18–24 Jan 2027 | Network Discovery Engineer | Pilot configuration and sample evidence |
 | T09 | Pilot safety, data quality and technical validation | 25–31 Jan 2027 | Technical Lead | Pilot report and go/no-go decision |
@@ -77,7 +77,7 @@ The six two-week sprints operate under a hybrid Agile/Scrum approach. Sprint pla
 | Sprint | Dates | Planned focus |
 |---|---|---|
 | Sprint 1 | 21 Dec 2026–3 Jan 2027 | Mobilisation, requirements, scope, approvals and readiness |
-| Sprint 2 | 4–17 Jan 2027 | AS-IS, data sources, architecture, security design and runbook |
+| Sprint 2 | 4–17 Jan 2027 | Data sources, agreed architecture decisions, security requirements and runbook |
 | Sprint 3 | 18–31 Jan 2027 | Controlled pilot, safety and data quality; go/no-go |
 | Sprint 4 | 1–14 Feb 2027 | Expand discovery across approved network segments |
 | Sprint 5 | 15–28 Feb 2027 | Inventory normalisation, validation, owner mapping and risk register |
@@ -98,6 +98,8 @@ The six two-week sprints operate under a hybrid Agile/Scrum approach. Sprint pla
 
 **Completed and approved:** T01–T04; T04.1–T04.8; EX-001–EX-009.
 
-**Pending:** WBS activities scheduled after 3 January 2027 and EX-010 onward. EX-010 and EX-011 are Pending because their target dates are 4 January and 6 January 2027 respectively.
+**Completed:** T05 and T06. These activities were completed before their approved planned window; individual actual completion dates have not been separately recorded.
+
+**Pending:** Other WBS activities scheduled after 3 January 2027 and EX-010 onward. EX-010 and EX-011 remain Pending.
 
 The approved delivery baseline remains unchanged: 21 December 2026–14 March 2027, followed by hypercare and operational handover from 15 March–4 April 2027.
