@@ -16,14 +16,14 @@
 
 ## 1. WBS task calendar
 
-| WBS | Task | Planned dates | Accountable lead | Output / exit condition | Status |
+| WBS | Task | Planned dates | Accountable lead | Output / exit condition |
 |---|---|---|---|---|
 | T01 | Kickoff, governance, stakeholder map and communication plan | 18 Dec 2026 | Delivery Manager / Project Manager | Kickoff record, governance and stakeholder/contact register |
 | T02 | Elicit, validate and baseline business requirements; confirm Product Owner | 7–17 Dec 2026 | Delivery Manager / Project Manager with customer Product Owner | Approved BRD, requirements traceability and prioritised backlog |
 | T03 | Confirm in-scope network segments, business applications, internet-facing applications, cloud environments and exclusions | 7–17 Dec 2026 | Delivery Manager / Project Manager with Network and Application Owners | Approved scope, coverage and exclusions register |
 | T04 | Complete access, privacy, monitoring, evidence-handling and change-readiness approvals | 21 Dec 2026–3 Jan 2027 | Delivery Manager / Project Manager with authorised customer owners | Approved readiness and collection-control pack, including T04.1–T04.8 |
-| T05 | Validate and document the agreed network architecture and approved source information, including network diagrams, CMDB, SIEM, certificates and configurations | 4–17 Jan 2027 | Technical Lead / Network Architect | Validated network architecture and source baseline | Completed |
-| T06 | Consolidate and document the agreed network architecture, data-flow, security and retention decisions | 4–17 Jan 2027 | Network Architect | Documented architecture and design decisions | Completed |
+| T05 | Validate and document the agreed network architecture and approved source information, including network diagrams, CMDB, SIEM, certificates and configurations | 4–17 Jan 2027 | Technical Lead / Network Architect | Validated network architecture and source baseline |
+| T06 | Consolidate and document the agreed network architecture, data-flow, security and retention decisions | 4–17 Jan 2027 | Network Architect | Documented architecture and design decisions |
 | T07 | Discovery runbook, sensor placement and pilot plan | 4–17 Jan 2027 | Network Discovery Engineer / Technical Lead | Approved runbook and pilot plan |
 | T08 | Pilot sensor setup and protocol metadata collection | 18–24 Jan 2027 | Network Discovery Engineer | Pilot configuration and sample evidence |
 | T09 | Pilot safety, data quality and technical validation | 25–31 Jan 2027 | Technical Lead | Pilot report and go/no-go decision |
