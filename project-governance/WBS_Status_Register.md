@@ -1,7 +1,7 @@
 # WBS Status Register – Current Project Baseline
 
 **Version:** 2.5  
-**Last Reviewed:** 22 December 2026  
+**Last Reviewed:** 29 December 2026  
 **Status Authority:** Project Manager  
 
 ## 1. Overall WBS Status
@@ -85,6 +85,24 @@ These dates are retained exactly. Any change requires formal change control.
 | Version | 2.5 |
 | Status | Current working status register |
 | Status Authority | Project Manager |
-| Last Reviewed | 22 December 2026 |
+| Last Reviewed | 29 December 2026 |
 | Evidence Location | Customer-controlled environment |
 | Repository Copy | Project status record |
+
+
+## Status reconciliation – 29 December 2026
+
+This section supersedes earlier status snapshots in this document where they differ. The approved project baseline dates remain unchanged.
+
+- **T01 – Kick-off and project governance:** COMPLETED.
+- **T02 – Business requirements and BRD:** COMPLETED – APPROVED.
+- **T03 – Scope definition and sign-off:** COMPLETED – SIGNED.
+- **T04 – Network, asset, access, privacy, monitoring and change readiness:** COMPLETED – APPROVED. T04.1 through T04.8 are confirmed complete. The T04 readiness work package is closed; it is no longer pending a final readiness decision.
+- **Execution tasks:** All work planned through 3 January 2027 was confirmed complete by 29 December 2026, except the explicitly pending items below.
+- **EX-010:** PENDING; planned date 4 January 2027.
+- **EX-011:** PENDING; planned date 6 January 2027.
+- No completion dates are assigned here to individual T04 subtasks or EX tasks unless separately recorded in the authoritative task evidence. Do not infer or backdate them.
+- The approved delivery period remains 21 December 2026–14 March 2027, followed by hypercare and operational handover from 15 March–4 April 2027. Do not change baseline dates.
+- Customer approval evidence and restricted operational details remain in the customer-controlled environment and must not be copied into this public repository.
+
+**Status authority:** Project Manager confirmation as at 29 December 2026. Detailed task-level status and planned dates remain controlled in the execution task register and delivery schedule.
