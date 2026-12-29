@@ -99,3 +99,8 @@ The six two-week sprints operate under a hybrid Agile/Scrum approach. Sprint pla
 **Not confirmed complete:** T04 as a whole (T04.8 final readiness consolidation is pending); EX-008, EX-009 and all later WBS and execution activities.
 
 The schedule is a planning baseline, not a record of work performed. Update actual start, actual completion, evidence reference, owner and status from confirmed project activity only.
+
+
+## Status reconciliation – 29 December 2026
+
+This section supersedes earlier status snapshots in this document where they differ. The approved baseline dates remain unchanged. T01 is COMPLETED; T02 is COMPLETED – APPROVED; T03 is COMPLETED – SIGNED; and T04 is COMPLETED – APPROVED, including T04.1–T04.8. All work planned through 3 January 2027 was confirmed complete by 29 December 2026, except EX-010 (PENDING; planned 4 January 2027) and EX-011 (PENDING; planned 6 January 2027). Do not infer or backdate individual task completion dates. Delivery remains 21 December 2026–14 March 2027; hypercare and operational handover remain 15 March–4 April 2027.
