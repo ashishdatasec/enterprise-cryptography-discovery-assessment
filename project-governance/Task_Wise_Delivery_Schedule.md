@@ -3,6 +3,7 @@
 **Schedule baseline:** 21 December 2026–14 March 2027  
 **Hypercare / operational handover:** 15 March–4 April 2027  
 **Schedule updated:** 29 December 2026
+**Status cut-off:** 3 January 2027
 
 ## Schedule rules
 - Dates below retain the approved WBS and execution-register windows.
@@ -17,10 +18,10 @@
 
 | WBS | Task | Planned dates | Accountable lead | Output / exit condition |
 |---|---|---|---|---|
-| T01 | Kickoff, governance, stakeholder map and communication plan | 18 Dec 2026 | Delivery Manager | Kickoff minutes, governance and contact list |
-| T02 | Elicit, validate and baseline requirements; confirm Product Owner | 7–17 Dec 2026 | Business Analyst / customer Product Owner | Approved BRD, decision log and backlog |
-| T03 | Confirm in-scope segments, applications, cloud accounts and exclusions | 7–17 Dec 2026 | Delivery Manager / customer Network Owner | Signed scope and coverage register |
-| T04 | Access, privacy, monitoring and change approvals | 21 Dec 2026–3 Jan 2027 | Relevant customer owners; Delivery Manager tracks | Completed and approved |
+| T01 | Kickoff, governance, stakeholder map and communication plan | 18 Dec 2026 | Delivery Manager / Project Manager | Kickoff record, governance and stakeholder/contact register |
+| T02 | Elicit, validate and baseline business requirements; confirm Product Owner | 7–17 Dec 2026 | Delivery Manager / Project Manager with customer Product Owner | Approved BRD, requirements traceability and prioritised backlog |
+| T03 | Confirm in-scope network segments, business applications, internet-facing applications, cloud environments and exclusions | 7–17 Dec 2026 | Delivery Manager / Project Manager with Network and Application Owners | Approved scope, coverage and exclusions register |
+| T04 | Complete access, privacy, monitoring, evidence-handling and change-readiness approvals | 21 Dec 2026–3 Jan 2027 | Delivery Manager / Project Manager with authorised customer owners | Approved readiness and collection-control pack, including T04.1–T04.8 |
 | T05 | AS-IS assessment: network diagrams, CMDB, SIEM, certificates and configurations | 4–17 Jan 2027 | Technical Lead / Network Architect | AS-IS and source assessment |
 | T06 | TO-BE architecture, data flow, security and retention design | 4–17 Jan 2027 | Network Architect | Reviewed architecture and design decisions |
 | T07 | Discovery runbook, sensor placement and pilot plan | 4–17 Jan 2027 | Network Discovery Engineer / Technical Lead | Approved runbook and pilot plan |
@@ -40,7 +41,7 @@
 
 ## 2. T04 detailed calendar
 
-| Sub-task | Planned date | Activity | Owner | Status at schedule issue |
+| Sub-task | Planned date | Activity | Owner | Status as at 29 Dec 2026 |
 |---|---|---|---|---|
 | T04.1 | 21 Dec 2026 | Confirm readiness workstream owners and approval route | Delivery Manager / customer owners | Completed and approved |
 | T04.2 | 22–23 Dec 2026 | Review permitted network scope and source-of-truth requirements | Network Architect / Network Discovery Engineer / customer Network Owner | Completed and approved |
@@ -64,8 +65,9 @@
 | EX-007 | 22–24 Dec | Confirm evidence handling, retention and secure transfer process | Security Analyst | Completed and approved |
 | EX-008 | 23–28 Dec | Prepare discovery data request and collection checklist | Network Discovery Engineer | Completed and approved |
 | EX-009 | 23–28 Dec | Confirm technical validation workshops and stakeholder availability | Delivery Manager | Completed and approved |
-| EX-010–EX-013 | Use dates in Execution Task Register | Source and evidence collection activities | Named owner roles in Execution Task Register | Pending |
-| EX-014–EX-028 | Use dates in Execution Task Register | Analysis, validation, risk, roadmap, reporting and customer acceptance | Named owner roles in Execution Task Register | Pending |
+| EX-010 | 28 Dec 2026–4 Jan 2027 | Review available network architecture and approved traffic-flow information | Network Architect | Pending |
+| EX-011 | 28 Dec 2026–6 Jan 2027 | Review approved cryptographic protocol and service data sources | Cryptography / PKI SME | Pending |
+| EX-012–EX-028 | Use dates in Execution Task Register | Certificate/PKI review, monitoring coverage, observation consolidation, technical validation, risk assessment, findings, recommendations, PQC roadmap, reporting and customer acceptance | Named accountable owners in Execution Task Register | Pending |
 | EX-029–EX-031 | 15 Mar–4 Apr 2027 | Handover, hypercare and engagement closure | Delivery Manager / Technical Lead | Pending |
 
 ## 4. Sprint and milestone calendar
@@ -96,6 +98,6 @@ The six two-week sprints operate under a hybrid Agile/Scrum approach. Sprint pla
 
 **Completed and approved:** T01–T04; T04.1–T04.8; EX-001–EX-009.
 
-**Pending:** T05 onward and EX-010 onward, as these activities are scheduled after 3 January 2027.
+**Pending:** WBS activities scheduled after 3 January 2027 and EX-010 onward. EX-010 and EX-011 are Pending because their target dates are 4 January and 6 January 2027 respectively.
 
 The approved delivery baseline remains unchanged: 21 December 2026–14 March 2027, followed by hypercare and operational handover from 15 March–4 April 2027.
