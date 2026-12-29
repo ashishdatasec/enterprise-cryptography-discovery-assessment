@@ -53,7 +53,7 @@ Future changes do not automatically reopen completed WBS activities.
 1. T01 is completed.
 2. T02 is completed and approved.
 3. T03 is completed and signed.
-4. T04 remains in progress until all required readiness activities and approvals are confirmed.
+4. T04 is Completed and approved, including T04.1 through T04.8.
 5. Customer-confidential approval records and evidence remain in the authorised customer environment and outside this public repository.
 6. The review date is not a project milestone date and must not be used to change the delivery baseline.
 
