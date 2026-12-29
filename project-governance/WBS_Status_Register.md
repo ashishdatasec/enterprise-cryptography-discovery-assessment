@@ -8,9 +8,9 @@
 
 | WBS | Activity | Status |
 |---|---|---|
-| T01 | Kick-off and Project Governance | COMPLETED |
-| T02 | Business Requirements and BRD | COMPLETED – APPROVED |
-| T03 | Scope Definition and Sign-off | COMPLETED – SIGNED |
+| T01 | Kick-off and Project Governance | Completed and approved |
+| T02 | Business Requirements and BRD | Completed and approved |
+| T03 | Scope Definition and Sign-off | Completed and approved |
 | T04 | Network, Asset, Access, Privacy, Monitoring and Change Readiness | Completed and approved |
 
 ## 2. T01 – Kick-off and Project Governance
