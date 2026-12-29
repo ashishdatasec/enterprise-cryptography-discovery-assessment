@@ -8,7 +8,7 @@
 
 This register captures dependencies that may affect delivery. Items below are confirmed project dependencies and readiness inputs. Their statuses are based on Delivery Manager confirmation; detailed customer-controlled evidence remains in the authorised customer environment.
 
-The Delivery Manager will validate each item with the relevant owner, record the required-by date and impact, and update its status as information becomes available. Customer-controlled technical details and access information must remain in the customer environment.
+All readiness dependencies required for work through 3 January 2027 are confirmed and approved. Dependency records DEP-001 through DEP-023 are current as at 29 December 2026. Customer-controlled technical details and access information remain in the customer environment.
 
 ## Candidate dependencies to monitor
 
@@ -39,7 +39,7 @@ The Delivery Manager will validate each item with the relevant owner, record the
 | DEP-023 | Operational approvals for planned discovery activities, including monitoring, access and required change windows | Customer operational and control owners | Discovery activity may be delayed or operate outside approved controls | Confirm and track approvals against the approved activity and change process | Completed – all required operational approvals confirmed (Delivery Manager confirmed for 22-Dec-2026) |
 
 
-## Current delivery position – 22 December 2026
+## Current delivery position – 29 December 2026
 
 - DEP-001 – Scope boundaries: **Confirmed and documented**.
 - DEP-002 – Network topology: **Received and accessible**.
@@ -65,7 +65,9 @@ The Delivery Manager will validate each item with the relevant owner, record the
 - DEP-021 – Data quality checks across source records: **Completed; no major gaps identified**, based on Delivery Manager confirmation.
 - DEP-022 – Data source ownership: **All sources mapped to confirmed responsible owners**, based on Delivery Manager confirmation.
 - DEP-023 – Operational approvals: **All required operational approvals confirmed**, based on Delivery Manager confirmation for 22 December 2026.
-- All listed dependencies are confirmed available or complete. No current dependency is recorded as a blocker; reassess if a new constraint is reported.
+- DEP-001 through DEP-016: Confirmed and approved.
+- DEP-017 through DEP-023: Completed and approved.
+- No dependency required for work through 3 January 2027 remains pending.
 
 ## Daily PM review
 
@@ -79,38 +81,8 @@ For each dependency, check:
 
 Update this register alongside the Execution Task Register, Daily Project Activity Log and RAID review. Do not publish customer names, asset identifiers, network details, credentials or restricted evidence here.
 
+## Change history
 
-## Status reconciliation – 29 December 2026
-
-This section supersedes earlier status snapshots in this document where they differ. The approved project baseline dates remain unchanged.
-
-- **T01 – Kick-off and project governance:** COMPLETED.
-- **T02 – Business requirements and BRD:** COMPLETED – APPROVED.
-- **T03 – Scope definition and sign-off:** COMPLETED – SIGNED.
-- **T04 – Network, asset, access, privacy, monitoring and change readiness:** COMPLETED – APPROVED. T04.1 through T04.8 are confirmed complete. The T04 readiness work package is closed; it is no longer pending a final readiness decision.
-- **Execution tasks:** All work planned through 3 January 2027 was confirmed complete by 29 December 2026, except the explicitly pending items below.
-- **EX-010:** PENDING; planned date 4 January 2027.
-- **EX-011:** PENDING; planned date 6 January 2027.
-- No completion dates are assigned here to individual T04 subtasks or EX tasks unless separately recorded in the authoritative task evidence. Do not infer or backdate them.
-- The approved delivery period remains 21 December 2026–14 March 2027, followed by hypercare and operational handover from 15 March–4 April 2027. Do not change baseline dates.
-- Customer approval evidence and restricted operational details remain in the customer-controlled environment and must not be copied into this public repository.
-
-**Status authority:** Project Manager confirmation as at 29 December 2026. Detailed task-level status and planned dates remain controlled in the execution task register and delivery schedule.
-
-
-## Status reconciliation – 29 December 2026
-
-This section supersedes earlier status snapshots in this document where they differ. The approved project baseline dates remain unchanged.
-
-- **T01 – Kick-off and project governance:** COMPLETED.
-- **T02 – Business requirements and BRD:** COMPLETED – APPROVED.
-- **T03 – Scope definition and sign-off:** COMPLETED – SIGNED.
-- **T04 – Network, asset, access, privacy, monitoring and change readiness:** COMPLETED – APPROVED. T04.1 through T04.8 are confirmed complete. The T04 readiness work package is closed; it is no longer pending a final readiness decision.
-- **Execution tasks:** All work planned through 3 January 2027 was confirmed complete by 29 December 2026, except the explicitly pending items below.
-- **EX-010:** PENDING; planned date 4 January 2027.
-- **EX-011:** PENDING; planned date 6 January 2027.
-- Do not infer or backdate individual task completion dates. Use only separately recorded authoritative evidence for task-level dates.
-- The approved delivery period remains 21 December 2026–14 March 2027, followed by hypercare and operational handover from 15 March–4 April 2027.
-- Customer approval evidence and restricted operational details remain in the customer-controlled environment and must not be copied into this public repository.
-
-**Status authority:** Project Manager confirmation as at 29 December 2026.
+| Version | Date | Change |
+|---|---|---|
+| 1.1 | 29 December 2026 | Reconciled dependency readiness and execution-related dependencies through 3 January 2027; confirmed DEP-001–DEP-023 status. |
