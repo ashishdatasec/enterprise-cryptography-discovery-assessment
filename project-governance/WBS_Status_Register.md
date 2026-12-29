@@ -1,6 +1,6 @@
 # WBS Status Register – Current Project Baseline
 
-**Version:** 2.7  
+**Version:** 2.8  
 **Last Reviewed:** 29 December 2026
 **Status cut-off:** 3 January 2027  
 **Status Authority:** Project Manager  
@@ -13,6 +13,8 @@
 | T02 | Business Requirements and BRD | Completed and approved |
 | T03 | Scope Definition and Sign-off | Completed and approved |
 | T04 | Network, Asset, Access, Privacy, Monitoring and Change Readiness | Completed and approved |
+| T05 | Validate and document agreed network architecture and approved source information | Completed |
+| T06 | Consolidate and document agreed network architecture, data-flow, security and retention decisions | Completed |
 
 ## 2. T01 – Kick-off and Project Governance
 
@@ -50,11 +52,12 @@ Future changes do not automatically reopen completed WBS activities.
 
 1. T01–T04 are Completed and approved.
 2. T04.1–T04.8 are Completed and approved.
-3. EX-001–EX-009 are Completed and approved.
-4. All tasks and deliverables scheduled through 3 January 2027 are Completed and approved.
-5. Tasks scheduled after 3 January 2027 remain Pending.
-5. Customer-confidential approval records and evidence remain in the authorised customer environment and outside this public repository.
-6. The review date is not a project milestone date and must not be used to change the delivery baseline.
+3. T05 and T06 are Completed; their individual actual completion dates have not been separately recorded.
+4. EX-001–EX-009 are Completed and approved.
+5. All tasks and deliverables scheduled through 3 January 2027 are Completed and approved.
+6. Other tasks scheduled after 3 January 2027 remain Pending unless separately confirmed complete.
+7. Customer-confidential approval records and evidence remain in the authorised customer environment and outside this public repository.
+8. The review date is not a project milestone date and must not be used to change the delivery baseline.
 
 ## 8. Baseline Dates – Controlled
 
@@ -76,13 +79,14 @@ These dates are retained exactly. Any change requires formal change control.
 | 2.4 | 22 December 2026 | Corrected T04 status; removed unsupported blanket approval claims; aligned dated work plan |
 | 2.5 | 22 December 2026 | Previous readiness status update. |
 | 2.7 | 29 December 2026 | Reconciled T04.1–T04.8 closure, task status cut-off and WBS status with the current delivery plan. |
+| 2.8 | 29 December 2026 | Updated T05 and T06 descriptions to reflect the agreed architecture work already completed; retained approved planned dates. |
 
 ## 10. Document Control
 
 | Field | Value |
 |---|---|
 | Document Owner | Project Manager |
-| Version | 2.7 |
+| Version | 2.8 |
 | Status | Current controlled status register |
 | Status Authority | Project Manager |
 | Last Reviewed | 29 December 2026 |
