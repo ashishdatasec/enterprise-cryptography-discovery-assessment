@@ -1,8 +1,8 @@
 # Execution Task Register
 ## Quantum Computing Impact Assessment – Enterprise Network Cryptography Discovery & Post-Quantum Cryptography Readiness
 
-**Document status:** Working Register – Live Tracker  
-**Version:** 1.3  
+**Document status:** Controlled execution status register  
+**Version:** 1.4  
 **Delivery start:** 21 December 2026  
 **Planned delivery end:** 14 March 2027  
 **Hypercare / operational handover:** 15 March – 4 April 2027  
@@ -11,31 +11,28 @@
 
 ## 1. Purpose
 
-This register breaks delivery work into trackable tasks with one accountable owner role, planned dates, dependencies, outputs and status. The customer operates in Australia and New Zealand. I am directly engaged by the customer as an independent consultant. The Delivery Manager / Project Manager leads the confirmed seven-role delivery team and owns planning, schedule, RAID, customer governance, stakeholder communication, decisions, deliverable tracking and reporting. Technical discovery and specialist conclusions are produced and reviewed by the Technical Lead and assigned specialists. This register supports day-to-day execution tracking and does not replace the approved Delivery Plan or WBS baseline.
+This register breaks delivery work into trackable tasks with one accountable owner role, planned dates, dependencies, outputs and status. The customer operates in Australia and New Zealand. The Delivery Manager / Project Manager leads the confirmed seven-role delivery team and owns planning, schedule, RAID, customer governance, stakeholder communication, decisions, deliverable tracking and reporting. Technical discovery and specialist conclusions are produced and reviewed by the Technical Lead and assigned specialists. This register supports execution tracking and does not replace the approved Delivery Plan or WBS baseline.
 
 ## 2. Baseline controls
 
 - Preserve the approved project dates. Any date or scope change must follow formal change control.
 - T01 through T04 are **Completed and approved**. T04.1 through T04.8 and EX-001 through EX-009 are **Completed and approved** as at 29 December 2026. Tasks scheduled after 3 January 2027 remain **Pending**.
 - T04 covers 21 December 2026–3 January 2027 and is **Completed and approved**, including T04.1 through T04.8.
-- Status values: Not Started, In Progress, Blocked, In Review, Completed, Deferred (approved change only).
+- Status values used in this register: **Completed and approved** for tasks due on or before 3 January 2027; **Pending** for tasks scheduled after 3 January 2027. Any future status change must be based on a confirmed project update and follow the project change-control process.
 
 ## 3. Role definitions
 
 | Role | Primary accountability |
 |---|---|
-| Delivery Manager / Project Manager | Overall delivery accountability, planning, coordination, RAID, customer governance, decisions, reporting, acceptance tracking and final approval for delivery quality and readiness for customer submission |
+| Delivery Manager / Project Manager | Overall delivery accountability; planning, coordination, RAID, customer governance, decisions, reporting, acceptance tracking and final approval for delivery quality and readiness for customer submission |
+| Technical Lead | First-line technical review of work products, technical accuracy, completeness and evidence traceability |
 | Network Discovery Engineer | Network discovery approach, approved data collection and network-flow analysis |
 | Network Architect | Network topology interpretation, segmentation and traffic-path validation |
 | Cryptography / PKI SME | Cryptographic protocol, certificate, key-management and cryptographic-use analysis |
 | Security Analyst | Security review, risk analysis, findings quality and evidence traceability |
 | SIEM / Monitoring Engineer | Approved log/telemetry review and monitoring-use-case assessment |
 
-| Technical Lead | First-line technical review of work products, technical accuracy, completeness and evidence traceability |
-
-
 The seven delivery roles are confirmed for the project. Customer Network / Service Owners are customer-side dependencies and validators, not members of the delivery team. One role is assigned as the accountable task owner. Supporting roles may contribute, but accountability remains with the named owner role. Actual individual names can be maintained in the customer-controlled copy if required.
-
 
 ## 3A. Deliverable review and approval workflow
 
@@ -47,7 +44,7 @@ All formal technical outputs follow this approval sequence:
 4. **Customer submission:** Only after Delivery Manager approval is the deliverable submitted through the agreed customer communication channel.
 5. **Record keeping:** Project status, document version and approval status are recorded in the project registers.
 
-No deliverable should be marked **Approved for Customer Submission** until the Delivery Manager / Project Manager has given final approval.
+No deliverable should be marked **Completed and approved** until the required review and approval steps have been completed. Customer submission is a separate delivery event.
 
 ## 4. Detailed task register
 
@@ -95,7 +92,7 @@ Update each active task using the following fields:
 
 | Field | Update required |
 |---|---|
-| Status | Not Started / In Progress / Blocked / In Review / Completed |
+| Status | Completed and approved / Pending |
 | Actual start | Actual date work began |
 | Actual completion | Actual date completed; blank until complete |
 | Progress | Short factual update |
@@ -132,15 +129,23 @@ If a task needs a different date, scope, owner role or deliverable:
 | 1.1 | 21 December 2026 | Updated engagement geography and arrangement; clarified register status and Delivery Manager approval boundary; corrected task table completion cells |
 | 1.2 | 22 December 2026 | Updated confirmed completion of EX-005 to EX-007 and readiness dependencies. |
 | 1.3 | 29 December 2026 | Updated T04 and EX-001–EX-009 to Completed and approved; set EX-010 onward to Pending. |
+| 1.4 | 29 December 2026 | Standardised task status rules, corrected role definitions and aligned detailed task tracking to the 3 January 2027 status cutoff. |
 
 ## 9. Document control
 
 This register supports execution tracking against the approved project plan. Changes to approved scope, dates or deliverables must follow formal change control.
 
-## Current status as at 29 December 2026
+## 9. Current status as at 29 December 2026
 
-- T01–T04: Completed and approved.
-- T04.1–T04.8: Completed and approved.
-- EX-001–EX-009: Completed and approved.
-- EX-010 onward: Pending. These tasks are scheduled after 3 January 2027.
-- Approved delivery baseline remains 21 December 2026–14 March 2027; hypercare and operational handover remain 15 March–4 April 2027.
+| Work package / task range | Status |
+|---|---|
+| T01–T04 | Completed and approved |
+| T04.1–T04.8 | Completed and approved |
+| EX-001–EX-009 | Completed and approved |
+| EX-010–EX-031 | Pending |
+
+**Status cutoff:** All tasks scheduled on or before 3 January 2027 are recorded as **Completed and approved**. Tasks scheduled after 3 January 2027 remain **Pending**. The approved delivery baseline remains 21 December 2026–14 March 2027, followed by hypercare and operational handover from 15 March–4 April 2027.
+
+## 10. Document control
+
+This register supports execution tracking against the approved project plan. Changes to approved scope, dates or deliverables must follow formal change control.
