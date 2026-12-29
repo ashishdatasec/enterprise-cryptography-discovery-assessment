@@ -2,8 +2,8 @@
 ## Quantum Computing Impact Assessment – Enterprise Network Cryptography Discovery & Post-Quantum Cryptography Readiness
 
 **Document status:** Working Register – Live Tracker  
-**Version:** 1.3  
-**Last updated:** 22 December 2026  
+**Version:** 1.4  
+**Last updated:** 29 December 2026  
 **Delivery period:** 21 December 2026 – 14 March 2027  
 **Hypercare / operational handover:** 15 March – 4 April 2027
 
@@ -109,7 +109,6 @@ For each update, record:
 | 1.1 | 21-Dec-2026 | Confirmed final approval title as Delivery Manager and Final Approver; added digital signature / approval-reference recording method |
 | 1.2 | 21-Dec-2026 | Clarified Delivery Manager approval boundary, corrected DA-002 to BRD, and standardised approval-reference wording |
 | 1.3 | 22-Dec-2026 | Updated preparation and review status for DA-005 to DA-007 |
+| 1.4 | 29-Dec-2026 | Reconciled DA-004 to T04 COMPLETED – APPROVED; updated the current-position section; removed duplicate status reconciliation text; retained unconfirmed deliverable approvals and customer submissions as unconfirmed. |
 
 **Document control:** This is a live status register. Update it as work progresses. Do not backdate approvals or mark a deliverable complete based only on a planned date or a completed preparation task.
-
-| 1.4 | 29-Dec-2026 | Reconciled DA-004 to T04 COMPLETED – APPROVED; updated the current-position section; removed duplicate status reconciliation text; retained unconfirmed deliverable approvals and customer submissions as unconfirmed. |
