@@ -363,3 +363,7 @@ There are two distinct closure points: (1) Project Delivery Sign-off at
 the end of the 12-week delivery period, confirming acceptance of the
 contracted assessment deliverables; and (2) Final Engagement Closure at
 the end of the three-week Hypercare and Operational Handover period.
+
+## Project status – 29 December 2026
+
+T01 is completed; T02 is completed and approved; T03 is completed and signed; and T04 is completed and approved, including T04.1–T04.8. All work planned through 3 January 2027 was confirmed complete by 29 December 2026, except EX-010 (pending; planned 4 January 2027) and EX-011 (pending; planned 6 January 2027). These are status confirmations, not changes to the approved baseline. The delivery period remains 21 December 2026–14 March 2027, with hypercare and operational handover from 15 March–4 April 2027.
