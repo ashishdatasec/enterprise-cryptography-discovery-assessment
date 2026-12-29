@@ -302,17 +302,17 @@ identify the information and approvals required to begin execution.
 
 ## 10.3 Kickoff action and decision log
 
-| **Decision / action**                        | **Owner**                   | **Status**                                                       |
-|----------------------------------------------|-----------------------------|------------------------------------------------------------------|
-| Nominate Customer Project Manager (SPOC)     | CIO / CISO                  | To be confirmed / recorded in governance register                |
-| Confirm Product Owner                        | CISO                        | To be confirmed / recorded in governance register                |
-| Approve Steering Committee                   | CIO                         | To be confirmed / recorded in governance register                |
-| Confirm Technical Working Group              | CISO / Customer PM          | To be confirmed / recorded in governance register                |
-| Nominate department representatives          | Respective department heads | To be confirmed / recorded in governance register                |
-| Confirm discovery scope and exclusions       | CISO / Network Head         | Completed during pre-sales / business analysis (7–17 Dec)        |
-| Confirm data access and security approvals   | Relevant customer owners    | To be completed before relevant discovery activity               |
-| Confirm deliverable acceptance authorities   | CISO / Customer PM          | To be confirmed / recorded in governance register                |
-| Approve project baseline and milestone dates | Steering Committee          | Estimated baseline prepared; formal confirmation during delivery |
+| **Decision / action**                        | **Owner**                   | **Status**                                                                                  |
+|----------------------------------------------|-----------------------------|---------------------------------------------------------------------------------------------|
+| Nominate Customer Project Manager (SPOC)     | CIO / CISO                  | Confirmed by 29 December 2026.                                                              |
+| Confirm Product Owner                        | CISO                        | Confirmed by 29 December 2026.                                                              |
+| Approve Steering Committee                   | CIO                         | Confirmed by 29 December 2026.                                                              |
+| Confirm Technical Working Group              | CISO / Customer PM          | Confirmed by 29 December 2026.                                                              |
+| Nominate department representatives          | Respective department heads | Confirmed by 29 December 2026.                                                              |
+| Confirm discovery scope and exclusions       | CISO / Network Head         | Completed during pre-sales / business analysis (7–17 December 2026).                       |
+| Confirm data access and security approvals   | Relevant customer owners    | Completed and approved by 29 December 2026 under T04.1–T04.8.                               |
+| Confirm deliverable acceptance authorities   | CISO / Customer PM          | Confirmed by 29 December 2026.                                                              |
+| Approve project baseline and milestone dates | Steering Committee          | Approved baseline retained; dates remain unchanged under formal change control.            |
 
 # 11. RAID, Change Control and Escalation
 
@@ -475,24 +475,26 @@ immediately after Project Delivery Sign-off, for three calendar weeks.
 - Final support request register and engagement closure record are
   completed.
 
-Task status control (22 December 2026): T01 – Completed; T02 – Completed / Approved; T03 – Completed / Signed; T04 – In Progress pending T04.8 final readiness consolidation. T04.1 and T04.2 are complete. EX-001 to EX-004 were completed on 21 December; EX-005 to EX-007 were completed on 22 December. EX-008 onward retains its planned status until actual completion is confirmed.
+Task status control (29 December 2026): T01–T04 are Completed and approved; T05–T06 are Completed (approval is not separately stated); T04.1–T04.8 are Completed and approved; and EX-001–EX-009 are Completed and approved. All work planned through 3 January 2027 was confirmed complete by 29 December 2026, except EX-010 and EX-011, which remain Pending. Their approved planned windows and all baseline dates remain unchanged.
 
-# 17. Phase Completion Status – Position as at 22 December 2026
+# 17. Phase Completion Status – Position as at 29 December 2026
 
-The status below reflects the project activities confirmed as completed
-by the Delivery Manager. Pre-sales and business analysis were completed
-between 7 and 17 December 2026. The customer kickoff was held on 18
-December 2026. Project Delivery execution commenced on 21 December 2026.
+This status reflects the position confirmed by the Delivery Manager on
+29 December 2026. Pre-sales and business analysis were completed from
+7–17 December 2026. The customer kickoff was held on 18 December 2026.
+Project Delivery execution commenced on 21 December 2026. All work
+planned through 3 January 2027 is complete, except EX-010 and EX-011,
+which remain Pending.
 
-| **Phase**                                        | **Current status**                              | **Evidence / next requirement**                                                                                                                                                                          |
-|--------------------------------------------------|-------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Pre-Sales solution planning                      | Completed – 7–17 Dec 2026                       | Pre-sales and business analysis completed; T02 requirements/BRD approval confirmed; T03 scope sign-off confirmed. Delivery handover recorded.                                                            |
-| Initiation / customer mobilisation               | Completed – kickoff held 18 Dec 2026            | Customer kickoff held on 18 December 2026; T01 completed. Governance and communication approach initiated; outstanding customer role confirmations remain tracked.                                       |
-| Detailed planning / baseline approval            | Completed – 7–17 Dec 2026                       | T02 completed/approved and T03 completed/signed. Technical execution readiness and ongoing control requirements remain governed through the delivery plan; T04 remains in progress; no blanket approval across the six areas is assumed. |
-| Discovery execution                              | In Progress – commenced 21 Dec 2026             | Required T04 approval areas and operational prerequisites are confirmed; T04.8 final readiness consolidation remains pending. EX-001 to EX-004 completed on 21 Dec and EX-005 to EX-007 on 22 Dec 2026. Remaining execution tasks retain their planned status and dates.                                        |
-| Validation and assessment                        | Scheduled after discovery evidence is available | Technical validation, application mapping, risk assessment, roadmap, QA and UAT.                                                                                                                         |
-| Project Delivery Sign-off                        | Estimated 14 Mar 2027                           | Formal acceptance of the 12-week Project Delivery outputs and delivery handover.                                                                                                                         |
-| Post-Delivery Hypercare and Operational Handover | Estimated 15 Mar–4 Apr 2027                     | Three-week on-demand hypercare and operational handover after Project Delivery Sign-off.                                                                                                                 |
+| **Phase**                                        | **Current status**                                         | **Evidence / next requirement**                                                                                                                                                      |
+|--------------------------------------------------|------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Pre-Sales solution planning                      | Completed – 7–17 Dec 2026                                  | Pre-sales and business analysis completed; T02 requirements/BRD approval and T03 scope sign-off confirmed. Delivery handover recorded.                                                |
+| Initiation / customer mobilisation               | Completed – kickoff held 18 Dec 2026                       | Kickoff held; customer governance roles, stakeholder groups and deliverable acceptance authorities confirmed by 29 December 2026.                                                    |
+| Detailed planning / baseline approval            | Completed – baseline prepared and approved                | T02 and T03 approved; T04.1–T04.8 completed and approved; T05–T06 completed. Approved delivery dates remain unchanged.                                                                |
+| Discovery execution                              | In Progress – status as at 29 Dec 2026                     | All work planned through 3 January 2027 is complete, except EX-010 and EX-011, which remain Pending. Approved scope and readiness controls remain in force.                           |
+| Validation and assessment                        | Scheduled after discovery evidence is available            | Technical validation, application mapping, risk assessment, roadmap, QA and UAT remain planned for the approved delivery sequence.                                                   |
+| Project Delivery Sign-off                        | Estimated 14 Mar 2027                                      | Formal acceptance of the 12-week Project Delivery outputs and delivery handover.                                                                                                      |
+| Post-Delivery Hypercare and Operational Handover | Estimated 15 Mar–4 Apr 2027                                | Three-week on-demand hypercare and operational handover after Project Delivery Sign-off.                                                                                              |
 
 Estimated date control: The 12-week Project Delivery period is 21
 December 2026–14 March 2027. The three-week Post-Delivery Hypercare and
