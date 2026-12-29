@@ -1,26 +1,13 @@
 **BUSINESS REQUIREMENTS DOCUMENT  
 & SOLUTION ARCHITECTURE**
 
-Version 1.6 | 22 December 2026 \| 12-week Project Delivery (21 December
+Version 1.7 | 29 December 2026 \| 12-week Project Delivery (21 December
 2026–14 March 2027) + 3-week Post-Delivery Hypercare (15 March–4 April
 2027)
 
-Delivery leadership and role: The Delivery Manager / Project Manager is
-directly engaged by the customer as an independent consultant and leads
-and coordinates the confirmed seven-role delivery team, owns the plan,
-schedule, RAID, stakeholder communication, governance, deliverable
-tracking and reporting, and provides final delivery-quality approval.
-The Technical Lead and specialist engineers perform and validate
-technical discovery; the Delivery Manager does not represent themselves
-as personally carrying out specialist network or cryptographic
-discovery.
+Delivery leadership and role: The Delivery Manager / Project Manager leads and coordinates the confirmed seven-role delivery team and is accountable for the plan, schedule, RAID, stakeholder communication, governance, deliverable tracking, reporting and final delivery-quality approval. The Technical Lead and specialist engineers perform and validate technical discovery. The Delivery Manager does not perform specialist network or cryptographic discovery.
 
-*Document status: Updated project baseline, reviewed 22 December 2026.
-Pre-sales and business analysis were completed from 7–17 December 2026.
-Customer kickoff was held on 18 December 2026. T01 is completed, T02 is
-completed/approved, T03 is completed/signed, and T04 is in progress; T04.1 was completed on 21 December and T04.2 on 22 December 2026. Required approval areas and operational prerequisites are confirmed; T04.8 final readiness consolidation and exit decision remain pending. EX-001 to EX-004 were completed on 21 December; EX-005 to EX-007 were completed on 22 December 2026. Project
-Delivery Day 1 is 21 December 2026. Baseline dates remain unchanged; any
-change requires formal project change control.*
+*Document status: Controlled project requirements and logical solution architecture baseline, updated 29 December 2026. Pre-sales and business analysis were completed from 7–17 December 2026. Customer kickoff was held on 18 December 2026. T01–T04 and T04.1–T04.8 are Completed and approved. EX-001–EX-009 are Completed and approved. Tasks scheduled after 3 January 2027 remain Pending under the current status cutoff. Project Delivery Day 1 is 21 December 2026. Baseline dates remain unchanged; any change requires formal project change control.*
 
 ## Delivery Method
 
@@ -40,7 +27,9 @@ implement PQC, replace certificates or keys, change production
 cryptographic settings, conduct penetration testing or perform a full
 source-code audit.
 
-# 2. Customer Context and Confirmed Project Scope The customer is an Australian financial services organisation with operations in Australia and New Zealand. The discovery scope covers approved environments in both countries. The engagement is managed by an independent consultant directly engaged by the customer.
+# 2. Customer Context and Confirmed Project Scope
+
+The customer is an Australian financial services organisation with operations in Australia and New Zealand. The discovery scope covers approved environments in both countries.
 
 | **Attribute**                | **Confirmed project scope**                                                               |
 |------------------------------|-------------------------------------------------------------------------------------------|
@@ -286,7 +275,7 @@ authorised customer risk owner.
 |------------------------------------------------------------|--------------------------------------------|-----------------------------------------------------------------------------------------------------|
 | Confirm business requirements and scope                    | CISO / Product Owner                       | Approved – T02 completed; BRD approval confirmed                                                    |
 | Approve discovery sources and network segments             | Network Head / Security Authority          | Signed – T03 completed; scope sign-off confirmed                                                    |
-| Approve access, privacy, retention and monitoring controls | Relevant customer control owners           | Required approval areas confirmed; T04.8 final readiness consolidation pending |
+| Approve access, privacy, retention and monitoring controls | Relevant customer control owners           | Completed and approved – T04.1–T04.8 readiness activities closed |
 | Confirm application owners and criticality                 | Application Portfolio Manager / App Owners | Pending confirmation during delivery                                                                |
 | Confirm acceptance criteria and risk authority             | CISO / Product Owner                       | Pending confirmation during delivery                                                                |
 | Approve final BRD and architecture baseline                | CIO / CISO / Customer Product Owner        | Pending – final architecture approval not yet confirmed                                             |
@@ -298,10 +287,7 @@ authorised customer risk owner.
 | Customer Product Owner          |                      |
 | Project Manager / Delivery Lead |                      |
 
-Project status note (22 December 2026): T01 – Completed; T02 – Completed / Approved; T03 – Completed / Signed; T04 – In Progress pending T04.8 final readiness consolidation. T04.1 was completed on 21 December and T04.2 on 22 December. Required approval areas and operational prerequisites are confirmed. EX-001 to EX-004 were completed on 21 December; EX-005 to EX-007 were completed on 22 December. T04 remains open until the final readiness decision and exit criteria are recorded.
-Approval evidence is retained in the customer-controlled project
-environment. Ongoing access, privacy, monitoring and change controls
-continue to apply during delivery.
+Project status note (29 December 2026): T01–T04 and T04.1–T04.8 are Completed and approved. EX-001–EX-009 are Completed and approved. EX-010 and EX-011 remain Pending, with target dates of 4 January and 6 January 2027 respectively. Tasks scheduled after 3 January 2027 remain Pending. These status updates do not change the approved project scope or baseline dates. Approval evidence is retained in the customer-controlled project environment. Ongoing access, privacy, monitoring and change controls continue to apply during delivery.
 
 # 12. Post-Delivery Hypercare and Operational Handover
 
@@ -313,14 +299,7 @@ begins after formal customer sign-off of the 12-week delivery outputs.
 
 ## 12.1 Purpose and support approach
 
-During the three-week period, the customer may contact the independent
-consultant when an issue or clarification arises from the delivered
-assessment. Support is on-demand and initiated by customer call or
-email. The independent consultant will review the request, confirm
-availability and estimated effort, agree the response/resolution
-approach with the customer, investigate and provide the agreed outcome.
-This is not a 24x7 service desk or a fixed-hours managed support
-arrangement.
+During the three-week period, the customer may raise an issue or clarification arising from the delivered assessment through the agreed communication channel. Support is on-demand. Each request is reviewed, its scope and impact are assessed, and the response approach and effort are agreed before work proceeds. This is not a 24x7 service desk or a fixed-hours managed support arrangement.
 
 ## 12.2 Included support examples
 
@@ -352,10 +331,7 @@ availability are reviewed.
 
 ## 12.4 Operational handover and exit
 
-If no support issue is raised, or once all accepted requests are
-addressed, the independent consultant will complete the agreed
-operational handover to the customer's Operations Team, share the final
-handover records and close the engagement. The customer Operations Team
+If no support issue is raised, or once all accepted requests are addressed, the Delivery Manager coordinates completion of the agreed operational handover to the customer's Operations Team, sharing the final handover records and confirming closure. The customer Operations Team
 becomes the owner for ongoing operational monitoring and routine support
 after handover.
 
@@ -366,4 +342,11 @@ the end of the three-week Hypercare and Operational Handover period.
 
 ## Project status – 29 December 2026
 
-T01 is completed; T02 is completed and approved; T03 is completed and signed; and T04 is completed and approved, including T04.1–T04.8. All work planned through 3 January 2027 was confirmed complete by 29 December 2026, except EX-010 (pending; planned 4 January 2027) and EX-011 (pending; planned 6 January 2027). These are status confirmations, not changes to the approved baseline. The delivery period remains 21 December 2026–14 March 2027, with hypercare and operational handover from 15 March–4 April 2027.
+T01–T04 and T04.1–T04.8 are Completed and approved. EX-001–EX-009 are Completed and approved. EX-010 (target date 4 January 2027) and EX-011 (target date 6 January 2027) are Pending. Tasks scheduled after 3 January 2027 remain Pending. These are status confirmations, not changes to the approved baseline. The delivery period remains 21 December 2026–14 March 2027, with hypercare and operational handover from 15 March–4 April 2027.
+
+## Document change history
+
+| Version | Date | Change |
+|---|---|---|
+| 1.6 | 22 December 2026 | Previous BRD and logical solution architecture baseline. |
+| 1.7 | 29 December 2026 | Reconciled delivery leadership wording, T04 readiness status, completed and pending execution status, customer context, and hypercare support wording. |
