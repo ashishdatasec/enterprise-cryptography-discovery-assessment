@@ -28,9 +28,11 @@ Delivery Manager / Project Manager: remotely lead and coordinate the confirmed s
 | T01 | Kick-off and project governance | COMPLETED |
 | T02 | Business requirements and BRD | COMPLETED – APPROVED |
 | T03 | Scope definition and sign-off | COMPLETED – SIGNED |
-| T04 | Network, asset, access, privacy, monitoring and change readiness | IN PROGRESS – T04.1 and T04.2 complete; final readiness decision pending |
+| T04 | Network, asset, access, privacy, monitoring and change readiness | COMPLETED – APPROVED |
+| T05 | Validate and document agreed network architecture and approved source information | COMPLETED |
+| T06 | Consolidate agreed architecture, data-flow, security and retention decisions | COMPLETED |
 
-T04 remains in progress within the approved planning window (21 December 2026–3 January 2027). T04.1 (21 December) and T04.2 (22 December) are complete. Required approval areas and operational prerequisites are confirmed; T04.8 final readiness consolidation and exit decision remain pending. Customer approval records remain in the customer-controlled environment.
+T01–T04 and T04.1–T04.8 are completed and approved. T05–T06 are completed; their individual actual completion dates are not separately recorded. All work planned through 3 January 2027 was confirmed complete by 29 December 2026, except EX-010 and EX-011, which remain Pending. Customer approval records remain in the customer-controlled environment.
 
 ## Delivery approach
 
@@ -44,21 +46,13 @@ The project follows a **hybrid Agile/Scrum approach**: six two-week sprints prov
 - Passive network metadata, certificate/configuration evidence, inventory, validation, risk assessment and PQC readiness roadmap.
 - Detailed asset and site counts are not published in this repository.
 
-## Delivery progress as at 22 December 2026
+## Delivery progress – position as at 29 December 2026
 
-- T01–T03: completed (T02 approved; T03 signed). T04: in progress; T04.1 and T04.2 complete; T04.8 final readiness decision pending.
-- EX-001–EX-004: completed on 21 December 2026.
-- T04.2 and EX-005–EX-007: completed on 22 December 2026; EX-007 process confirmed approved.
-- EX-008 and EX-009: not started; planned from 23 December 2026.
-
-## Week 1 plan and weekly update
-
-**Week 1: 21–27 December 2026**
-
-- Completed on 21 December: EX-001 to EX-004.
-- Completed on 22 December: T04.2 and EX-005 to EX-007; EX-007 was confirmed approved.
-- Planned from 23 December: EX-008 discovery data request and collection checklist; EX-009 technical validation workshop scheduling.
-- Weekly status: Week 1 is in progress. Only confirmed completed tasks are shown as completed.
+- T01–T04 and T04.1–T04.8: completed and approved.
+- T05–T06: completed; individual actual completion dates are not separately recorded.
+- EX-001–EX-009: completed and approved.
+- All work planned through 3 January 2027 was confirmed complete by 29 December 2026, except EX-010 and EX-011, which remain Pending.
+- The approved delivery baseline remains unchanged.
 
 ## Controlled project documents
 
@@ -84,7 +78,7 @@ The following documents describe this real customer engagement and my responsibi
 - Clear separation between project management accountability and specialist technical ownership.
 - Security-conscious delivery boundaries and evidence-based reporting.
 
-**Status discipline:** Delivery is ongoing. T01–T03 are complete; T04 remains in progress pending T04.8 and the final readiness decision. EX-001–EX-007 are complete. EX-008 onward remains not started unless later confirmed in the live registers.
+**Status discipline:** Delivery is ongoing. T01–T04 and T04.1–T04.8 are completed and approved; T05–T06 are completed; EX-001–EX-009 are completed and approved. EX-010 and EX-011 remain Pending. Other future tasks retain their planned status unless separately confirmed complete.
 
 **Confidentiality:** Customer identity, detailed asset counts, infrastructure identifiers, security evidence and customer-controlled approvals are excluded from this public portfolio.
 
