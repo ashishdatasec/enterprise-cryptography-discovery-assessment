@@ -46,7 +46,7 @@ Items marked Completed reflect the current project status. Future deliverables r
 | DA-001 | T01 – Project initiation / governance output | Delivery Manager / Project Manager | Completed – approval recorded in project governance | Completed – approval recorded | Approval status recorded; customer submission detail not published | Completed | T01 confirmed complete |
 | DA-002 | Business Requirements Document (BRD) – T02 | Delivery Manager / Project Manager | Completed / as recorded in project governance | Completed / as recorded | Completed / as recorded | Completed | T02 confirmed completed and approved |
 | DA-003 | T03 – Scope definition and sign-off | Delivery Manager / Project Manager | Completed / as recorded in project governance | Completed / as recorded | Completed / as recorded | Completed | T03 confirmed completed and signed |
-| DA-004 | T04 – Approval and access readiness pack | Delivery Manager / Project Manager | In Progress – T04.8 pending | Pending final exit review | Pending final exit review | In Progress | Required approval areas are confirmed; T04.8 final readiness consolidation and exit decision remain pending. |
+| DA-004 | T04 – Approval and access readiness pack | Delivery Manager / Project Manager | Completed – T04 readiness review completed | Completed – approved, as confirmed by Project Manager | Customer submission not separately confirmed in this register | Completed – approved | T04.1–T04.8 confirmed complete; T04 work package closed as at 29 Dec 2026. Do not infer a customer submission date. |
 | DA-005 | Discovery methodology and technical prerequisite checklist | Technical Lead | Completed – 22 Dec 2026 | Review status not separately recorded | Final approval status not separately recorded | Prepared – execution task completed | EX-005 completed on 22 Dec 2026; do not infer separate deliverable approval. |
 | DA-006 | Permitted discovery sources and collection-method confirmation | Network Discovery Engineer | Completed – 22 Dec 2026 | Review status not separately recorded | Final approval status not separately recorded | Prepared – execution task completed | EX-006 completed on 22 Dec 2026; do not infer separate deliverable approval. |
 | DA-007 | Evidence handling, retention and secure-transfer procedure confirmation | Security Analyst | Completed – 22 Dec 2026 | Completed – approved | Completed – approved as confirmed | Completed – approved | EX-007 completed and approved on 22 Dec 2026, based on Delivery Manager confirmation. |
@@ -75,13 +75,18 @@ Items marked Completed reflect the current project status. Future deliverables r
 | DA-030 | Hypercare issue and action summary | Delivery Manager / Project Manager | Pending | Pending | Pending | Pending | Planned window: 15 Mar – 2 Apr 2027 |
 | DA-031 | Project closure report and residual ownership confirmation | Delivery Manager / Project Manager | Pending | Pending | Pending | Pending | Planned window: 3–4 Apr 2027 |
 
-## 5. Current position as at 22 December 2026
+## 5. Current position as at 29 December 2026
 
-- T01, T02 and T03 are complete. T04 remains open pending T04.8 final readiness consolidation; the required approval areas are confirmed.
-- EX-001 to EX-004 were completed on 21 December; T04.2 and EX-005 to EX-007 were completed on 22 December 2026 and are recorded in the Execution Task Register. Their completion does not automatically imply that separate customer-facing deliverables have been approved or submitted.
-- The review and approval workflow is defined: Technical Lead review first, followed by final Delivery Manager approval.
-- DA-005 to DA-007 reflect completed execution activities; their separate deliverable preparation, technical review, Delivery Manager approval and customer acceptance stages remain pending until each stage is actually completed.
-- Future deliverables and target windows are recorded in line with the project plan. Their status will be updated as each milestone is reached.
+- T01 – project initiation and governance: COMPLETED.
+- T02 – business requirements and BRD: COMPLETED – APPROVED.
+- T03 – scope definition and sign-off: COMPLETED – SIGNED.
+- T04 – approval and access readiness pack: COMPLETED – APPROVED. T04.1 through T04.8 are confirmed complete. DA-004 is updated to reflect the closed T04 work package.
+- Execution work planned through 3 January 2027 was confirmed complete by 29 December 2026, except EX-010 and EX-011. This execution status does not automatically establish the preparation, technical review, final approval or customer-submission status of separate deliverables DA-008 onward.
+- EX-010 remains PENDING, planned for 4 January 2027. EX-011 remains PENDING, planned for 6 January 2027.
+- DA-005 and DA-006 record completed execution activities; separate Delivery Manager approval and customer submission are not evidenced here. DA-007 remains recorded as completed and approved based on the earlier explicit confirmation.
+- For DA-008 onward, retain the recorded deliverable status unless a specific preparation, review, approval or submission milestone has been confirmed. Do not infer deliverable approval from execution-task completion.
+- The approved delivery period remains 21 December 2026–14 March 2027, followed by hypercare and operational handover from 15 March–4 April 2027.
+- Customer approval evidence and restricted operational details remain in the customer-controlled environment and must not be copied into this public repository.
 
 ## 6. Required update fields for every deliverable
 
@@ -103,40 +108,8 @@ For each update, record:
 | 1.0 | 21-Dec-2026 | Initial approval register created with completed T01–T04 items and pending future deliverables |
 | 1.1 | 21-Dec-2026 | Confirmed final approval title as Delivery Manager and Final Approver; added digital signature / approval-reference recording method |
 | 1.2 | 21-Dec-2026 | Clarified Delivery Manager approval boundary, corrected DA-002 to BRD, and standardised approval-reference wording |
+| 1.3 | 22-Dec-2026 | Updated preparation and review status for DA-005 to DA-007 |
 
 **Document control:** This is a live status register. Update it as work progresses. Do not backdate approvals or mark a deliverable complete based only on a planned date or a completed preparation task.
 
-## Status reconciliation – 29 December 2026
-
-This section supersedes earlier status snapshots in this document where they differ. The approved project baseline dates remain unchanged.
-
-- **T01 – Kick-off and project governance:** COMPLETED.
-- **T02 – Business requirements and BRD:** COMPLETED – APPROVED.
-- **T03 – Scope definition and sign-off:** COMPLETED – SIGNED.
-- **T04 – Network, asset, access, privacy, monitoring and change readiness:** COMPLETED – APPROVED. T04.1 through T04.8 are confirmed complete. The T04 readiness work package is closed; it is no longer pending a final readiness decision.
-- **Execution tasks:** All work planned through 3 January 2027 was confirmed complete by 29 December 2026, except the explicitly pending items below.
-- **EX-010:** PENDING; planned date 4 January 2027.
-- **EX-011:** PENDING; planned date 6 January 2027.
-- No completion dates are assigned here to individual T04 subtasks or EX tasks unless separately recorded in the authoritative task evidence. Do not infer or backdate them.
-- The approved delivery period remains 21 December 2026–14 March 2027, followed by hypercare and operational handover from 15 March–4 April 2027. Do not change baseline dates.
-- Customer approval evidence and restricted operational details remain in the customer-controlled environment and must not be copied into this public repository.
-
-**Status authority:** Project Manager confirmation as at 29 December 2026. Detailed task-level status and planned dates remain controlled in the execution task register and delivery schedule.
-
-
-## Status reconciliation – 29 December 2026
-
-This section supersedes earlier status snapshots in this document where they differ. The approved project baseline dates remain unchanged.
-
-- **T01 – Kick-off and project governance:** COMPLETED.
-- **T02 – Business requirements and BRD:** COMPLETED – APPROVED.
-- **T03 – Scope definition and sign-off:** COMPLETED – SIGNED.
-- **T04 – Network, asset, access, privacy, monitoring and change readiness:** COMPLETED – APPROVED. T04.1 through T04.8 are confirmed complete. The T04 readiness work package is closed; it is no longer pending a final readiness decision.
-- **Execution tasks:** All work planned through 3 January 2027 was confirmed complete by 29 December 2026, except the explicitly pending items below.
-- **EX-010:** PENDING; planned date 4 January 2027.
-- **EX-011:** PENDING; planned date 6 January 2027.
-- Do not infer or backdate individual task completion dates. Use only separately recorded authoritative evidence for task-level dates.
-- The approved delivery period remains 21 December 2026–14 March 2027, followed by hypercare and operational handover from 15 March–4 April 2027.
-- Customer approval evidence and restricted operational details remain in the customer-controlled environment and must not be copied into this public repository.
-
-**Status authority:** Project Manager confirmation as at 29 December 2026.
+| 1.4 | 29-Dec-2026 | Reconciled DA-004 to T04 COMPLETED – APPROVED; updated the current-position section; removed duplicate status reconciliation text; retained unconfirmed deliverable approvals and customer submissions as unconfirmed. |
